@@ -4019,8 +4019,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "s-0ygz6iNa4",
       "youtube_url": "https://youtube.com/shorts/s-0ygz6iNa4",
       "target_drop": "PUBLISHED ✅",
-      "views": 815,
-      "view_count": 815
+      "views": 820,
+      "view_count": 820
     },
     {
       "episode": 45,
@@ -4045,8 +4045,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "oFhpifrtMmY",
       "youtube_url": "https://youtube.com/shorts/oFhpifrtMmY",
       "target_drop": "PUBLISHED ✅",
-      "views": 120,
-      "view_count": 120
+      "views": 125,
+      "view_count": 125
     },
     {
       "episode": 46,
@@ -4097,8 +4097,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "sEvksdP8MDU",
       "youtube_url": "https://youtube.com/shorts/sEvksdP8MDU",
       "target_drop": "PUBLISHED ✅",
-      "views": 39,
-      "view_count": 39
+      "views": 44,
+      "view_count": 44
     },
     {
       "episode": 48,
@@ -4123,8 +4123,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "bGw7bHpWv7A",
       "youtube_url": "https://youtube.com/shorts/bGw7bHpWv7A",
       "target_drop": "PUBLISHED ✅",
-      "views": 68,
-      "view_count": 68
+      "views": 73,
+      "view_count": 73
     },
     {
       "episode": 49,
@@ -4149,8 +4149,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "fDyDopEm_ik",
       "youtube_url": "https://youtube.com/shorts/fDyDopEm_ik",
       "target_drop": "PUBLISHED ✅",
-      "views": 50,
-      "view_count": 50
+      "views": 55,
+      "view_count": 55
     },
     {
       "episode": 50,
@@ -4176,8 +4176,8 @@ window.PUBLISHING_CATALOG = {
       "live_url": "https://www.youtube.com/shorts/nMtrc8KZXqY",
       "youtube_id": "nMtrc8KZXqY",
       "target_drop": "PUBLISHED ✅",
-      "views": 50,
-      "view_count": 50
+      "views": 55,
+      "view_count": 55
     },
     {
       "episode": 53,
@@ -4202,8 +4202,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "-PBuSGKMccg",
       "youtube_url": "https://youtube.com/shorts/-PBuSGKMccg",
       "target_drop": "PUBLISHED ✅",
-      "views": 50,
-      "view_count": 50
+      "views": 55,
+      "view_count": 55
     },
     {
       "episode": 54,
@@ -4253,8 +4253,8 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "youtube_id": "GAps25Cciz0",
       "youtube_url": "https://youtube.com/shorts/GAps25Cciz0",
-      "views": 80,
-      "view_count": 80,
+      "views": 86,
+      "view_count": 86,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -4327,7 +4327,9 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "youtube_id": "ktMsIeb3pY4",
       "youtube_url": "https://youtube.com/shorts/ktMsIeb3pY4",
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "views": 35,
+      "view_count": 35
     },
     {
       "episode": 52,
@@ -4376,8 +4378,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "X2ednWuzbTo",
       "youtube_url": "https://youtube.com/shorts/X2ednWuzbTo",
-      "views": 33,
-      "view_count": 33
+      "views": 34,
+      "view_count": 34
     },
     {
       "episode": 57,
@@ -5928,8 +5930,9 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "youtube_id": "dW631CaY4l0",
       "youtube_url": "https://youtube.com/shorts/dW631CaY4l0",
-      "views": 94,
-      "view_count": 94
+      "views": 99,
+      "view_count": 99,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 130,
@@ -10783,9 +10786,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 506,
+      "views": 518,
       "slug": "pavement_rider",
-      "view_count": 506
+      "view_count": 518
     },
     {
       "episode": 11,
@@ -10810,8 +10813,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/saUMcfAp-w0",
       "youtube_id": "saUMcfAp-w0",
-      "views": 492,
-      "view_count": 492
+      "views": 493,
+      "view_count": 493
     },
     {
       "episode": 2,
@@ -10858,13 +10861,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "tP3V1oBBqHU",
       "youtube_url": "https://youtube.com/shorts/tP3V1oBBqHU",
-      "views": 75,
+      "views": 92,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 3,
       "target_drop": "PUBLISHED ✅",
       "slug": "signal_avathara_horn_guy",
-      "view_count": 75
+      "view_count": 92
     },
     {
       "episode": 4,
@@ -10882,16 +10885,17 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "டிராபிக்ல வண்டி ஓட்டும்போது ரீல்ஸ் ஸ்க்ரோல் பண்றவங்களுக்கு இந்த தண்டனை சரியா? 📱⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nஉங்க ஏரியாவுலயும் இந்த மாதிரி ஆட்கள் இருக்காங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_004.jpg",
       "cover_filename": "cover_comic_004.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "note": "Master V6 Definitive Release delivered to Telegram @SaravMPBot",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 4,
-      "youtube_id": null,
-      "youtube_url": null,
-      "target_drop": "To Be Uploaded on @நம்மஊருடிராமா ⏳",
-      "views": null,
-      "slug": "traffic_reels_addict"
+      "youtube_id": "TljeAH59mio",
+      "youtube_url": "https://youtube.com/shorts/TljeAH59mio",
+      "target_drop": "PUBLISHED ✅",
+      "views": 5,
+      "slug": "traffic_reels_addict",
+      "view_count": 5
     },
     {
       "episode": 5,
@@ -13378,8 +13382,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "mXsckNTK34w",
       "youtube_url": "https://youtube.com/shorts/mXsckNTK34w",
       "target_drop": "PUBLISHED ✅",
-      "views": 98,
-      "view_count": 98
+      "views": 103,
+      "view_count": 103
     },
     {
       "episode": 1,
@@ -13405,10 +13409,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Nov 28, 2026 @ 5:30 PM IST ⏳",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "39mryUvy_LE",
-      "youtube_url": "https://youtube.com/shorts/39mryUvy_LE"
+      "youtube_url": "https://youtube.com/shorts/39mryUvy_LE",
+      "views": 12,
+      "view_count": 12
     },
     {
       "episode": 3,
@@ -13438,8 +13444,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "LJSq_3kOEqs",
       "youtube_url": "https://youtube.com/shorts/LJSq_3kOEqs",
-      "views": 44,
-      "view_count": 44
+      "views": 55,
+      "view_count": 55
     },
     {
       "episode": 4,

@@ -90,8 +90,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/ghOUtQoi9x8",
       "whatsapp_post": "Day 3 / 100: Embeddings — (Day 3/100) Why AI Turns Every Word Into Numbers: Embeddings\n\nDive into today's bite-sized AI architecture breakdown! We unpack Embeddings with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/ghOUtQoi9x8\n\n🗳️ Test your knowledge (Day 3 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/ghOUtQoi9x8",
-      "views": 77,
-      "view_count": 77
+      "views": 82,
+      "view_count": 82,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 4",
@@ -617,8 +618,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-XcuPBDl2aM",
       "whatsapp_post": "Day 20 / 100: Prompt Templates — (Day 20/100) Stop Typing Prompts From Scratch: Use R-C-T-F\n\nDive into today's bite-sized AI architecture breakdown! We unpack Prompt Templates with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/-XcuPBDl2aM\n\n🗳️ Test your knowledge (Day 20 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/-XcuPBDl2aM",
-      "views": 257,
-      "view_count": 257
+      "views": 258,
+      "view_count": 258,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 21",
@@ -778,8 +780,9 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 25 / 100: Embeddings — (Day 25/100) Stop Blind Retrieval: Cosine Similarity\n\nDive into today's bite-sized AI architecture breakdown! We unpack Embeddings with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/qY2LbgivWWU\n\n🗳️ Test your knowledge (Day 25 Quiz):\nhttps://youtube.com/post/UgkxHUZe6cZe0y_iZjx8CVm0xOnrVoEFfJoU\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "poll_url": "https://youtube.com/post/UgkxHUZe6cZe0y_iZjx8CVm0xOnrVoEFfJoU",
       "video_url": "https://youtube.com/shorts/qY2LbgivWWU",
-      "views": 515,
-      "view_count": 515
+      "views": 516,
+      "view_count": 516,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 26",
@@ -811,8 +814,9 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 26 / 100: Reranking — (Day 26/100) Stop Trusting the Top Search Result: Always Rerank\n\nDive into today's bite-sized AI architecture breakdown! We unpack Reranking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/lswnFGuDIq8\n\n🗳️ Test your knowledge (Day 26 Quiz):\nhttps://youtube.com/post/UgkxFanbj79Kv6DWJbjYQIi2ktAjQdyHu1O9\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "poll_url": "https://youtube.com/post/UgkxFanbj79Kv6DWJbjYQIi2ktAjQdyHu1O9",
       "video_url": "https://youtube.com/shorts/lswnFGuDIq8",
-      "views": 577,
-      "view_count": 577
+      "views": 578,
+      "view_count": 578,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 27",
@@ -1521,8 +1525,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "FtZl6NcNJWA",
       "youtube_url": "https://youtube.com/shorts/FtZl6NcNJWA",
       "video_url": "https://youtube.com/shorts/FtZl6NcNJWA",
-      "views": 187,
-      "view_count": 187
+      "views": 188,
+      "view_count": 188,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 49",
@@ -1614,8 +1619,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "1MXxKKUIpCc",
       "youtube_url": "https://youtube.com/shorts/1MXxKKUIpCc",
       "video_url": "https://youtube.com/shorts/1MXxKKUIpCc",
-      "views": 169,
-      "view_count": 169
+      "views": 173,
+      "view_count": 173,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 52",
@@ -1707,8 +1713,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ZvS5CHxD5ZM",
       "youtube_url": "https://youtube.com/shorts/ZvS5CHxD5ZM",
       "video_url": "https://youtube.com/shorts/ZvS5CHxD5ZM",
-      "views": 34,
-      "view_count": 34
+      "views": 37,
+      "view_count": 37,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 55",
@@ -1738,8 +1745,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "qzvuihrkzHI",
       "youtube_url": "https://youtube.com/shorts/qzvuihrkzHI",
       "video_url": "https://youtube.com/shorts/qzvuihrkzHI",
-      "views": 80,
-      "view_count": 80
+      "views": 87,
+      "view_count": 87,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 56",
@@ -1769,8 +1777,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "6EbXVVwYRo0",
       "youtube_url": "https://youtube.com/shorts/6EbXVVwYRo0",
       "video_url": "https://youtube.com/shorts/6EbXVVwYRo0",
-      "views": 47,
-      "view_count": 47
+      "views": 68,
+      "view_count": 68,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 57",
@@ -1821,8 +1830,13 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Google DeepMind's SynthID modifies sub-perceptual generation distributions during sampling, leaving a persistent statistical signature detectable only by verification keys.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 59 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 58/100\n\nIn Day 58 on AI Watermarking, how does SynthID embed undetectable watermarks in generated media?\n\nA) Alters probability of sub-perceptual tokens without quality loss\nB) Burns visible semi-transparent logo overlays across the bottom of the video\nC) Appends a static plain-text metadata tag at the end of the raw binary file\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Google DeepMind's SynthID modifies sub-perceptual generation distributions during sampling, leaving a persistent statistical signature detectable only by verification keys.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 59 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 58 / 100: AI Watermarking — (Day 58/100) How We'll Tell AI Content From Real Content\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Watermarking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 58 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "PUBLISHED",
+      "whatsapp_post": "Day 58 / 100: AI Watermarking — (Day 58/100) How We'll Tell AI Content From Real Content\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Watermarking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 58 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "youtube_id": "pjAZyzNth5U",
+      "youtube_url": "https://youtube.com/shorts/pjAZyzNth5U",
+      "views": 55,
+      "view_count": 55,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 59",
@@ -1847,8 +1861,13 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Model cards provide standardized transparency, outlining intended use, benchmark evals, demographic performance variances, and known failure modes.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 60 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 59/100\n\nIn Day 59 on Model Cards, what is the primary industry function of an open Model Card?\n\nA) Document architecture, intended use cases, datasets, and limitations\nB) Serve as a commercial copyright license restricting competing companies\nC) List personal telephone numbers of software engineering leads\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Model cards provide standardized transparency, outlining intended use, benchmark evals, demographic performance variances, and known failure modes.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 60 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 59 / 100: Model Cards — (Day 59/100) The 'Nutrition Label' for AI Models\n\nDive into today's bite-sized AI architecture breakdown! We unpack Model Cards with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 59 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "PUBLISHED",
+      "whatsapp_post": "Day 59 / 100: Model Cards — (Day 59/100) The 'Nutrition Label' for AI Models\n\nDive into today's bite-sized AI architecture breakdown! We unpack Model Cards with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 59 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "youtube_id": "bGSjruIu9D4",
+      "youtube_url": "https://youtube.com/shorts/bGSjruIu9D4",
+      "views": 229,
+      "view_count": 229,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 60",
@@ -3220,8 +3239,9 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
-      "views": 103,
-      "view_count": 103
+      "views": 105,
+      "view_count": 105,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 13,
@@ -4202,8 +4222,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "-PBuSGKMccg",
       "youtube_url": "https://youtube.com/shorts/-PBuSGKMccg",
       "target_drop": "PUBLISHED ✅",
-      "views": 55,
-      "view_count": 55
+      "views": 58,
+      "view_count": 58
     },
     {
       "episode": 54,
@@ -4345,7 +4365,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🏮✦\nWere the ghost ships guiding the lost sailors home, or leading them into the deep?",
       "cover_url": "assets/the_loop/cover_tale_052.jpg",
       "cover_filename": "cover_tale_052.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4353,7 +4373,9 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "youtube_id": "jpTjYm_jvwU",
       "youtube_url": "https://youtube.com/shorts/jpTjYm_jvwU",
-      "target_drop": "Scheduled on @TheLoopVid ⏳"
+      "target_drop": "PUBLISHED ✅",
+      "views": 76,
+      "view_count": 76
     },
     {
       "episode": 56,
@@ -10654,10 +10676,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "👇 Have you hit Claude Code's rate limits yet? Comment 'ROUTER' if you want the setup guide!\n\nDrop your thoughts below 💬 I read and reply to every comment.\n\n📌 Subscribe to @iamsaravofficial — Daily AI Tech Radar at 11:30 AM IST! 🚀\n🌐 https://iamsaravofficial.com",
       "cover_url": "assets/sarav_trends/cover_trend01.png",
       "cover_filename": "Shorts_Cover_Trend01_9Router.png",
-      "status": "COMPLETED",
+      "status": "PUBLISHED",
       "youtube_id": "Nk2dD2AaCG0",
       "youtube_url": "https://youtube.com/shorts/Nk2dD2AaCG0",
-      "views": 162
+      "views": 162,
+      "view_count": 162
     },
     {
       "day": "Trend 3",
@@ -10671,10 +10694,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "👇 Tired of ugly AI bootstrap templates? Comment 'SKILLS' and I'll send you the Taste & Motion config files!\n\nDrop your thoughts below 💬\n\n📌 Subscribe to @iamsaravofficial — Daily AI Tech Radar at 11:30 AM IST! 🚀\n🌐 https://iamsaravofficial.com",
       "cover_url": "assets/sarav_trends/cover_trend03.png",
       "cover_filename": "Shorts_Cover_Trend03_Skills.png",
-      "status": "COMPLETED",
+      "status": "PUBLISHED",
       "youtube_id": "jmD_9Muyrtk",
       "youtube_url": "https://youtube.com/shorts/jmD_9Muyrtk",
-      "views": 105
+      "views": 105,
+      "view_count": 105
     },
     {
       "day": "Trend 4",
@@ -10688,10 +10712,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "👇 Which MCP server are you adding first? Comment 'MCP' for the complete plug-and-play config JSON!\n\nDrop your thoughts below 💬\n\n📌 Subscribe to @iamsaravofficial — Daily AI Tech Radar at 11:30 AM IST! 🚀\n🌐 https://iamsaravofficial.com",
       "cover_url": "assets/sarav_trends/cover_trend04.png",
       "cover_filename": "Shorts_Cover_Trend04_Gemini_Carbon_Hydrogen.png",
-      "status": "COMPLETED",
+      "status": "PUBLISHED",
       "youtube_id": "4H__rUlX1DU",
       "youtube_url": "https://youtube.com/shorts/4H__rUlX1DU",
-      "views": 116
+      "views": 116,
+      "view_count": 116
     },
     {
       "day": "Trend 2",
@@ -10787,9 +10812,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 525,
+      "views": 532,
       "slug": "pavement_rider",
-      "view_count": 525
+      "view_count": 532
     },
     {
       "episode": 11,
@@ -10833,15 +10858,16 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "கழுத்துல போன இடுக்கிட்டு வண்டி ஓட்டுறவங்களுக்கு இந்த தண்டனை சரியா? 📱⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nநீங்களும் ரோட்ல இந்த மாதிரி ஆட்களை பாத்திருக்கீங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_002.jpg",
       "cover_filename": "cover_comic_002.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
-      "views": null,
+      "status": "PUBLISHED",
+      "youtube_id": "NlpcTVodUY8",
+      "youtube_url": "https://youtube.com/shorts/NlpcTVodUY8",
+      "views": 178,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 2,
-      "target_drop": "To Be Uploaded on @நம்மஊருடிராமா ⏳",
-      "slug": "shoulder_phone_rider"
+      "target_drop": "PUBLISHED ✅",
+      "slug": "shoulder_phone_rider",
+      "view_count": 178
     },
     {
       "episode": 3,
@@ -10862,13 +10888,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "tP3V1oBBqHU",
       "youtube_url": "https://youtube.com/shorts/tP3V1oBBqHU",
-      "views": 92,
+      "views": 95,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 3,
       "target_drop": "PUBLISHED ✅",
       "slug": "signal_avathara_horn_guy",
-      "view_count": 92
+      "view_count": 95
     },
     {
       "episode": 4,
@@ -10894,9 +10920,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "TljeAH59mio",
       "youtube_url": "https://youtube.com/shorts/TljeAH59mio",
       "target_drop": "PUBLISHED ✅",
-      "views": 155,
+      "views": 159,
       "slug": "traffic_reels_addict",
-      "view_count": 155
+      "view_count": 159
     },
     {
       "episode": 5,
@@ -12279,8 +12305,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "-40OryoM7Cc",
       "youtube_url": "https://youtube.com/shorts/-40OryoM7Cc",
       "target_drop": "PUBLISHED ✅",
-      "views": 2072,
-      "view_count": 2072
+      "views": 2000,
+      "view_count": 2000
     },
     {
       "episode": 2,
@@ -12420,8 +12446,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 1,
       "youtube_id": "HvPMWePUfBs",
       "youtube_url": "https://youtube.com/shorts/HvPMWePUfBs",
-      "views": 55,
-      "view_count": 55
+      "views": 57,
+      "view_count": 57
     },
     {
       "episode": 8,
@@ -12468,8 +12494,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "N7OCv7zCVko",
       "youtube_url": "https://youtube.com/shorts/N7OCv7zCVko",
-      "views": 1039,
-      "view_count": 1039
+      "views": 1000,
+      "view_count": 1000
     },
     {
       "episode": 10,
@@ -12493,8 +12519,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_031.jpg",
       "youtube_id": "-cDPsLYZoEw",
       "youtube_url": "https://youtube.com/shorts/-cDPsLYZoEw",
-      "views": 592,
-      "view_count": 592
+      "views": 594,
+      "view_count": 594
     },
     {
       "episode": 11,
@@ -12518,8 +12544,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_042.jpg",
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
-      "views": 355,
-      "view_count": 355
+      "views": 360,
+      "view_count": 360
     },
     {
       "episode": 12,
@@ -12542,8 +12568,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 3,
       "youtube_id": "WdrtKbAg5D0",
       "youtube_url": "https://youtube.com/shorts/WdrtKbAg5D0",
-      "views": 320,
-      "view_count": 320
+      "views": 332,
+      "view_count": 332
     },
     {
       "episode": 13,
@@ -13347,7 +13373,7 @@ window.PUBLISHING_CATALOG = {
       "episode": 51,
       "day": "Ep 51",
       "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
-      "target_drop": "Sun, Nov 29 @ 9:30 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "priority_rank": 51,
       "title_en": "Tesla's 3-6-9 Motivation Rule",
       "category": "Tesla 369 Systems",
@@ -13359,11 +13385,13 @@ window.PUBLISHING_CATALOG = {
       "description": "\"3 goals. 6 deep blocks. 9 PM reset. Repeat.\"\n\n⚡ TESLA'S 3-6-9 DAILY OPERATING SYSTEM:\n• 3 (Morning): Lock 3 non-negotiable priorities before touching your phone.\n• 6 (Midday): Execute 6 deep focus blocks with zero distractions.\n• 9 (Night): Complete a 9 PM audit & reset to lock tomorrow's momentum.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Tesla369 #369Method #Motivation #Discipline #Focus #TheLoop",
       "tags": "shorts, tesla 369 rule, 369 method, nikola tesla motivation, discipline system, focus routine, the loop",
       "pinned_comment": "Are you trying Tesla's 3-6-9 Rule tomorrow? Drop '369 ⚡' below! 👇\n\n🔔 Subscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
-      "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ"
+      "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
+      "views": 24,
+      "view_count": 24
     },
     {
       "episode": 52,
@@ -13495,8 +13523,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "mXsckNTK34w",
       "youtube_url": "https://youtube.com/shorts/mXsckNTK34w",
       "target_drop": "PUBLISHED ✅",
-      "views": 103,
-      "view_count": 103
+      "views": 108,
+      "view_count": 108
     },
     {
       "episode": 1,
@@ -13526,8 +13554,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "39mryUvy_LE",
       "youtube_url": "https://youtube.com/shorts/39mryUvy_LE",
-      "views": 36,
-      "view_count": 36
+      "views": 47,
+      "view_count": 47
     },
     {
       "episode": 3,
@@ -13557,8 +13585,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "LJSq_3kOEqs",
       "youtube_url": "https://youtube.com/shorts/LJSq_3kOEqs",
-      "views": 55,
-      "view_count": 55
+      "views": 60,
+      "view_count": 60
     },
     {
       "episode": 4,
@@ -13584,10 +13612,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Nov 29, 2026 @ 5:30 PM IST ⏳",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "h_M1JgslDoQ",
-      "youtube_url": "https://youtube.com/shorts/h_M1JgslDoQ"
+      "youtube_url": "https://youtube.com/shorts/h_M1JgslDoQ",
+      "views": 13,
+      "view_count": 13
     },
     {
       "episode": 5,

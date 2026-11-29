@@ -13347,7 +13347,7 @@ window.PUBLISHING_CATALOG = {
       "episode": 51,
       "day": "Ep 51",
       "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
-      "target_drop": "Mon, Jan 26 @ 21:00 IST",
+      "target_drop": "Sun, Nov 29 @ 9:30 PM IST",
       "priority_rank": 51,
       "title_en": "Tesla's 3-6-9 Motivation Rule",
       "category": "Tesla 369 Systems",
@@ -13359,9 +13359,11 @@ window.PUBLISHING_CATALOG = {
       "description": "\"3 goals. 6 deep blocks. 9 PM reset. Repeat.\"\n\n⚡ TESLA'S 3-6-9 DAILY OPERATING SYSTEM:\n• 3 (Morning): Lock 3 non-negotiable priorities before touching your phone.\n• 6 (Midday): Execute 6 deep focus blocks with zero distractions.\n• 9 (Night): Complete a 9 PM audit & reset to lock tomorrow's momentum.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Tesla369 #369Method #Motivation #Discipline #Focus #TheLoop",
       "tags": "shorts, tesla 369 rule, 369 method, nikola tesla motivation, discipline system, focus routine, the loop",
       "pinned_comment": "Are you trying Tesla's 3-6-9 Rule tomorrow? Drop '369 ⚡' below! 👇\n\n🔔 Subscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
-      "status": "READY 🚀",
+      "status": "SCHEDULED ⏳",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
+      "youtube_id": "zbPJH-65xeQ",
+      "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ"
     },
     {
       "episode": 52,

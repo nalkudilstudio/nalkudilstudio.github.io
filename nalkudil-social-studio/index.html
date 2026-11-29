@@ -1246,6 +1246,7 @@
         const motCount = (catalog.motivation_tales || []).length;
         chips.push(
           { id: 'all', label: `All (${motCount})` },
+          { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'ready', label: '🚀 Ready' },
           { id: 'cat_discipline', label: '🛡️ Discipline & Habits' },
           { id: 'cat_perseverance', label: '⛏️ Persistence & Focus' },
@@ -1362,6 +1363,7 @@
           if (currentFilter === 'cat_hope' && !cat.includes('hope')) return false;
         } else if (currentSuite === 'motivation_tales') {
           const cat = (item.category || '').toLowerCase();
+          if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
           if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
           if (currentFilter === 'cat_discipline' && !cat.includes('discipline')) return false;
           if (currentFilter === 'cat_perseverance' && !cat.includes('persistence')) return false;
@@ -2068,6 +2070,7 @@ ${item.description}`;
       const coverUrl = item.cover_url || '';
       const downloadName = `mcr_verification_motivation_${String(ep).padStart(3, '0')}.jpg`;
       const isReady = item.status && item.status.includes('READY');
+      const isScheduled = item.status && item.status.includes('SCHEDULED');
 
       return `
         <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-motivation_tales-${ep}">
@@ -2077,12 +2080,12 @@ ${item.description}`;
               <span class="cat-badge" style="background: rgba(255, 184, 0, 0.12); color: #FFD700; border: 1px solid rgba(255, 184, 0, 0.3);">⚡ ${escapeHtml(item.category)}</span>
               <span class="cat-badge">🌀 The Loop Minimalist Animation</span>
               <span class="slot-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; font-weight: 700;">🕒 ${escapeHtml(item.target_drop || item.slot || '21:30 IST (Mon-Fri)')}</span>
-              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">▶️ Live Short</a>` : ''}
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short')}</a>` : ''}
               <a href="${item.playlist_url || 'https://www.youtube.com/playlist?list=PLePHexsR8nF4'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFD700; border: 1px solid rgba(255, 184, 0, 0.4); text-decoration: none; font-weight: 700;">📑 Motivation Playlist</a>
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('motivation_tales', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (isReady ? 'Ready 🚀' : 'Queued ⏳')}</span>
+              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
             </label>
           </div>
 

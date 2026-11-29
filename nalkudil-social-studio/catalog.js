@@ -10861,13 +10861,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "NlpcTVodUY8",
       "youtube_url": "https://youtube.com/shorts/NlpcTVodUY8",
-      "views": 181,
+      "views": 182,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 2,
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
-      "view_count": 181
+      "view_count": 182
     },
     {
       "episode": 3,
@@ -13390,8 +13390,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 43,
-      "view_count": 43
+      "views": 46,
+      "view_count": 46
     },
     {
       "episode": 52,

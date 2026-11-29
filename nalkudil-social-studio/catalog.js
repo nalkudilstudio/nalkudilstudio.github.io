@@ -10015,7 +10015,8 @@ window.PUBLISHING_CATALOG = {
       "slide1_filename": "SidIsha_Day_29_Slide1_Art.jpg",
       "slide2_url": "assets/sid_isha/slide2/day_29.jpg",
       "slide2_filename": "SidIsha_Day_29_Slide2_Story.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
+      "instagram_url": "https://www.instagram.com/p/DgUAJ4sD1Qz/",
       "slide1_alt": "An emotional nighttime photograph inside a warm modern penthouse apartment overlooking a rain-swept European city skyline, showing a woman with wet eyelashes leaning her forehead against a man's chest in pure relief. A text overlay at the top reads \"I’m still your glowing queen. Only yours.\" alongside a circular author portrait badge in the lower right corner.",
       "slide2_alt": "A dark, vintage-framed micro-fiction reading slide titled \"Only Yours\" by author Saravanakumar Murugan, from the Sid and Isha 30-day Drabble series. The story narrates Isha showing Sid a suitor's proposal sent by her family, choosing instead to step into his arms and whisper that after all the years, she has only ever belonged to him. An illustrated footer banner displays \"SIDISHA: HOME WAS YOU\" featuring two school students with bicycles on an evening street."
     },

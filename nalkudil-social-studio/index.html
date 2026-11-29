@@ -947,7 +947,7 @@
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('two_seconds', this)">
         <span>🤍 Heal By Words</span>
-        <span class="tab-count" id="count-two-seconds">5</span>
+        <span class="tab-count" id="count-two-seconds">50</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('comic_tales', this)">
         <span>⚖️ Karma Court</span>
@@ -1243,8 +1243,9 @@
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'motivation_tales') {
+        const motCount = (catalog.motivation_tales || []).length;
         chips.push(
-          { id: 'all', label: 'All (50)' },
+          { id: 'all', label: `All (${motCount})` },
           { id: 'ready', label: '🚀 Ready' },
           { id: 'cat_discipline', label: '🛡️ Discipline & Habits' },
           { id: 'cat_perseverance', label: '⛏️ Persistence & Focus' },
@@ -1269,8 +1270,9 @@
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'comic_tales') {
+        const ctCount = (catalog.comic_tales || []).length;
         chips.push(
-          { id: 'all', label: 'All (50)' },
+          { id: 'all', label: `All (${ctCount})` },
           { id: 'ready', label: '🚀 Ready' },
           { id: 'cat_traffic', label: '🚗 Traffic & Road' },
           { id: 'cat_digital', label: '📱 Digital & Social' },

@@ -1865,8 +1865,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 59 / 100: Model Cards — (Day 59/100) The 'Nutrition Label' for AI Models\n\nDive into today's bite-sized AI architecture breakdown! We unpack Model Cards with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 59 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "bGSjruIu9D4",
       "youtube_url": "https://youtube.com/shorts/bGSjruIu9D4",
-      "views": 239,
-      "view_count": 239,
+      "views": 240,
+      "view_count": 240,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13390,8 +13390,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 63,
-      "view_count": 63
+      "views": 71,
+      "view_count": 71
     },
     {
       "episode": 52,

@@ -10032,7 +10032,7 @@ window.PUBLISHING_CATALOG = {
       "slide1_filename": "SidIsha_Day_30_Slide1_Art.jpg",
       "slide2_url": "assets/sid_isha/slide2/day_30.jpg",
       "slide2_filename": "SidIsha_Day_30_Slide2_Story.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "slide1_alt": "A magnificent traditional South Indian temple wedding photograph bathed in sacred agni firelight and golden marigolds, showing a radiant bride in a silk saree and a groom in traditional veshti smiling with tears of joy. A text overlay at the top reads \"You were never just a place. Home was always you.\" alongside a circular author portrait badge in the lower right corner.",
       "slide2_alt": "A dark, vintage-framed micro-fiction reading slide titled \"Home Was You\" by author Saravanakumar Murugan, from the Sid and Isha 30-day Drabble series. The story narrates the grand culmination of Sid and Isha's journey at a South Indian temple wedding, where as sacred nadaswaram pipes soar and the mangalsutra is tied, they realize that home was never a place—it was always each other. An illustrated footer banner displays \"SIDISHA: HOME WAS YOU\" featuring two school students with bicycles on an evening street."
     }
@@ -10048,7 +10048,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_051.jpg",
       "cover_filename": "cover_tale_051.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 52,
@@ -10061,7 +10061,7 @@ window.PUBLISHING_CATALOG = {
       "cover_url": "assets/the_loop/cover_tale_052.jpg",
       "cover_filename": "cover_tale_052.jpg",
       "status": "PUBLISHED",
-      "instagram_url": "https://www.instagram.com/reel/DfKcK-3CEuJ/"
+      "instagram_url": "https://www.instagram.com/p/DgUAJ4sD1Qz/"
     },
     {
       "episode": 53,
@@ -10073,7 +10073,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_053.jpg",
       "cover_filename": "cover_tale_053.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 54,
@@ -10085,7 +10085,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_054.jpg",
       "cover_filename": "cover_tale_054.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 55,
@@ -10097,7 +10097,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_055.jpg",
       "cover_filename": "cover_tale_055.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 56,
@@ -10109,7 +10109,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_056.jpg",
       "cover_filename": "cover_tale_056.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 57,
@@ -10121,7 +10121,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_057.jpg",
       "cover_filename": "cover_tale_057.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 58,
@@ -10134,7 +10134,7 @@ window.PUBLISHING_CATALOG = {
       "cover_url": "assets/the_loop/cover_tale_058.jpg",
       "cover_filename": "cover_tale_058.jpg",
       "status": "PUBLISHED",
-      "instagram_url": "https://www.instagram.com/reel/DfKcK-3CEuJ/"
+      "instagram_url": "https://www.instagram.com/p/DgUAJ4sD1Qz/"
     },
     {
       "episode": 59,
@@ -10146,7 +10146,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_059.jpg",
       "cover_filename": "cover_tale_059.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 60,
@@ -10158,7 +10158,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_060.jpg",
       "cover_filename": "cover_tale_060.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 61,
@@ -10170,7 +10170,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_061.jpg",
       "cover_filename": "cover_tale_061.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 62,
@@ -10182,7 +10182,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_062.jpg",
       "cover_filename": "cover_tale_062.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 63,
@@ -10194,7 +10194,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_063.jpg",
       "cover_filename": "cover_tale_063.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 64,
@@ -10206,7 +10206,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_064.jpg",
       "cover_filename": "cover_tale_064.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 65,
@@ -10218,7 +10218,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_065.jpg",
       "cover_filename": "cover_tale_065.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 66,
@@ -10230,7 +10230,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_066.jpg",
       "cover_filename": "cover_tale_066.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 67,
@@ -10242,7 +10242,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_067.jpg",
       "cover_filename": "cover_tale_067.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 68,
@@ -10254,7 +10254,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_068.jpg",
       "cover_filename": "cover_tale_068.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 69,
@@ -10266,7 +10266,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_069.jpg",
       "cover_filename": "cover_tale_069.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 70,
@@ -10278,7 +10278,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_070.jpg",
       "cover_filename": "cover_tale_070.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 71,
@@ -10290,7 +10290,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_071.jpg",
       "cover_filename": "cover_tale_071.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 72,
@@ -10302,7 +10302,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_072.jpg",
       "cover_filename": "cover_tale_072.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 73,
@@ -10314,7 +10314,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_073.jpg",
       "cover_filename": "cover_tale_073.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 74,
@@ -10326,7 +10326,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_074.jpg",
       "cover_filename": "cover_tale_074.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 75,
@@ -10338,7 +10338,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_075.jpg",
       "cover_filename": "cover_tale_075.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 76,
@@ -10350,7 +10350,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_076.jpg",
       "cover_filename": "cover_tale_076.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 77,
@@ -10362,7 +10362,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_077.jpg",
       "cover_filename": "cover_tale_077.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 78,
@@ -10374,7 +10374,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_078.jpg",
       "cover_filename": "cover_tale_078.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 79,
@@ -10386,7 +10386,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_079.jpg",
       "cover_filename": "cover_tale_079.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 80,
@@ -10398,7 +10398,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_080.jpg",
       "cover_filename": "cover_tale_080.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 81,
@@ -10410,7 +10410,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_081.jpg",
       "cover_filename": "cover_tale_081.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 82,
@@ -10422,7 +10422,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_082.jpg",
       "cover_filename": "cover_tale_082.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 83,
@@ -10434,7 +10434,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_083.jpg",
       "cover_filename": "cover_tale_083.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 84,
@@ -10446,7 +10446,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_084.jpg",
       "cover_filename": "cover_tale_084.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 85,
@@ -10458,7 +10458,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_085.jpg",
       "cover_filename": "cover_tale_085.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 86,
@@ -10470,7 +10470,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_086.jpg",
       "cover_filename": "cover_tale_086.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 87,
@@ -10482,7 +10482,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_087.jpg",
       "cover_filename": "cover_tale_087.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 88,
@@ -10494,7 +10494,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_088.jpg",
       "cover_filename": "cover_tale_088.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 89,
@@ -10506,7 +10506,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_089.jpg",
       "cover_filename": "cover_tale_089.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 90,
@@ -10518,7 +10518,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_090.jpg",
       "cover_filename": "cover_tale_090.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 91,
@@ -10530,7 +10530,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_091.jpg",
       "cover_filename": "cover_tale_091.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 92,
@@ -10542,7 +10542,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_092.jpg",
       "cover_filename": "cover_tale_092.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 93,
@@ -10554,7 +10554,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_093.jpg",
       "cover_filename": "cover_tale_093.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 94,
@@ -10566,7 +10566,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_094.jpg",
       "cover_filename": "cover_tale_094.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 95,
@@ -10578,7 +10578,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_095.jpg",
       "cover_filename": "cover_tale_095.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 96,
@@ -10590,7 +10590,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_096.jpg",
       "cover_filename": "cover_tale_096.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 97,
@@ -10602,7 +10602,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_097.jpg",
       "cover_filename": "cover_tale_097.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 98,
@@ -10614,7 +10614,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_098.jpg",
       "cover_filename": "cover_tale_098.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 99,
@@ -10626,7 +10626,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_099.jpg",
       "cover_filename": "cover_tale_099.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     },
     {
       "episode": 100,
@@ -10638,7 +10638,7 @@ window.PUBLISHING_CATALOG = {
       "alt_text": "",
       "cover_url": "assets/the_loop/cover_tale_100.jpg",
       "cover_filename": "cover_tale_100.jpg",
-      "status": "QUEUED ⏳"
+      "status": "PUBLISHED"
     }
   ],
   "sarav_trends": [

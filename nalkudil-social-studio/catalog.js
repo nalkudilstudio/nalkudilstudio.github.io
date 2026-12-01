@@ -1866,8 +1866,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 59 / 100: Model Cards — (Day 59/100) The 'Nutrition Label' for AI Models\n\nDive into today's bite-sized AI architecture breakdown! We unpack Model Cards with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 59 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "bGSjruIu9D4",
       "youtube_url": "https://youtube.com/shorts/bGSjruIu9D4",
-      "views": 1100,
-      "view_count": 1100,
+      "views": 1200,
+      "view_count": 1200,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -3572,8 +3572,8 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
-      "views": 587,
-      "view_count": 587
+      "views": 586,
+      "view_count": 586
     },
     {
       "episode": 26,
@@ -4375,8 +4375,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "jpTjYm_jvwU",
       "youtube_url": "https://youtube.com/shorts/jpTjYm_jvwU",
       "target_drop": "PUBLISHED ✅",
-      "views": 86,
-      "view_count": 86
+      "views": 87,
+      "view_count": 87
     },
     {
       "episode": 56,
@@ -4427,8 +4427,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "9xdfIFzNRQM",
       "youtube_url": "https://youtube.com/shorts/9xdfIFzNRQM",
       "target_drop": "PUBLISHED ✅",
-      "views": 44,
-      "view_count": 44
+      "views": 77,
+      "view_count": 77
     },
     {
       "episode": 58,
@@ -10815,9 +10815,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 538,
+      "views": 542,
       "slug": "pavement_rider",
-      "view_count": 538
+      "view_count": 542
     },
     {
       "episode": 11,
@@ -10842,8 +10842,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/saUMcfAp-w0",
       "youtube_id": "saUMcfAp-w0",
-      "views": 492,
-      "view_count": 492
+      "views": 493,
+      "view_count": 493
     },
     {
       "episode": 2,
@@ -10864,13 +10864,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "NlpcTVodUY8",
       "youtube_url": "https://youtube.com/shorts/NlpcTVodUY8",
-      "views": 364,
+      "views": 368,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 2,
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
-      "view_count": 364
+      "view_count": 368
     },
     {
       "episode": 3,
@@ -10923,9 +10923,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "TljeAH59mio",
       "youtube_url": "https://youtube.com/shorts/TljeAH59mio",
       "target_drop": "PUBLISHED ✅",
-      "views": 160,
+      "views": 164,
       "slug": "traffic_reels_addict",
-      "view_count": 160
+      "view_count": 164
     },
     {
       "episode": 5,
@@ -12547,8 +12547,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_042.jpg",
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
-      "views": 362,
-      "view_count": 362
+      "views": 360,
+      "view_count": 360
     },
     {
       "episode": 12,
@@ -12672,13 +12672,15 @@ window.PUBLISHING_CATALOG = {
       "description": "\"If you don't build your own dream, someone else will hire you to build theirs.\"\n\n⚡ THE HAMSTER WHEEL:\n- Pedaling furiously inside someone else's machine powers their skyscraper.\n- Stepping off, picking up your tools, and assembling your own engine powers your freedom.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\n#Shorts #Motivation #Entrepreneurship #FinancialFreedom #BreakTheWheel #TheLoop",
       "tags": "shorts, motivation, entrepreneurship, rat race, financial freedom, build systems, dream building, the loop, theloopvid",
       "pinned_comment": "👇 Are you building your dream or someone else's? ⚙️💬",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
-      "target_drop": "Wed, Dec 02 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "priority_rank": 8,
-      "youtube_id": null,
-      "youtube_url": null
+      "youtube_id": "UwWJqcyxwe0",
+      "youtube_url": "https://youtube.com/shorts/UwWJqcyxwe0",
+      "views": 82,
+      "view_count": 82
     },
     {
       "episode": 18,
@@ -13393,8 +13395,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 212,
-      "view_count": 212
+      "views": 219,
+      "view_count": 219
     },
     {
       "episode": 52,
@@ -13619,8 +13621,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "h_M1JgslDoQ",
       "youtube_url": "https://youtube.com/shorts/h_M1JgslDoQ",
-      "views": 24,
-      "view_count": 24
+      "views": 25,
+      "view_count": 25
     },
     {
       "episode": 5,
@@ -13650,8 +13652,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "Bg_VQlm-9jY",
       "youtube_url": "https://youtube.com/shorts/Bg_VQlm-9jY",
-      "views": null,
-      "view_count": null
+      "views": 5,
+      "view_count": 5
     },
     {
       "episode": 6,
@@ -13677,10 +13679,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 01, 2026 @ 5:30 PM IST ⏳",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "Tw1eNFiQa0M",
-      "youtube_url": "https://youtube.com/shorts/Tw1eNFiQa0M"
+      "youtube_url": "https://youtube.com/shorts/Tw1eNFiQa0M",
+      "views": 5,
+      "view_count": 5
     },
     {
       "episode": 7,

@@ -15222,7 +15222,7 @@ window.PUBLISHING_CATALOG = {
         "Action doesn't need courage,",
         "it just requires movement."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_03_blackout_dark_phonk.mp3",
       "title": "Overthinking vs Action: Who Wins the Day? #Shorts",
       "description": "Overthinking vs Action — which one actually wins? ⚡\n\nOverthinking is just fear wearing a sophisticated disguise. Action doesn't need courage, it just requires movement.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, overthinking vs action, overthinking, action, overthinking & momentum, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -15334,7 +15334,7 @@ window.PUBLISHING_CATALOG = {
         "Just focus on one stride;",
         "clarity waits behind the step."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_02_hard_drift_phonk.mp3",
       "title": "Waiting for Clarity vs Walking Through Fog #Shorts",
       "description": "Waiting vs Walking — which one actually wins? ⚡\n\nThe fog feels heavy today. You cannot see the end. Just focus on one stride; clarity waits behind the step.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, waiting vs walking, waiting, walking, overcoming confusion, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -15446,7 +15446,7 @@ window.PUBLISHING_CATALOG = {
         "Lay down what isn't yours;",
         "breathe in your own freedom."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_01_rage_mode_phonk.mp3",
       "title": "Carrying Everyone vs Protecting Your Peace #Shorts",
       "description": "Their Weight vs Yours — which one actually wins? ⚡\n\nYou carried everyone else today. Your shoulders ache with silence. Lay down what isn't yours; breathe in your own freedom.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, their weight vs yours, their weight, yours, releasing burdens, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -15558,7 +15558,7 @@ window.PUBLISHING_CATALOG = {
         "Gold seals the broken seams;",
         "nothing shatters a determined spirit."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_03_blackout_dark_phonk.mp3",
       "title": "Broken Shield vs Golden Seams #Shorts",
       "description": "Cracks vs Gold — which one actually wins? ⚡\n\nLife hit hard once more. Cracks show upon your shield. Gold seals the broken seams; nothing shatters a determined spirit.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, cracks vs gold, cracks, gold, tenacity, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -15670,7 +15670,7 @@ window.PUBLISHING_CATALOG = {
         "Protect your sacred mental space;",
         "rest is a powerful discipline."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_02_hard_drift_phonk.mp3",
       "title": "Explaining Yourself vs Quiet Boundaries #Shorts",
       "description": "Explaining vs Protecting — which one actually wins? ⚡\n\nStop explaining your quiet boundaries. Not every battle needs you. Protect your sacred mental space; rest is a powerful discipline.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, explaining vs protecting, explaining, protecting, boundaries, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -15782,7 +15782,7 @@ window.PUBLISHING_CATALOG = {
         "You choose what rents space;",
         "fill thoughts with pure focus."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_01_rage_mode_phonk.mp3",
       "title": "Rent-Free Doubt vs Locked Focus #Shorts",
       "description": "Doubt vs Focus — which one actually wins? ⚡\n\nNegative words echo so loud. Shut the iron door tightly. You choose what rents space; fill thoughts with pure focus.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, doubt vs focus, doubt, focus, mental fortitude, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -15894,7 +15894,7 @@ window.PUBLISHING_CATALOG = {
         "Tears cleanse your tired vision;",
         "strength returns with tomorrow's sun."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_03_blackout_dark_phonk.mp3",
       "title": "Bottled Pain vs Honest Release #Shorts",
       "description": "Bottled vs Released — which one actually wins? ⚡\n\nHolding water makes stones crack. Release what feels too heavy. Tears cleanse your tired vision; strength returns with tomorrow's sun.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, bottled vs released, bottled, released, emotional strength, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -16006,7 +16006,7 @@ window.PUBLISHING_CATALOG = {
         "Integrity lives in secret acts;",
         "honor what you swore silently."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_02_hard_drift_phonk.mp3",
       "title": "Public Image vs Secret Integrity #Shorts",
       "description": "Image vs Integrity — which one actually wins? ⚡\n\nPromises whispered to yourself count. Never compromise your inner word. Integrity lives in secret acts; honor what you swore silently.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, image vs integrity, image, integrity, integrity, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -16118,7 +16118,7 @@ window.PUBLISHING_CATALOG = {
         "Give without counting the tally;",
         "abundance flourishes in open hands."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_01_rage_mode_phonk.mp3",
       "title": "Keeping Score vs Open Hands #Shorts",
       "description": "Tally vs Kindness — which one actually wins? ⚡\n\nKind words cost absolutely nothing. Generosity circles back in time. Give without counting the tally; abundance flourishes in open hands.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, tally vs kindness, tally, kindness, karma & kindness, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -16230,7 +16230,7 @@ window.PUBLISHING_CATALOG = {
         "Hold the lantern high today;",
         "lead them through the dark."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_03_blackout_dark_phonk.mp3",
       "title": "Shaking Legs vs Holding the Lantern #Shorts",
       "description": "Fear vs Leadership — which one actually wins? ⚡\n\nSomeone looks up to you, even when your legs shake. Hold the lantern high today; lead them through the dark.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, fear vs leadership, fear, leadership, leadership, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -16342,7 +16342,7 @@ window.PUBLISHING_CATALOG = {
         "Water the garden and wait;",
         "harvest arrives right on time."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_02_hard_drift_phonk.mp3",
       "title": "Forcing the Harvest vs Trusting Timing #Shorts",
       "description": "Forcing vs Timing — which one actually wins? ⚡\n\nForcing fruit will taste bitter. Seasons know their exact cue. Water the garden and wait; harvest arrives right on time.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, forcing vs timing, forcing, timing, faith & surrender, mindset comparison, self discipline, personal growth, motivational shorts, shorts",
@@ -16454,7 +16454,7 @@ window.PUBLISHING_CATALOG = {
         "Through trials, joy, and storm,",
         "love remains the solid home."
       ],
-      "audio_track": "track_05_cinematic_inspiring.mp3",
+      "audio_track": "track_01_rage_mode_phonk.mp3",
       "title": "Distance & Storms vs Solid Devotion #Shorts",
       "description": "Distance vs Devotion — which one actually wins? ⚡\n\nNo distance can break this. Two souls tied by purpose. Through trials, joy, and storm, love remains the solid home.\n\nSubscribe to Mindful Palace (@mindfulpalace) for daily high-stakes mindset comparisons.\n\n#MindfulPalace #MotivationTales #Shorts #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, motivation tales, distance vs devotion, distance, devotion, love & devotion, mindset comparison, self discipline, personal growth, motivational shorts, shorts",

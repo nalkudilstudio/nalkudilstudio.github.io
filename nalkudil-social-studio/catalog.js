@@ -11099,14 +11099,14 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_013.jpg",
       "cover_filename": "cover_comic_013.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 13,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
-      "views": null
+      "target_drop": "PUBLISHED ✅",
+      "youtube_url": "https://youtube.com/shorts/_fGDYm3mewA",
+      "youtube_id": "_fGDYm3mewA",
+      "views": "0"
     },
     {
       "episode": 14,
@@ -11124,13 +11124,13 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_014.jpg",
       "cover_filename": "cover_comic_014.jpg",
-      "status": "READY 🚀",
+      "status": "SCHEDULED ⏳",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 14,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
+      "target_drop": "Wed, Dec 02 @ 9:00 PM IST",
+      "youtube_url": "https://youtube.com/shorts/_WHKmal6na0",
+      "youtube_id": "_WHKmal6na0",
       "views": null
     },
     {

@@ -1274,6 +1274,7 @@
         const ctCount = (catalog.comic_tales || []).length;
         chips.push(
           { id: 'all', label: `All (${ctCount})` },
+          { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'ready', label: '🚀 Ready' },
           { id: 'cat_traffic', label: '🚗 Traffic & Road' },
           { id: 'cat_digital', label: '📱 Digital & Social' },
@@ -1371,6 +1372,7 @@
           if (currentFilter === 'cat_systems' && !(cat.includes('system') || cat.includes('leverage'))) return false;
         } else if (currentSuite === 'comic_tales') {
           const cat = item.category || '';
+          if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
           if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
           if (currentFilter === 'cat_traffic' && !cat.includes('போக்குவரத்து')) return false;
           if (currentFilter === 'cat_digital' && !cat.includes('டிஜிட்டல்')) return false;
@@ -1927,6 +1929,7 @@
       const coverUrl = item.cover_url || '';
       const downloadName = item.cover_filename || `cover_comic_${String(ep).padStart(3, '0')}.jpg`;
       const isReady = item.status === 'READY 🚀';
+      const isScheduled = item.status && item.status.includes('SCHEDULED');
 
       return `
         <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-comic_tales-${ep}">
@@ -1937,11 +1940,11 @@
               <span class="cat-badge">🏛️ Melogam Justice</span>
               <span class="cat-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; border: 1px solid rgba(255, 184, 0, 0.3); font-weight: 700;">🎭 @நம்மஊருடிராமா</span>
               <span class="slot-badge">🕒 13:30 IST Lunchtime Drop</span>
-              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">${isPublished ? '▶️ Live Short' : '▶️ Preview Short'}</a>` : ''}
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);'} text-decoration: none; font-weight: 700;">${isPublished ? '▶️ Live Short' : (isScheduled ? '⏳ Scheduled Short' : '▶️ Preview Short')}</a>` : ''}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('comic_tales', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (isReady ? 'Ready 🚀' : 'Queued ⏳')}</span>
+              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
             </label>
           </div>
 
@@ -1951,7 +1954,7 @@
                 ${coverUrl ? `<img src="${coverUrl}" alt="Case ${ep} Cover" loading="lazy">` : `<div class="thumb-placeholder"><span>⚖️</span><span>Karma Court Case ${ep}</span></div>`}
               </div>
               ${coverUrl ? `<a href="${coverUrl}" download="${downloadName}" class="btn-download-direct">⬇️ Download Shorts Cover</a>` : ''}
-              ${isReady ? `<div style="margin-top: 6px; text-align: center; font-size: 11px; color: var(--green); font-weight: 700;">✅ Master V6 Ready</div>` : `<div style="margin-top: 6px; text-align: center; font-size: 11px; color: var(--amber); font-weight: 600;">⏳ Dialogue Staged</div>`}
+              ${isReady ? `<div style="margin-top: 6px; text-align: center; font-size: 11px; color: var(--green); font-weight: 700;">✅ Master V8 Ready</div>` : (isScheduled ? `<div style="margin-top: 6px; text-align: center; font-size: 11px; color: #F59E0B; font-weight: 700;">⏳ ${escapeHtml(item.target_drop || 'Scheduled')}</div>` : `<div style="margin-top: 6px; text-align: center; font-size: 11px; color: var(--amber); font-weight: 600;">⏳ Dialogue Staged</div>`)}
             </div>
 
             <div class="content-box">

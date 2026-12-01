@@ -15179,9 +15179,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 Discipline — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Closure got me today — tomorrow is mine",
+          "🧱 Closure got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_001_discipline_vs_closure_master.mp4",
       "cover_filename": "cover_mindful_palace_001.jpg",
@@ -15216,7 +15217,8 @@ window.PUBLISHING_CATALOG = {
         "image_filename": "community_mp_002.jpg",
         "image_url": "assets/mindful_palace/community_mp_002.jpg",
         "post_text": "🌙 Quiet 9:00 PM Check-In (Loyalty vs Self-Respect)\n\n\"Blind loyalty drains your quiet strength. People test how far you will bend until self-respect draws the final line and walks away without explaining why.\"\n\nAll is well with your focus tonight?\nDrop ❤️ if you're rebuilding, or ⚡ if you're locked in.\n\n#MindfulPalace #Motivation #MindsetReset",
-        "poll_options": []
+        "poll_options": [],
+        "explanation": "Take a quiet breath tonight—you don't have to fix everything at once. Subscribe to @MindfulPalace for daily 9:00 PM IST resets! ⚡"
       },
       "video_filename": "mindful_palace_002_loyalty_vs_self_respect_master.mp4",
       "cover_filename": "cover_mindful_palace_002.jpg",
@@ -15254,9 +15256,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 Action — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Overthinking got me today — tomorrow is mine",
+          "🧱 Overthinking got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_003_overthinking_vs_action_master.mp4",
       "cover_filename": "cover_mindful_palace_003.jpg",
@@ -15294,9 +15297,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 Silent Battles — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Loud Applause got me today — tomorrow is mine",
+          "🧱 Loud Applause got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_004_applause_vs_silence_master.mp4",
       "cover_filename": "cover_mindful_palace_004.jpg",
@@ -15334,9 +15338,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 1 Priority — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Cheap Hype got me today — tomorrow is mine",
+          "🧱 Cheap Hype got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_005_priority_vs_motivation_master.mp4",
       "cover_filename": "cover_mindful_palace_005.jpg",
@@ -15374,9 +15379,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 In The Dark — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Spotlight got me today — tomorrow is mine",
+          "🧱 Spotlight got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_006_darkness_vs_spotlight_master.mp4",
       "cover_filename": "cover_mindful_palace_006.jpg",
@@ -15411,7 +15417,8 @@ window.PUBLISHING_CATALOG = {
         "image_filename": "community_mp_007.jpg",
         "image_url": "assets/mindful_palace/community_mp_007.jpg",
         "post_text": "🌙 Quiet 9:00 PM Check-In (Waiting vs Walking)\n\n\"The fog feels heavy today. You cannot see the end. Just focus on one stride; clarity waits behind the step.\"\n\nAll is well with your focus tonight?\nDrop ❤️ if you're rebuilding, or ⚡ if you're locked in.\n\n#MindfulPalace #Motivation #MindsetReset",
-        "poll_options": []
+        "poll_options": [],
+        "explanation": "Take a quiet breath tonight—you don't have to fix everything at once. Subscribe to @MindfulPalace for daily 9:00 PM IST resets! ⚡"
       },
       "video_filename": "mindful_palace_007_waiting_vs_walking_master.mp4",
       "cover_filename": "cover_mindful_palace_007.jpg",
@@ -15449,9 +15456,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 Rise Again — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Staying Down got me today — tomorrow is mine",
+          "🧱 Staying Down got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_008_falling_vs_rising_master.mp4",
       "cover_filename": "cover_mindful_palace_008.jpg",
@@ -15486,7 +15494,8 @@ window.PUBLISHING_CATALOG = {
         "image_filename": "community_mp_009.jpg",
         "image_url": "assets/mindful_palace/community_mp_009.jpg",
         "post_text": "🌙 Quiet 9:00 PM Check-In (Noise vs Roots)\n\n\"The outside noise screams loud. Anchor your soul right now. Storms cannot shake steady roots; peace is your quiet weapon.\"\n\nAll is well with your focus tonight?\nDrop ❤️ if you're rebuilding, or ⚡ if you're locked in.\n\n#MindfulPalace #Motivation #MindsetReset",
-        "poll_options": []
+        "poll_options": [],
+        "explanation": "Take a quiet breath tonight—you don't have to fix everything at once. Subscribe to @MindfulPalace for daily 9:00 PM IST resets! ⚡"
       },
       "video_filename": "mindful_palace_009_noise_vs_roots_master.mp4",
       "cover_filename": "cover_mindful_palace_009.jpg",
@@ -15524,9 +15533,10 @@ window.PUBLISHING_CATALOG = {
         "poll_options": [
           "🔥 Masterpiece — locked in today",
           "⚖️ Caught in the middle, resetting now",
-          "🧱 Raw Flaws got me today — tomorrow is mine",
+          "🧱 Raw Flaws got me — tomorrow is mine",
           "👀 Just watched tonight's 9 PM Short"
-        ]
+        ],
+        "explanation": "Whichever side won today, awareness is step one. Reset and stack tomorrow! 📌 New @MindfulPalace Short drops daily at 9:00 PM IST ⚡"
       },
       "video_filename": "mindful_palace_010_flaws_vs_mastery_master.mp4",
       "cover_filename": "cover_mindful_palace_010.jpg",

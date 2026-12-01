@@ -2204,21 +2204,49 @@ ${item.description}`;
                 🏛️ 1-Click Copy Mindful Palace Packet (Title + Desc + Tags + Comment)
               </button>
 
-              ${cp ? `
-              <details class="field-drawer" style="margin-top: 8px;">
-                <summary>
-                  <span>📣 Daily Community Post (${escapeHtml(cp.type || '')})</span>
-                  <span>▾</span>
-                </summary>
-                <div class="field-drawer-body">
-                  <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
-                    <button class="btn-copy gold" onclick="copyCardField('mindful_palace', ${ep}, 'community_post', this)">📋 Copy Post + Poll</button>
-                    ${cp.image_url ? `<a href="${cp.image_url}" download="${cp.image_filename}" class="btn-copy cyan" style="text-decoration:none; display:inline-flex; align-items:center;">⬇️ Download 1:1 Card</a>` : ''}
+              ${cp ? (() => {
+                const cpOpts = cp.poll_options || [];
+                const cpOptsHtml = cpOpts.map((opt, i) => {
+                  const optChar = String.fromCharCode(65 + i);
+                  const charCount = opt.length;
+                  const isTooLong = charCount > 65;
+                  return `
+                    <div class="poll-opt-item" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 5px; padding: 8px 12px; font-size: 13.5px; background: rgba(255, 255, 255, 0.05); border-radius: 8px;">
+                      <span style="flex: 1; line-height: 1.4; color: #F1F5F9;">
+                        <b style="color: var(--gold);">${optChar})</b> ${escapeHtml(opt)}
+                        <span style="font-size: 11px; color: ${isTooLong ? '#EF4444' : '#94A3B8'}; margin-left: 8px; font-weight: 600;">(${charCount}/65 chars)</span>
+                      </span>
+                      <button class="btn-copy" style="padding: 4px 10px; font-size: 11.5px; font-weight: 700; min-height: 28px; white-space: nowrap;" onclick="copyCardField('mindful_palace', ${ep}, 'poll_opt_${i}', this)">
+                        📋 Copy ${optChar}
+                      </button>
+                    </div>
+                  `;
+                }).join('');
+                return `
+                <div class="poll-box" style="margin-top: 10px; padding: 14px; background: rgba(10, 16, 28, 0.95); border: 1px solid rgba(0, 240, 255, 0.35); border-radius: 14px;">
+                  <div class="poll-header" style="margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+                    <span class="poll-title" style="font-size: 13px; font-weight: 800; color: var(--cyan); letter-spacing: 0.6px;">📣 ${escapeHtml(cp.type || 'Daily Community Post')}</span>
+                    <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                      ${cp.image_url ? `<a href="${cp.image_url}" download="${cp.image_filename}" class="btn-copy cyan" style="padding: 5px 12px; font-size: 12px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center;">⬇️ Download 1:1 Card</a>` : ''}
+                      <button class="btn-copy cyan" style="padding: 5px 12px; font-size: 12px; font-weight: 700;" onclick="copyCardField('mindful_palace', ${ep}, 'community_post', this)">📋 Copy Full Post Packet</button>
+                    </div>
                   </div>
-                  <b>Post Text:</b><br>${escapeHtml(cp.post_text || '').replace(/\n/g, '<br>')}<br>
-                  ${cp.poll_options && cp.poll_options.length ? `<br><b>Poll Options:</b><br>${cp.poll_options.map(o => '• ' + escapeHtml(o)).join('<br>')}` : ''}
-                </div>
-              </details>` : ''}
+                  <p class="poll-question-text" style="font-size: 14px; font-weight: 600; line-height: 1.5; color: #FFFFFF; margin: 6px 0 10px 0; white-space: pre-wrap;">${escapeHtml(cp.post_text || '')}</p>
+                  ${cpOpts.length ? `<div class="poll-options-list" style="gap: 6px;">${cpOptsHtml}</div>` : ''}
+                  <div class="poll-actions-row" style="margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button class="btn-copy gold" style="font-size: 12px; padding: 6px 14px; font-weight: 700;" onclick="copyCardField('mindful_palace', ${ep}, 'poll_question', this)">📋 Copy Title / Question</button>
+                    ${cpOpts.length ? `<button class="btn-copy" style="font-size: 12px; padding: 6px 14px;" onclick="copyCardField('mindful_palace', ${ep}, 'poll_options', this)">📋 Copy All Options (A-D)</button>` : ''}
+                  </div>
+                  ${cp.explanation ? `
+                  <div class="poll-explanation-box" style="background: rgba(16, 185, 129, 0.08); border-left: 3px solid #10B981; border-radius: 8px; padding: 12px 14px; margin-top: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                      <span style="font-size: 11.5px; font-weight: 800; color: #10B981; text-transform: uppercase; letter-spacing: 0.5px;">💡 Reflection / Pin Note</span>
+                      <button class="btn-copy" style="background: rgba(16, 185, 129, 0.22); border-color: rgba(16, 185, 129, 0.5); color: #6EE7B7; padding: 4px 12px; font-size: 11.5px; font-weight: 700; min-height: 26px;" onclick="copyCardField('mindful_palace', ${ep}, 'poll_explanation', this)">📋 Copy Explanation</button>
+                    </div>
+                    <p style="font-size: 13px; line-height: 1.5; color: #E2E8F0; margin: 0; font-weight: 500;">${escapeHtml(cp.explanation)}</p>
+                  </div>` : ''}
+                </div>`;
+              })() : ''}
             </div>
           </div>
         </article>
@@ -2352,31 +2380,31 @@ ${item.description}`;
           label = 'Full Poll';
           break;
         case 'poll_question':
-          text = (item.poll && item.poll.question) ? item.poll.question : '';
+          text = (item.poll && item.poll.question) ? item.poll.question : ((item.community_post && item.community_post.post_text) ? item.community_post.post_text : '');
           label = 'Poll Question';
           break;
         case 'poll_explanation':
-          text = (item.poll && item.poll.explanation) ? item.poll.explanation : '';
+          text = (item.poll && item.poll.explanation) ? item.poll.explanation : ((item.community_post && item.community_post.explanation) ? item.community_post.explanation : '');
           label = 'Quiz Explanation';
           break;
         case 'poll_options':
-          text = (item.poll && item.poll.options) ? item.poll.options.join('\n') : '';
+          text = (item.poll && item.poll.options) ? item.poll.options.join('\n') : ((item.community_post && item.community_post.poll_options) ? item.community_post.poll_options.join('\n') : '');
           label = 'Poll Options (A-D)';
           break;
         case 'poll_opt_0':
-          text = (item.poll && item.poll.options && item.poll.options[0]) ? item.poll.options[0] : '';
+          text = (item.poll && item.poll.options && item.poll.options[0]) ? item.poll.options[0] : ((item.community_post && item.community_post.poll_options && item.community_post.poll_options[0]) ? item.community_post.poll_options[0] : '');
           label = 'Option A';
           break;
         case 'poll_opt_1':
-          text = (item.poll && item.poll.options && item.poll.options[1]) ? item.poll.options[1] : '';
+          text = (item.poll && item.poll.options && item.poll.options[1]) ? item.poll.options[1] : ((item.community_post && item.community_post.poll_options && item.community_post.poll_options[1]) ? item.community_post.poll_options[1] : '');
           label = 'Option B';
           break;
         case 'poll_opt_2':
-          text = (item.poll && item.poll.options && item.poll.options[2]) ? item.poll.options[2] : '';
+          text = (item.poll && item.poll.options && item.poll.options[2]) ? item.poll.options[2] : ((item.community_post && item.community_post.poll_options && item.community_post.poll_options[2]) ? item.community_post.poll_options[2] : '');
           label = 'Option C';
           break;
         case 'poll_opt_3':
-          text = (item.poll && item.poll.options && item.poll.options[3]) ? item.poll.options[3] : '';
+          text = (item.poll && item.poll.options && item.poll.options[3]) ? item.poll.options[3] : ((item.community_post && item.community_post.poll_options && item.community_post.poll_options[3]) ? item.community_post.poll_options[3] : '');
           label = 'Option D';
           break;
         case 'whatsapp_post':

@@ -945,6 +945,10 @@
         <span>⚡ Motivation Tales</span>
         <span class="tab-count" id="count-motivation">56</span>
       </button>
+      <button class="nav-tab-btn" onclick="switchSuite('mindful_palace', this)">
+        <span>🏛️ Mindful Palace</span>
+        <span class="tab-count" id="count-mindful-palace">50</span>
+      </button>
       <button class="nav-tab-btn" onclick="switchSuite('two_seconds', this)">
         <span>🤍 Heal By Words</span>
         <span class="tab-count" id="count-two-seconds">50</span>
@@ -1038,6 +1042,7 @@
       two_seconds: 'nss_published_two_seconds',
       comic_tales: 'nss_published_comic_tales',
       motivation_tales: 'nss_published_motivation_tales',
+      mindful_palace: 'nss_published_mindful_palace',
       studio_apps: 'nss_published_studio_apps'
     };
 
@@ -1255,6 +1260,16 @@
           { id: 'pending', label: '⏳ Pending' },
           { id: 'published', label: '✅ Published' }
         );
+      } else if (currentSuite === 'mindful_palace') {
+        const mpCount = (catalog.mindful_palace || []).length;
+        chips.push(
+          { id: 'all', label: `All (${mpCount})` },
+          { id: 'ready', label: '🚀 Ready' },
+          { id: 'scheduled', label: '⏳ Scheduled' },
+          { id: 'queued', label: '📝 Queued' },
+          { id: 'pending', label: '⏳ Pending' },
+          { id: 'published', label: '✅ Published' }
+        );
       } else if (currentSuite === 'two_seconds') {
         const tsCount = (catalog.two_seconds || []).length;
         chips.push(
@@ -1370,6 +1385,10 @@
           if (currentFilter === 'cat_perseverance' && !cat.includes('persistence')) return false;
           if (currentFilter === 'cat_mindset' && !cat.includes('mindset')) return false;
           if (currentFilter === 'cat_systems' && !(cat.includes('system') || cat.includes('leverage'))) return false;
+        } else if (currentSuite === 'mindful_palace') {
+          if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
+          if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
+          if (currentFilter === 'queued' && !(item.status && item.status.includes('QUEUED'))) return false;
         } else if (currentSuite === 'comic_tales') {
           const cat = item.category || '';
           if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
@@ -1453,6 +1472,8 @@
           cardHtml = buildInklingIGCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'motivation_tales') {
           cardHtml = buildMotivationTalesCard(item, pubSet.has(item.episode));
+        } else if (currentSuite === 'mindful_palace') {
+          cardHtml = buildMindfulPalaceCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'comic_tales') {
           cardHtml = buildComicTalesCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'two_seconds') {
@@ -2126,6 +2147,64 @@ ${item.description}`;
       `;
     }
 
+    // Builder: Mindful Palace (@mindfulpalace)
+    function buildMindfulPalaceCard(item, isPublished) {
+      const ep = item.episode;
+      const coverUrl = item.cover_url || '';
+      const downloadName = item.cover_filename || `cover_mindful_palace_${String(ep).padStart(3, '0')}.jpg`;
+      const isReady = item.status && item.status.includes('READY');
+      const isScheduled = item.status && item.status.includes('SCHEDULED');
+      const scriptLines = Array.isArray(item.lines) ? item.lines.join(' / ') : '';
+
+      return `
+        <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-mindful_palace-${ep}">
+          <div class="card-top">
+            <div class="card-meta-left">
+              <span class="ep-badge gold" style="background: linear-gradient(135deg, #FFB800, #EC4899); color: #070B11; font-weight: 800;">EPISODE #${String(ep).padStart(2, '0')}</span>
+              <span class="cat-badge" style="background: rgba(255, 215, 0, 0.12); color: #FFD700; border: 1px solid rgba(255, 215, 0, 0.3);">🏛️ ${escapeHtml(item.comparison_hook || '')}</span>
+              <span class="cat-badge">${escapeHtml(item.theme || '')}</span>
+              <span class="slot-badge">⏱️ ${escapeHtml(String(item.duration_sec || 12))}s • @mindfulpalace</span>
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short')}</a>` : ''}
+            </div>
+            <label class="status-check-label ${isPublished ? 'checked' : ''}">
+              <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('mindful_palace', ${ep})">
+              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
+            </label>
+          </div>
+
+          <div class="card-grid">
+            <div class="media-box">
+              <div class="preview-thumb-wrap">
+                ${coverUrl ? `<img src="${coverUrl}" alt="Mindful Palace Ep ${ep} Cover" loading="lazy">` : `<div class="thumb-placeholder"><span>🏛️</span><span>Mindful Palace Ep ${ep}</span></div>`}
+              </div>
+              ${coverUrl ? `<a href="${coverUrl}" download="${downloadName}" class="btn-download-direct">⬇️ Download Cover</a>` : ''}
+              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isReady ? 'var(--green)' : 'var(--amber)'}; font-weight: 700;">${isReady ? '✅ V2 Kinetic Master Ready' : '⏳ Script Queued'}</div>
+            </div>
+
+            <div class="content-box">
+              <div style="background: rgba(7, 11, 17, 0.85); border: 1px solid rgba(255, 215, 0, 0.2); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;">
+                <div style="font-size: 12px; color: var(--gold-bright); font-weight: 700; margin-bottom: 4px;">🎬 KINETIC SCRIPT:</div>
+                <div style="font-size: 13px; color: #E2E8F0; line-height: 1.4; font-style: italic;">"${escapeHtml(scriptLines)}"</div>
+              </div>
+
+              <h2 class="card-title-text">${escapeHtml(item.title)}</h2>
+
+              <div class="actions-grid">
+                <button class="btn-copy gold" onclick="copyCardField('mindful_palace', ${ep}, 'title', this)">📋 Copy Title</button>
+                <button class="btn-copy cyan" onclick="copyCardField('mindful_palace', ${ep}, 'description', this)">📝 Copy Description</button>
+                <button class="btn-copy" onclick="copyCardField('mindful_palace', ${ep}, 'tags', this)">🏷️ Copy Tags</button>
+                <button class="btn-copy magenta" onclick="copyCardField('mindful_palace', ${ep}, 'pinned_comment', this)">💬 Copy Pinned Comment</button>
+              </div>
+
+              <button class="btn-master-packet" onclick="copyCardField('mindful_palace', ${ep}, 'mindful_full_packet', this)" style="margin-top: 10px;">
+                🏛️ 1-Click Copy Mindful Palace Packet (Title + Desc + Tags + Comment)
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
     // Builder: Studio Apps Portfolio
     function buildStudioAppCard(item, isPublished) {
       const id = item.id;
@@ -2228,6 +2307,10 @@ ${item.description}`;
         case 'motivation_full_packet':
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
           label = 'Full Motivation Packet';
+          break;
+        case 'mindful_full_packet':
+          text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
+          label = 'Full Mindful Palace Packet';
           break;
         case 'two_seconds_full_packet':
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
@@ -2505,15 +2588,16 @@ ${item.description}`;
       if (document.getElementById('count-trends')) document.getElementById('count-trends').textContent = (catalog.sarav_trends || []).length;
       if (document.getElementById('count-loop')) document.getElementById('count-loop').textContent = (catalog.the_loop || []).length;
       if (document.getElementById('count-motivation')) document.getElementById('count-motivation').textContent = (catalog.motivation_tales || []).length;
+      if (document.getElementById('count-mindful-palace')) document.getElementById('count-mindful-palace').textContent = (catalog.mindful_palace || []).length;
       if (document.getElementById('count-comic')) document.getElementById('count-comic').textContent = (catalog.comic_tales || []).length;
       if (document.getElementById('count-two-seconds')) document.getElementById('count-two-seconds').textContent = (catalog.two_seconds || []).length;
       if (document.getElementById('count-sidisha')) document.getElementById('count-sidisha').textContent = (catalog.sid_isha || []).length;
       if (document.getElementById('count-inkling')) document.getElementById('count-inkling').textContent = (catalog.inkling_ig || []).length;
       if (document.getElementById('count-apps')) document.getElementById('count-apps').textContent = (catalog.studio_apps || []).length;
 
-      // Hash Routing for Direct Links (e.g., #two_seconds, #motivation_tales, #comic_tales)
+      // Hash Routing for Direct Links (e.g., #two_seconds, #motivation_tales, #mindful_palace, #comic_tales)
       const hash = (window.location.hash || '').replace('#', '').trim().toLowerCase();
-      const validSuites = ['sarav_ai', 'sarav_trends', 'the_loop', 'motivation_tales', 'two_seconds', 'comic_tales', 'sid_isha', 'inkling_ig', 'sarav_playlists', 'studio_apps'];
+      const validSuites = ['sarav_ai', 'sarav_trends', 'the_loop', 'motivation_tales', 'mindful_palace', 'two_seconds', 'comic_tales', 'sid_isha', 'inkling_ig', 'sarav_playlists', 'studio_apps'];
       if (hash && validSuites.includes(hash)) {
         currentSuite = hash;
         document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));

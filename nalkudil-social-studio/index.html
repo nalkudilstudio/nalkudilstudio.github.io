@@ -1266,6 +1266,7 @@
           { id: 'all', label: `All (${mpCount})` },
           { id: 'ready', label: '🚀 Ready' },
           { id: 'scheduled', label: '⏳ Scheduled' },
+          { id: 'unlisted', label: '🔗 Unlisted' },
           { id: 'queued', label: '📝 Queued' },
           { id: 'pending', label: '⏳ Pending' },
           { id: 'published', label: '✅ Published' }
@@ -1388,6 +1389,7 @@
         } else if (currentSuite === 'mindful_palace') {
           if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
           if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
+          if (currentFilter === 'unlisted' && !(item.status && item.status.includes('UNLISTED'))) return false;
           if (currentFilter === 'queued' && !(item.status && item.status.includes('QUEUED'))) return false;
         } else if (currentSuite === 'comic_tales') {
           const cat = item.category || '';
@@ -2154,7 +2156,9 @@ ${item.description}`;
       const downloadName = item.cover_filename || `cover_mindful_palace_${String(ep).padStart(3, '0')}.jpg`;
       const isReady = item.status && item.status.includes('READY');
       const isScheduled = item.status && item.status.includes('SCHEDULED');
+      const isUnlisted = item.status && item.status.includes('UNLISTED');
       const scriptLines = Array.isArray(item.lines) ? item.lines.join(' / ') : '';
+      const cp = item.community_post || null;
 
       return `
         <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-mindful_palace-${ep}">
@@ -2163,12 +2167,12 @@ ${item.description}`;
               <span class="ep-badge gold" style="background: linear-gradient(135deg, #FFB800, #EC4899); color: #070B11; font-weight: 800;">EPISODE #${String(ep).padStart(2, '0')}</span>
               <span class="cat-badge" style="background: rgba(255, 215, 0, 0.12); color: #FFD700; border: 1px solid rgba(255, 215, 0, 0.3);">🏛️ ${escapeHtml(item.comparison_hook || '')}</span>
               <span class="cat-badge">${escapeHtml(item.theme || '')}</span>
-              <span class="slot-badge">⏱️ ${escapeHtml(String(item.duration_sec || 12))}s • @mindfulpalace</span>
-              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short')}</a>` : ''}
+              <span class="slot-badge">⏱️ ${escapeHtml(String(item.duration_sec || 12))}s • 9:00 PM IST</span>
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : (isUnlisted ? 'background: rgba(56, 189, 248, 0.18); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);')} text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isUnlisted ? '🔗 Unlisted Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short'))}</a>` : ''}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('mindful_palace', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
+              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isUnlisted ? 'Unlisted 🔗' : (isReady ? 'Ready 🚀' : 'Queued ⏳')))}</span>
             </label>
           </div>
 
@@ -2178,7 +2182,7 @@ ${item.description}`;
                 ${coverUrl ? `<img src="${coverUrl}" alt="Mindful Palace Ep ${ep} Cover" loading="lazy">` : `<div class="thumb-placeholder"><span>🏛️</span><span>Mindful Palace Ep ${ep}</span></div>`}
               </div>
               ${coverUrl ? `<a href="${coverUrl}" download="${downloadName}" class="btn-download-direct">⬇️ Download Cover</a>` : ''}
-              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isReady ? 'var(--green)' : 'var(--amber)'}; font-weight: 700;">${isReady ? '✅ V2 Kinetic Master Ready' : '⏳ Script Queued'}</div>
+              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isScheduled ? '#F59E0B' : (isUnlisted ? '#38BDF8' : (isReady ? 'var(--green)' : 'var(--amber)'))}; font-weight: 700;">${isScheduled ? `⏳ ${escapeHtml(item.target_drop || 'Scheduled')}` : (isUnlisted ? '🔗 Unlisted on YouTube' : (isReady ? '✅ V2 Kinetic Master Ready' : '⏳ Script Queued'))}</div>
             </div>
 
             <div class="content-box">
@@ -2199,6 +2203,22 @@ ${item.description}`;
               <button class="btn-master-packet" onclick="copyCardField('mindful_palace', ${ep}, 'mindful_full_packet', this)" style="margin-top: 10px;">
                 🏛️ 1-Click Copy Mindful Palace Packet (Title + Desc + Tags + Comment)
               </button>
+
+              ${cp ? `
+              <details class="field-drawer" style="margin-top: 8px;">
+                <summary>
+                  <span>📣 Daily Community Post (${escapeHtml(cp.type || '')})</span>
+                  <span>▾</span>
+                </summary>
+                <div class="field-drawer-body">
+                  <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+                    <button class="btn-copy gold" onclick="copyCardField('mindful_palace', ${ep}, 'community_post', this)">📋 Copy Post + Poll</button>
+                    ${cp.image_url ? `<a href="${cp.image_url}" download="${cp.image_filename}" class="btn-copy cyan" style="text-decoration:none; display:inline-flex; align-items:center;">⬇️ Download 1:1 Card</a>` : ''}
+                  </div>
+                  <b>Post Text:</b><br>${escapeHtml(cp.post_text || '').replace(/\n/g, '<br>')}<br>
+                  ${cp.poll_options && cp.poll_options.length ? `<br><b>Poll Options:</b><br>${cp.poll_options.map(o => '• ' + escapeHtml(o)).join('<br>')}` : ''}
+                </div>
+              </details>` : ''}
             </div>
           </div>
         </article>
@@ -2312,6 +2332,13 @@ ${item.description}`;
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
           label = 'Full Mindful Palace Packet';
           break;
+        case 'community_post': {
+          const cp = item.community_post || {};
+          const opts = (cp.poll_options && cp.poll_options.length) ? `\n\nPOLL OPTIONS:\n${cp.poll_options.join('\n')}` : '';
+          text = `${cp.post_text || ''}${opts}`;
+          label = 'Community Post';
+          break;
+        }
         case 'two_seconds_full_packet':
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
           label = 'Full Video Packet';

@@ -13722,8 +13722,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "GY4WF81IPrw",
       "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
-      "views": 258,
-      "view_count": 258,
+      "views": 259,
+      "view_count": 259,
       "target_drop": "PUBLISHED ✅"
     },
     {

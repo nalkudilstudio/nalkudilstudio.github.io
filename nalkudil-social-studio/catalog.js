@@ -10901,8 +10901,8 @@ window.PUBLISHING_CATALOG = {
       "slug": "signal_avathara_horn_guy",
       "youtube_id": "y0DYG2FgViM",
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
-      "views": 29,
-      "view_count": 29,
+      "views": 31,
+      "view_count": 31,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13722,8 +13722,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "GY4WF81IPrw",
       "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
-      "views": 253,
-      "view_count": 253,
+      "views": 258,
+      "view_count": 258,
       "target_drop": "PUBLISHED ✅"
     },
     {

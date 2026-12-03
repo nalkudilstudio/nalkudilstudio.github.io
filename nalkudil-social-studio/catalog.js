@@ -4250,8 +4250,8 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "youtube_id": "xAEHuVsYj-g",
       "youtube_url": "https://youtube.com/shorts/xAEHuVsYj-g",
-      "views": 49,
-      "view_count": 49,
+      "views": 48,
+      "view_count": 48,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -4496,7 +4496,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ⚔️✦\nDo your scars remind you of the pain you endured, or the fact that you survived?",
       "cover_url": "assets/the_loop/cover_tale_060.jpg",
       "cover_filename": "cover_tale_060.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4504,7 +4504,9 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "youtube_id": "6rxP3hOiljQ",
       "youtube_url": "https://youtube.com/shorts/6rxP3hOiljQ",
-      "target_drop": "Scheduled on @TheLoopVid ⏳"
+      "target_drop": "PUBLISHED ✅",
+      "views": 699,
+      "view_count": 699
     },
     {
       "episode": 61,
@@ -10788,13 +10790,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_url": "https://youtube.com/shorts/BRD-xUNgSXI",
       "youtube_id": "BRD-xUNgSXI",
-      "views": 73,
+      "views": 74,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 1,
       "target_drop": "PUBLISHED ✅",
       "slug": "high_beam_blinder",
-      "view_count": 73
+      "view_count": 74
     },
     {
       "episode": 8,
@@ -10819,9 +10821,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 551,
+      "views": 553,
       "slug": "pavement_rider",
-      "view_count": 551
+      "view_count": 553
     },
     {
       "episode": 11,
@@ -10892,11 +10894,16 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "சிக்னல் மாறுறதுக்கு முன்னாடியே காதை கிழிக்கிற மாதிரி ஹார்ன் அடிக்கிறவங்களுக்கு இந்த தண்டனை சரியா? 🔊⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nநீங்களும் சிக்னல்ல இந்த மாதிரி மாட்டிருக்கீங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_003.jpg",
       "cover_filename": "cover_comic_003.jpg",
-      "status": "READY",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 3,
-      "slug": "signal_avathara_horn_guy"
+      "slug": "signal_avathara_horn_guy",
+      "youtube_id": "y0DYG2FgViM",
+      "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
+      "views": 28,
+      "view_count": 28,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 4,
@@ -11100,8 +11107,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_fGDYm3mewA",
       "youtube_id": "_fGDYm3mewA",
-      "views": 176,
-      "view_count": 176
+      "views": 190,
+      "view_count": 190
     },
     {
       "episode": 14,
@@ -11126,8 +11133,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_WHKmal6na0",
       "youtube_id": "_WHKmal6na0",
-      "views": 460,
-      "view_count": 460
+      "views": 475,
+      "view_count": 475
     },
     {
       "episode": 15,
@@ -12543,8 +12550,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_042.jpg",
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
-      "views": 362,
-      "view_count": 362
+      "views": 360,
+      "view_count": 360
     },
     {
       "episode": 12,
@@ -13391,8 +13398,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 226,
-      "view_count": 226
+      "views": 221,
+      "view_count": 221
     },
     {
       "episode": 52,
@@ -13684,8 +13691,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "FQL_GLcJmRM",
       "youtube_url": "https://youtube.com/shorts/FQL_GLcJmRM",
-      "views": 128,
-      "view_count": 128,
+      "views": 138,
+      "view_count": 138,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13712,7 +13719,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "PUBLISHED",
+      "youtube_id": "GY4WF81IPrw",
+      "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
+      "views": 249,
+      "view_count": 249,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 9,

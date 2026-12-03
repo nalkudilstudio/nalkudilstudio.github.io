@@ -10901,8 +10901,8 @@ window.PUBLISHING_CATALOG = {
       "slug": "signal_avathara_horn_guy",
       "youtube_id": "y0DYG2FgViM",
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
-      "views": 32,
-      "view_count": 32,
+      "views": 40,
+      "view_count": 40,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13691,8 +13691,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "FQL_GLcJmRM",
       "youtube_url": "https://youtube.com/shorts/FQL_GLcJmRM",
-      "views": 138,
-      "view_count": 138,
+      "views": 145,
+      "view_count": 145,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13722,8 +13722,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "GY4WF81IPrw",
       "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
-      "views": 260,
-      "view_count": 260,
+      "views": 304,
+      "view_count": 304,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -15145,8 +15145,9 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "E-hsoL3-A28",
       "youtube_url": "https://youtube.com/shorts/E-hsoL3-A28",
-      "views": "1,000",
-      "view_count": 1000
+      "views": 1100,
+      "view_count": 1100,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 2,
@@ -15178,11 +15179,12 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_002_loyalty_vs_self_respect_master.mp4",
       "cover_filename": "cover_mindful_palace_002.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_002.jpg",
-      "status": "UNLISTED 🔗",
-      "target_drop": "Unlisted 🔗",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "BUVnOTBJ77o",
       "youtube_url": "https://youtube.com/shorts/BUVnOTBJ77o",
-      "views": null
+      "views": 411,
+      "view_count": 411
     },
     {
       "episode": 3,

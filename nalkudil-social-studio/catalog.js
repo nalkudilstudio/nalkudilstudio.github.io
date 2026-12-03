@@ -846,8 +846,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/KSSWj-5mPus",
       "whatsapp_post": "Day 27 / 100: Knowledge Grounding — (Day 27/100) Stop AI Hallucinations Cold: Anchor With Grounding\n\nDive into today's bite-sized AI architecture breakdown! We unpack Knowledge Grounding with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/KSSWj-5mPus\n\n🗳️ Test your knowledge (Day 27 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/KSSWj-5mPus",
-      "views": 481,
-      "view_count": 481
+      "views": 482,
+      "view_count": 482,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 28",
@@ -1558,8 +1559,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "T0CGTB5g1_4",
       "youtube_url": "https://youtube.com/shorts/T0CGTB5g1_4",
       "video_url": "https://youtube.com/shorts/T0CGTB5g1_4",
-      "views": 37,
-      "view_count": 37
+      "views": 38,
+      "view_count": 38,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 50",
@@ -1835,8 +1837,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 58 / 100: AI Watermarking — (Day 58/100) How We'll Tell AI Content From Real Content\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Watermarking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 58 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "pjAZyzNth5U",
       "youtube_url": "https://youtube.com/shorts/pjAZyzNth5U",
-      "views": 60,
-      "view_count": 60,
+      "views": 64,
+      "view_count": 64,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -1893,8 +1895,13 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Red-teaming involves adversarial security experts attempting to jailbreak guardrails, trigger toxic outputs, or exploit model vulnerabilities before deployment.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 61 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 60/100\n\nIn Day 60 on Responsible AI, what is the purpose of red-teaming frontier AI models before release?\n\nA) Adversarial stress-testing to surface failure modes and jailbreaks\nB) Measuring maximum hardware cooling efficiency in enterprise datacenters\nC) Automating the marketing launch cycle to maximize social media impressions\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Red-teaming involves adversarial security experts attempting to jailbreak guardrails, trigger toxic outputs, or exploit model vulnerabilities before deployment.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 61 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 60 / 100: Responsible AI — (Day 60/100) The Framework Every Company Building AI Needs\n\nDive into today's bite-sized AI architecture breakdown! We unpack Responsible AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 60 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "PUBLISHED",
+      "whatsapp_post": "Day 60 / 100: Responsible AI — (Day 60/100) The Framework Every Company Building AI Needs\n\nDive into today's bite-sized AI architecture breakdown! We unpack Responsible AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 60 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "youtube_id": "IvvgtoymGrc",
+      "youtube_url": "https://youtube.com/shorts/IvvgtoymGrc",
+      "views": 24,
+      "view_count": 24,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 61",
@@ -3520,8 +3527,8 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLR9g7dI8ZMx0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
-      "views": 128,
-      "view_count": 128
+      "views": 129,
+      "view_count": 129
     },
     {
       "episode": 24,
@@ -4083,17 +4090,12 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕰️✦\nIf the clock struck thirteen, would you stop and question reality or keep rushing?",
       "cover_url": "assets/the_loop/cover_tale_046.jpg",
       "cover_filename": "cover_tale_046.jpg",
-      "status": "PUBLISHED",
+      "status": "READY",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
-      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
-      "youtube_id": "k78wO4j765E",
-      "youtube_url": "https://youtube.com/shorts/k78wO4j765E",
-      "target_drop": "PUBLISHED ✅",
-      "views": null,
-      "view_count": null
+      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories"
     },
     {
       "episode": 47,
@@ -4349,8 +4351,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ktMsIeb3pY4",
       "youtube_url": "https://youtube.com/shorts/ktMsIeb3pY4",
       "target_drop": "PUBLISHED ✅",
-      "views": 42,
-      "view_count": 42
+      "views": 41,
+      "view_count": 41
     },
     {
       "episode": 52,
@@ -4375,8 +4377,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "jpTjYm_jvwU",
       "youtube_url": "https://youtube.com/shorts/jpTjYm_jvwU",
       "target_drop": "PUBLISHED ✅",
-      "views": 87,
-      "view_count": 87
+      "views": 88,
+      "view_count": 88
     },
     {
       "episode": 56,
@@ -4401,8 +4403,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "X2ednWuzbTo",
       "youtube_url": "https://youtube.com/shorts/X2ednWuzbTo",
-      "views": 37,
-      "view_count": 37
+      "views": 38,
+      "view_count": 38
     },
     {
       "episode": 57,
@@ -4427,8 +4429,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "9xdfIFzNRQM",
       "youtube_url": "https://youtube.com/shorts/9xdfIFzNRQM",
       "target_drop": "PUBLISHED ✅",
-      "views": 77,
-      "view_count": 77
+      "views": 90,
+      "view_count": 90
     },
     {
       "episode": 58,
@@ -4468,7 +4470,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🚒✦\nWas the rain an act of mercy, or did nature just steal the firefighters' victory?",
       "cover_url": "assets/the_loop/cover_tale_059.jpg",
       "cover_filename": "cover_tale_059.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4476,7 +4478,9 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "youtube_id": "C5LKtKpzQeU",
       "youtube_url": "https://youtube.com/shorts/C5LKtKpzQeU",
-      "target_drop": "Scheduled on @TheLoopVid ⏳"
+      "target_drop": "PUBLISHED ✅",
+      "views": 197,
+      "view_count": 197
     },
     {
       "episode": 60,
@@ -10784,13 +10788,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_url": "https://youtube.com/shorts/BRD-xUNgSXI",
       "youtube_id": "BRD-xUNgSXI",
-      "views": 66,
+      "views": 73,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 1,
       "target_drop": "PUBLISHED ✅",
       "slug": "high_beam_blinder",
-      "view_count": 66
+      "view_count": 73
     },
     {
       "episode": 8,
@@ -10815,9 +10819,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 542,
+      "views": 551,
       "slug": "pavement_rider",
-      "view_count": 542
+      "view_count": 551
     },
     {
       "episode": 11,
@@ -10842,8 +10846,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/saUMcfAp-w0",
       "youtube_id": "saUMcfAp-w0",
-      "views": 493,
-      "view_count": 493
+      "views": 498,
+      "view_count": 498
     },
     {
       "episode": 2,
@@ -10864,13 +10868,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "NlpcTVodUY8",
       "youtube_url": "https://youtube.com/shorts/NlpcTVodUY8",
-      "views": 368,
+      "views": 382,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 2,
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
-      "view_count": 368
+      "view_count": 382
     },
     {
       "episode": 3,
@@ -10888,16 +10892,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "சிக்னல் மாறுறதுக்கு முன்னாடியே காதை கிழிக்கிற மாதிரி ஹார்ன் அடிக்கிறவங்களுக்கு இந்த தண்டனை சரியா? 🔊⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nநீங்களும் சிக்னல்ல இந்த மாதிரி மாட்டிருக்கீங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_003.jpg",
       "cover_filename": "cover_comic_003.jpg",
-      "status": "PUBLISHED",
-      "youtube_id": "tP3V1oBBqHU",
-      "youtube_url": "https://youtube.com/shorts/tP3V1oBBqHU",
-      "views": 99,
+      "status": "READY",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 3,
-      "target_drop": "PUBLISHED ✅",
-      "slug": "signal_avathara_horn_guy",
-      "view_count": 99
+      "slug": "signal_avathara_horn_guy"
     },
     {
       "episode": 4,
@@ -10915,17 +10914,12 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "டிராபிக்ல வண்டி ஓட்டும்போது ரீல்ஸ் ஸ்க்ரோல் பண்றவங்களுக்கு இந்த தண்டனை சரியா? 📱⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nஉங்க ஏரியாவுலயும் இந்த மாதிரி ஆட்கள் இருக்காங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_004.jpg",
       "cover_filename": "cover_comic_004.jpg",
-      "status": "PUBLISHED",
+      "status": "READY",
       "note": "Master V6 Definitive Release delivered to Telegram @SaravMPBot",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 4,
-      "youtube_id": "TljeAH59mio",
-      "youtube_url": "https://youtube.com/shorts/TljeAH59mio",
-      "target_drop": "PUBLISHED ✅",
-      "views": 164,
-      "slug": "traffic_reels_addict",
-      "view_count": 164
+      "slug": "traffic_reels_addict"
     },
     {
       "episode": 5,
@@ -11106,7 +11100,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_fGDYm3mewA",
       "youtube_id": "_fGDYm3mewA",
-      "views": "0"
+      "views": 176,
+      "view_count": 176
     },
     {
       "episode": 14,
@@ -11124,14 +11119,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_014.jpg",
       "cover_filename": "cover_comic_014.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 14,
-      "target_drop": "Wed, Dec 02 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_WHKmal6na0",
       "youtube_id": "_WHKmal6na0",
-      "views": null
+      "views": 460,
+      "view_count": 460
     },
     {
       "episode": 15,
@@ -12473,8 +12469,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "XdfbENkm5E0",
       "youtube_url": "https://youtube.com/shorts/XdfbENkm5E0",
-      "views": 763,
-      "view_count": 763
+      "views": 762,
+      "view_count": 762
     },
     {
       "episode": 9,
@@ -12547,8 +12543,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_042.jpg",
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
-      "views": 360,
-      "view_count": 360
+      "views": 362,
+      "view_count": 362
     },
     {
       "episode": 12,
@@ -12679,8 +12675,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 8,
       "youtube_id": "UwWJqcyxwe0",
       "youtube_url": "https://youtube.com/shorts/UwWJqcyxwe0",
-      "views": 82,
-      "view_count": 82
+      "views": 106,
+      "view_count": 106
     },
     {
       "episode": 18,
@@ -13395,8 +13391,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 219,
-      "view_count": 219
+      "views": 226,
+      "view_count": 226
     },
     {
       "episode": 52,
@@ -13555,12 +13551,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "PUBLISHED",
-      "target_drop": "PUBLISHED ✅",
-      "youtube_id": "39mryUvy_LE",
-      "youtube_url": "https://youtube.com/shorts/39mryUvy_LE",
-      "views": 51,
-      "view_count": 51
+      "status": "READY"
     },
     {
       "episode": 3,
@@ -13586,12 +13577,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "PUBLISHED",
-      "target_drop": "PUBLISHED ✅",
-      "youtube_id": "LJSq_3kOEqs",
-      "youtube_url": "https://youtube.com/shorts/LJSq_3kOEqs",
-      "views": 61,
-      "view_count": 61
+      "status": "READY"
     },
     {
       "episode": 4,
@@ -13617,12 +13603,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "PUBLISHED",
-      "target_drop": "PUBLISHED ✅",
-      "youtube_id": "h_M1JgslDoQ",
-      "youtube_url": "https://youtube.com/shorts/h_M1JgslDoQ",
-      "views": 25,
-      "view_count": 25
+      "status": "READY"
     },
     {
       "episode": 5,
@@ -13648,12 +13629,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "PUBLISHED",
-      "target_drop": "PUBLISHED ✅",
-      "youtube_id": "Bg_VQlm-9jY",
-      "youtube_url": "https://youtube.com/shorts/Bg_VQlm-9jY",
-      "views": 5,
-      "view_count": 5
+      "status": "READY"
     },
     {
       "episode": 6,
@@ -13679,12 +13655,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "PUBLISHED",
-      "target_drop": "PUBLISHED ✅",
-      "youtube_id": "Tw1eNFiQa0M",
-      "youtube_url": "https://youtube.com/shorts/Tw1eNFiQa0M",
-      "views": 5,
-      "view_count": 5
+      "status": "READY"
     },
     {
       "episode": 7,
@@ -13710,10 +13681,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 02, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "bsTJoKsWsyo",
-      "youtube_url": "https://youtube.com/shorts/bsTJoKsWsyo"
+      "status": "PUBLISHED",
+      "youtube_id": "FQL_GLcJmRM",
+      "youtube_url": "https://youtube.com/shorts/FQL_GLcJmRM",
+      "views": 128,
+      "view_count": 128,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 8,
@@ -13739,10 +13712,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 03, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "bf_cX_EBxaA",
-      "youtube_url": "https://youtube.com/shorts/bf_cX_EBxaA"
+      "status": "READY"
     },
     {
       "episode": 9,
@@ -13768,10 +13738,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 04, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "T5dDJT9l6HA",
-      "youtube_url": "https://youtube.com/shorts/T5dDJT9l6HA"
+      "status": "READY"
     },
     {
       "episode": 10,
@@ -13797,10 +13764,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 05, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "laTldtbs7iw",
-      "youtube_url": "https://youtube.com/shorts/laTldtbs7iw"
+      "status": "READY"
     },
     {
       "episode": 11,
@@ -13826,10 +13790,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 06, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "L9zrGqwrwMk",
-      "youtube_url": "https://youtube.com/shorts/L9zrGqwrwMk"
+      "status": "READY"
     },
     {
       "episode": 12,
@@ -13855,10 +13816,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 07, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "oajunqz6a8c",
-      "youtube_url": "https://youtube.com/shorts/oajunqz6a8c"
+      "status": "READY"
     },
     {
       "episode": 13,
@@ -13884,10 +13842,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 08, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "3diNArVwEbE",
-      "youtube_url": "https://youtube.com/shorts/3diNArVwEbE"
+      "status": "READY"
     },
     {
       "episode": 14,
@@ -13913,10 +13868,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 09, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "6mHQMe8YRmk",
-      "youtube_url": "https://youtube.com/shorts/6mHQMe8YRmk"
+      "status": "READY"
     },
     {
       "episode": 15,
@@ -13942,10 +13894,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 10, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "vVjeTsxAjik",
-      "youtube_url": "https://youtube.com/shorts/vVjeTsxAjik"
+      "status": "READY"
     },
     {
       "episode": 16,
@@ -13971,10 +13920,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 11, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "37P98X12pdk",
-      "youtube_url": "https://youtube.com/shorts/37P98X12pdk"
+      "status": "READY"
     },
     {
       "episode": 17,
@@ -14000,10 +13946,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Scheduled: Dec 12, 2026 @ 5:30 PM IST ⏳",
-      "youtube_id": "ZhSGAo7akyM",
-      "youtube_url": "https://youtube.com/shorts/ZhSGAo7akyM"
+      "status": "READY"
     },
     {
       "episode": 18,
@@ -15187,11 +15130,11 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_001_discipline_vs_closure_master.mp4",
       "cover_filename": "cover_mindful_palace_001.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_001.jpg",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Wed, Dec 02 @ 9:00 PM IST",
+      "status": "PUBLISHED",
       "youtube_id": "E-hsoL3-A28",
       "youtube_url": "https://youtube.com/shorts/E-hsoL3-A28",
-      "views": null
+      "views": "1,000",
+      "view_count": 1000
     },
     {
       "episode": 2,

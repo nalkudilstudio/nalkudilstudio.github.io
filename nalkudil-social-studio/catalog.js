@@ -401,8 +401,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/xjEeQ-YiteU",
       "whatsapp_post": "Day 13 / 100: Role Prompting — (Day 13/100) How One Job Title Unlocks Expert AI: Role Prompting\n\nDive into today's bite-sized AI architecture breakdown! We unpack Role Prompting with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/xjEeQ-YiteU\n\n🗳️ Test your knowledge (Day 13 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/xjEeQ-YiteU",
-      "views": 155,
-      "view_count": 155
+      "views": 156,
+      "view_count": 156,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 14",
@@ -618,8 +619,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-XcuPBDl2aM",
       "whatsapp_post": "Day 20 / 100: Prompt Templates — (Day 20/100) Stop Typing Prompts From Scratch: Use R-C-T-F\n\nDive into today's bite-sized AI architecture breakdown! We unpack Prompt Templates with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/-XcuPBDl2aM\n\n🗳️ Test your knowledge (Day 20 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/-XcuPBDl2aM",
-      "views": 260,
-      "view_count": 260,
+      "views": 261,
+      "view_count": 261,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -780,8 +781,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 25 / 100: Embeddings — (Day 25/100) Stop Blind Retrieval: Cosine Similarity\n\nDive into today's bite-sized AI architecture breakdown! We unpack Embeddings with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/qY2LbgivWWU\n\n🗳️ Test your knowledge (Day 25 Quiz):\nhttps://youtube.com/post/UgkxHUZe6cZe0y_iZjx8CVm0xOnrVoEFfJoU\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "poll_url": "https://youtube.com/post/UgkxHUZe6cZe0y_iZjx8CVm0xOnrVoEFfJoU",
       "video_url": "https://youtube.com/shorts/qY2LbgivWWU",
-      "views": 516,
-      "view_count": 516,
+      "views": 518,
+      "view_count": 518,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -909,8 +910,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/fwShBL1tWvo",
       "whatsapp_post": "Day 29 / 100: Context Injection — (Day 29/100) Stop Letting Chatbots Forget Context: Inject State\n\nDive into today's bite-sized AI architecture breakdown! We unpack Context Injection with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/fwShBL1tWvo\n\n🗳️ Test your knowledge (Day 29 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/fwShBL1tWvo",
-      "views": 363,
-      "view_count": 363
+      "views": 364,
+      "view_count": 364,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 30",
@@ -1039,8 +1041,9 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 33 / 100: Multi-Agent Systems — (Day 33/100) Stop Using One AI for Everything: Build Agent Squads\n\nDive into today's bite-sized AI architecture breakdown! We unpack Multi-Agent Systems with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/7EjgeXQrLsk\n\n🗳️ Test your knowledge (Day 33 Quiz):\nhttps://youtube.com/post/UgkxMOHJKomKUsrOmPh19e5MJC-bGxEOo8bf\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "poll_url": "https://youtube.com/post/UgkxMOHJKomKUsrOmPh19e5MJC-bGxEOo8bf",
       "video_url": "https://youtube.com/shorts/7EjgeXQrLsk",
-      "views": 139,
-      "view_count": 139
+      "views": 140,
+      "view_count": 140,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 34",
@@ -1496,8 +1499,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "1EYX3jAKDOk",
       "youtube_url": "https://youtube.com/shorts/1EYX3jAKDOk",
       "video_url": "https://youtube.com/shorts/1EYX3jAKDOk",
-      "views": 99,
-      "view_count": 99
+      "views": 102,
+      "view_count": 102,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 48",
@@ -1899,8 +1903,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 60 / 100: Responsible AI — (Day 60/100) The Framework Every Company Building AI Needs\n\nDive into today's bite-sized AI architecture breakdown! We unpack Responsible AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 60 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "IvvgtoymGrc",
       "youtube_url": "https://youtube.com/shorts/IvvgtoymGrc",
-      "views": 24,
-      "view_count": 24,
+      "views": 28,
+      "view_count": 28,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -1926,8 +1930,13 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Enterprise copilots require grounded context retrieval constrained by user access tokens, ensuring employees only see information they are permitted to view.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 62 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 61/100\n\nIn Day 61 on AI Copilots, what is the core pattern for building enterprise domain copilots?\n\nA) RAG integration combined with scoped role-based access control (RBAC)\nB) Fine-tuning a monolithic foundation model on uncurated corporate databases\nC) Replacing existing user interface software with a single raw terminal shell\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Enterprise copilots require grounded context retrieval constrained by user access tokens, ensuring employees only see information they are permitted to view.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 62 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 61 / 100: AI Copilots — (Day 61/100) Why Every App Is Getting an AI Sidekick\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Copilots with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 61 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "PUBLISHED",
+      "whatsapp_post": "Day 61 / 100: AI Copilots — (Day 61/100) Why Every App Is Getting an AI Sidekick\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Copilots with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 61 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "youtube_id": "O_xItUvifmE",
+      "youtube_url": "https://youtube.com/shorts/O_xItUvifmE",
+      "views": 23,
+      "view_count": 23,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 62",
@@ -3995,8 +4004,8 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
-      "views": 184,
-      "view_count": 184
+      "views": 187,
+      "view_count": 187
     },
     {
       "episode": 43,
@@ -4021,8 +4030,8 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
-      "views": 142,
-      "view_count": 142
+      "views": 146,
+      "view_count": 146
     },
     {
       "episode": 44,
@@ -4047,8 +4056,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "s-0ygz6iNa4",
       "youtube_url": "https://youtube.com/shorts/s-0ygz6iNa4",
       "target_drop": "PUBLISHED ✅",
-      "views": 820,
-      "view_count": 820
+      "views": 823,
+      "view_count": 823
     },
     {
       "episode": 45,
@@ -4073,8 +4082,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "oFhpifrtMmY",
       "youtube_url": "https://youtube.com/shorts/oFhpifrtMmY",
       "target_drop": "PUBLISHED ✅",
-      "views": 125,
-      "view_count": 125
+      "views": 128,
+      "view_count": 128
     },
     {
       "episode": 46,
@@ -4120,8 +4129,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "sEvksdP8MDU",
       "youtube_url": "https://youtube.com/shorts/sEvksdP8MDU",
       "target_drop": "PUBLISHED ✅",
-      "views": 44,
-      "view_count": 44
+      "views": 49,
+      "view_count": 49
     },
     {
       "episode": 48,
@@ -4146,8 +4155,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "bGw7bHpWv7A",
       "youtube_url": "https://youtube.com/shorts/bGw7bHpWv7A",
       "target_drop": "PUBLISHED ✅",
-      "views": 73,
-      "view_count": 73
+      "views": 75,
+      "view_count": 75
     },
     {
       "episode": 49,
@@ -4172,8 +4181,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "fDyDopEm_ik",
       "youtube_url": "https://youtube.com/shorts/fDyDopEm_ik",
       "target_drop": "PUBLISHED ✅",
-      "views": 55,
-      "view_count": 55
+      "views": 58,
+      "view_count": 58
     },
     {
       "episode": 50,
@@ -4199,8 +4208,8 @@ window.PUBLISHING_CATALOG = {
       "live_url": "https://www.youtube.com/shorts/nMtrc8KZXqY",
       "youtube_id": "nMtrc8KZXqY",
       "target_drop": "PUBLISHED ✅",
-      "views": 55,
-      "view_count": 55
+      "views": 57,
+      "view_count": 57
     },
     {
       "episode": 53,
@@ -4225,8 +4234,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "-PBuSGKMccg",
       "youtube_url": "https://youtube.com/shorts/-PBuSGKMccg",
       "target_drop": "PUBLISHED ✅",
-      "views": 58,
-      "view_count": 58
+      "views": 61,
+      "view_count": 61
     },
     {
       "episode": 54,
@@ -4276,8 +4285,8 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "youtube_id": "GAps25Cciz0",
       "youtube_url": "https://youtube.com/shorts/GAps25Cciz0",
-      "views": 87,
-      "view_count": 87,
+      "views": 90,
+      "view_count": 90,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -4351,8 +4360,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ktMsIeb3pY4",
       "youtube_url": "https://youtube.com/shorts/ktMsIeb3pY4",
       "target_drop": "PUBLISHED ✅",
-      "views": 41,
-      "view_count": 41
+      "views": 44,
+      "view_count": 44
     },
     {
       "episode": 52,
@@ -4377,8 +4386,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "jpTjYm_jvwU",
       "youtube_url": "https://youtube.com/shorts/jpTjYm_jvwU",
       "target_drop": "PUBLISHED ✅",
-      "views": 88,
-      "view_count": 88
+      "views": 91,
+      "view_count": 91
     },
     {
       "episode": 56,
@@ -4403,8 +4412,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "X2ednWuzbTo",
       "youtube_url": "https://youtube.com/shorts/X2ednWuzbTo",
-      "views": 38,
-      "view_count": 38
+      "views": 41,
+      "view_count": 41
     },
     {
       "episode": 57,
@@ -4429,8 +4438,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "9xdfIFzNRQM",
       "youtube_url": "https://youtube.com/shorts/9xdfIFzNRQM",
       "target_drop": "PUBLISHED ✅",
-      "views": 90,
-      "view_count": 90
+      "views": 94,
+      "view_count": 94
     },
     {
       "episode": 58,
@@ -4479,8 +4488,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "C5LKtKpzQeU",
       "youtube_url": "https://youtube.com/shorts/C5LKtKpzQeU",
       "target_drop": "PUBLISHED ✅",
-      "views": 197,
-      "view_count": 197
+      "views": 199,
+      "view_count": 199
     },
     {
       "episode": 60,
@@ -4505,8 +4514,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "6rxP3hOiljQ",
       "youtube_url": "https://youtube.com/shorts/6rxP3hOiljQ",
       "target_drop": "PUBLISHED ✅",
-      "views": 699,
-      "view_count": 699
+      "views": 658,
+      "view_count": 658
     },
     {
       "episode": 61,
@@ -4522,7 +4531,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 👤✦\nIf the man stayed put... whose shadow was stepping forward into the dark?",
       "cover_url": "assets/the_loop/cover_tale_061.jpg",
       "cover_filename": "cover_tale_061.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4530,7 +4539,9 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "youtube_id": "f6FztPItDhY",
       "youtube_url": "https://youtube.com/shorts/f6FztPItDhY",
-      "target_drop": "Scheduled on @TheLoopVid ⏳"
+      "target_drop": "PUBLISHED ✅",
+      "views": 95,
+      "view_count": 95
     },
     {
       "episode": 62,
@@ -5961,8 +5972,8 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "youtube_id": "dW631CaY4l0",
       "youtube_url": "https://youtube.com/shorts/dW631CaY4l0",
-      "views": 99,
-      "view_count": 99,
+      "views": 102,
+      "view_count": 102,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -10790,13 +10801,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_url": "https://youtube.com/shorts/BRD-xUNgSXI",
       "youtube_id": "BRD-xUNgSXI",
-      "views": 74,
+      "views": 76,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 1,
       "target_drop": "PUBLISHED ✅",
       "slug": "high_beam_blinder",
-      "view_count": 74
+      "view_count": 76
     },
     {
       "episode": 8,
@@ -10821,9 +10832,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 553,
+      "views": 555,
       "slug": "pavement_rider",
-      "view_count": 553
+      "view_count": 555
     },
     {
       "episode": 11,
@@ -10870,13 +10881,13 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "NlpcTVodUY8",
       "youtube_url": "https://youtube.com/shorts/NlpcTVodUY8",
-      "views": 382,
+      "views": 387,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 2,
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
-      "view_count": 382
+      "view_count": 387
     },
     {
       "episode": 3,
@@ -10901,8 +10912,8 @@ window.PUBLISHING_CATALOG = {
       "slug": "signal_avathara_horn_guy",
       "youtube_id": "y0DYG2FgViM",
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
-      "views": 40,
-      "view_count": 40,
+      "views": 204,
+      "view_count": 204,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -11075,14 +11086,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_012.jpg",
       "cover_filename": "cover_comic_012.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 12,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
-      "views": null
+      "target_drop": "PUBLISHED ✅",
+      "youtube_url": "https://youtube.com/shorts/dMHjSk1qJ8w",
+      "youtube_id": "dMHjSk1qJ8w",
+      "views": 212,
+      "view_count": 212
     },
     {
       "episode": 13,
@@ -11107,8 +11119,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_fGDYm3mewA",
       "youtube_id": "_fGDYm3mewA",
-      "views": 190,
-      "view_count": 190
+      "views": 194,
+      "view_count": 194
     },
     {
       "episode": 14,
@@ -11133,8 +11145,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_WHKmal6na0",
       "youtube_id": "_WHKmal6na0",
-      "views": 475,
-      "view_count": 475
+      "views": 547,
+      "view_count": 547
     },
     {
       "episode": 15,
@@ -12334,8 +12346,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "mOfrrLaPrnw",
       "youtube_url": "https://youtube.com/shorts/mOfrrLaPrnw",
       "target_drop": "PUBLISHED ✅",
-      "views": 67,
-      "view_count": 67
+      "views": 69,
+      "view_count": 69
     },
     {
       "episode": 3,
@@ -12357,8 +12369,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "1ViVXJqPYP8",
       "youtube_url": "https://youtube.com/shorts/1ViVXJqPYP8",
       "target_drop": "PUBLISHED ✅",
-      "views": 96,
-      "view_count": 96
+      "views": 97,
+      "view_count": 97
     },
     {
       "episode": 4,
@@ -12380,8 +12392,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "mbUi5q7vE-w",
       "youtube_url": "https://youtube.com/shorts/mbUi5q7vE-w",
       "target_drop": "PUBLISHED ✅",
-      "views": 84,
-      "view_count": 84
+      "views": 86,
+      "view_count": 86
     },
     {
       "episode": 5,
@@ -12404,8 +12416,8 @@ window.PUBLISHING_CATALOG = {
       "live_url": "https://www.youtube.com/shorts/Sf5kdXR4lJw",
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "Sf5kdXR4lJw",
-      "views": 439,
-      "view_count": 439
+      "views": 440,
+      "view_count": 440
     },
     {
       "episode": 6,
@@ -12428,8 +12440,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 5,
       "youtube_id": "XHig8whUUWU",
       "youtube_url": "https://youtube.com/shorts/XHig8whUUWU",
-      "views": 368,
-      "view_count": 368
+      "views": 369,
+      "view_count": 369
     },
     {
       "episode": 7,
@@ -12452,8 +12464,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 1,
       "youtube_id": "HvPMWePUfBs",
       "youtube_url": "https://youtube.com/shorts/HvPMWePUfBs",
-      "views": 57,
-      "view_count": 57
+      "views": 58,
+      "view_count": 58
     },
     {
       "episode": 8,
@@ -12476,8 +12488,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "XdfbENkm5E0",
       "youtube_url": "https://youtube.com/shorts/XdfbENkm5E0",
-      "views": 762,
-      "view_count": 762
+      "views": 763,
+      "view_count": 763
     },
     {
       "episode": 9,
@@ -12525,8 +12537,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_031.jpg",
       "youtube_id": "-cDPsLYZoEw",
       "youtube_url": "https://youtube.com/shorts/-cDPsLYZoEw",
-      "views": 597,
-      "view_count": 597
+      "views": 600,
+      "view_count": 600
     },
     {
       "episode": 11,
@@ -12550,8 +12562,8 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_042.jpg",
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
-      "views": 360,
-      "view_count": 360
+      "views": 362,
+      "view_count": 362
     },
     {
       "episode": 12,
@@ -12574,8 +12586,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 3,
       "youtube_id": "WdrtKbAg5D0",
       "youtube_url": "https://youtube.com/shorts/WdrtKbAg5D0",
-      "views": 337,
-      "view_count": 337
+      "views": 338,
+      "view_count": 338
     },
     {
       "episode": 13,
@@ -12682,8 +12694,8 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 8,
       "youtube_id": "UwWJqcyxwe0",
       "youtube_url": "https://youtube.com/shorts/UwWJqcyxwe0",
-      "views": 106,
-      "view_count": 106
+      "views": 101,
+      "view_count": 101
     },
     {
       "episode": 18,
@@ -13398,8 +13410,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 221,
-      "view_count": 221
+      "views": 226,
+      "view_count": 226
     },
     {
       "episode": 52,
@@ -13531,8 +13543,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "mXsckNTK34w",
       "youtube_url": "https://youtube.com/shorts/mXsckNTK34w",
       "target_drop": "PUBLISHED ✅",
-      "views": 108,
-      "view_count": 108
+      "views": 111,
+      "view_count": 111
     },
     {
       "episode": 1,
@@ -13691,8 +13703,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "FQL_GLcJmRM",
       "youtube_url": "https://youtube.com/shorts/FQL_GLcJmRM",
-      "views": 145,
-      "view_count": 145,
+      "views": 161,
+      "view_count": 161,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13722,8 +13734,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "GY4WF81IPrw",
       "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
-      "views": 304,
-      "view_count": 304,
+      "views": 501,
+      "view_count": 501,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13750,7 +13762,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "PUBLISHED",
+      "youtube_id": "Q3hiWJmB0hs",
+      "youtube_url": "https://youtube.com/shorts/Q3hiWJmB0hs",
+      "views": 109,
+      "view_count": 109,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 10,
@@ -15145,8 +15162,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "E-hsoL3-A28",
       "youtube_url": "https://youtube.com/shorts/E-hsoL3-A28",
-      "views": 1100,
-      "view_count": 1100,
+      "views": 1200,
+      "view_count": 1200,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -15183,8 +15200,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "BUVnOTBJ77o",
       "youtube_url": "https://youtube.com/shorts/BUVnOTBJ77o",
-      "views": 411,
-      "view_count": 411
+      "views": 1200,
+      "view_count": 1200
     },
     {
       "episode": 3,
@@ -15221,11 +15238,12 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_003_overthinking_vs_action_master.mp4",
       "cover_filename": "cover_mindful_palace_003.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_003.jpg",
-      "status": "UNLISTED 🔗",
-      "target_drop": "Unlisted 🔗",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "9ZnDW-VUaYw",
       "youtube_url": "https://youtube.com/shorts/9ZnDW-VUaYw",
-      "views": null
+      "views": 1000,
+      "view_count": 1000
     },
     {
       "episode": 4,

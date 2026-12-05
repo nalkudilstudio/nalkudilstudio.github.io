@@ -10785,7 +10785,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 1,
       "day": "Case 1",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "High Beam Blinder",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Blinding oncoming traffic on narrow city roads with high beams.",
@@ -10812,7 +10812,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 8,
       "day": "Case 8",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Pavement Rider",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Riding on pedestrian sidewalks.",
@@ -10839,7 +10839,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 11,
       "day": "Case 11",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "River and Lake Polluter",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Dumping trash into sacred rivers from bridges.",
@@ -10865,7 +10865,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 2,
       "day": "Case 2",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Shoulder Phone Rider",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Riding bike with phone wedged between neck and shoulder while wobbling.",
@@ -10892,7 +10892,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 3,
       "day": "Case 3",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Signal Avathara Horn Guy",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Honking 0.1s before green light.",
@@ -10919,7 +10919,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 4,
       "day": "Case 4",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Traffic Reels Addict",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Scrolling Instagram Reels while riding bike in bumper-to-bumper traffic.",
@@ -10942,7 +10942,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 5,
       "day": "Case 5",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Wrong-Side Shortcuts",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Driving wrong side on one-way flyovers.",
@@ -10969,7 +10969,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 6,
       "day": "Case 6",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Blocking the Free Left Turn",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Parking across free-left lane stopping everyone.",
@@ -10995,7 +10995,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 7,
       "day": "Case 7",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Triple Riding Speedster",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Triple riding recklessly in market lanes.",
@@ -11021,7 +11021,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 9,
       "day": "Case 9",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Double Parking Gate Blocker",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Parking in front of house gates and disappearing.",
@@ -11047,7 +11047,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 10,
       "day": "Case 10",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Muddy Water Splasher",
       "category": "போக்குவரத்து அராஜகம் 🚗",
       "situation": "Splashing muddy rainwater on school children.",
@@ -11073,7 +11073,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 12,
       "day": "Case 12",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Queue Jumper",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Sneaking into ticket counters pretending to ask a doubt.",
@@ -11099,7 +11099,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 13,
       "day": "Case 13",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Chewing and Spitting Artist",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Spitting betel paan all over clean white stairs.",
@@ -11125,7 +11125,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 14,
       "day": "Case 14",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Metro Loudspeaker Screamer",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Blasting videos on loudspeaker in metro trains.",
@@ -11151,7 +11151,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 15,
       "day": "Case 15",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Elevator Button Spammer",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Pressing all elevator floor buttons for fun.",
@@ -11164,19 +11164,19 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_015.jpg",
       "cover_filename": "cover_comic_015.jpg",
-      "status": "READY 🚀",
+      "status": "SCHEDULED ⏳",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 15,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
+      "target_drop": "Sat, Dec 05 @ 9:00 PM IST",
+      "youtube_url": "https://youtube.com/shorts/2C6jKPXRnPA",
+      "youtube_id": "2C6jKPXRnPA",
       "views": null
     },
     {
       "episode": 16,
       "day": "Case 16",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Cinema Seat Kicker",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Kicking front seat backrest in theater.",
@@ -11201,7 +11201,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 17,
       "day": "Case 17",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Movie Spoiler Blabbermouth",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Shouting twists in intermission line.",
@@ -11226,7 +11226,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 18,
       "day": "Case 18",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Public Urination Next to Wall",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Urinating on street walls despite deity tiles.",
@@ -11251,7 +11251,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 19,
       "day": "Case 19",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Pet Owner Poop Dodger",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Letting dog poop on neighbor doorsteps and walking away.",
@@ -11276,7 +11276,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 20,
       "day": "Case 20",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Car Window Litterer",
       "category": "சமூக விழிப்புணர்வு & சுற்றுச்சூழல் 🌱",
       "situation": "Throwing empty bottles out of moving car windows.",
@@ -11301,7 +11301,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 21,
       "day": "Case 21",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Credit Stealing Colleague",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Claiming ownership of team's hard work in front of leadership.",
@@ -11326,7 +11326,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 22,
       "day": "Case 22",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Friday 4:59 PM Meeting Organizer",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Sending urgent invites at Friday 4:59 PM ruining weekends.",
@@ -11351,7 +11351,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 23,
       "day": "Case 23",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Microwave Fish Reheater",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Heating pungent fish curry in shared office microwave.",
@@ -11376,7 +11376,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 24,
       "day": "Case 24",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Phantom Tea Cup Abandoner",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Leaving wet soggy paper cups on printers.",
@@ -11401,7 +11401,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 25,
       "day": "Case 25",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Take This Offline Evader",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Dodging decisions with 'Let's take this offline'.",
@@ -11426,7 +11426,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 26,
       "day": "Case 26",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Sorry I Was on Mute Guy",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Disappearing from meetings and faking audio issues.",
@@ -11451,7 +11451,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 27,
       "day": "Case 27",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Speakerphone Desk Screamer",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Loud family fights on speakerphone in quiet workspace.",
@@ -11476,7 +11476,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 28,
       "day": "Case 28",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Sneaky Pen Thief",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Borrowing pens and pocketing them forever.",
@@ -11501,7 +11501,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 29,
       "day": "Case 29",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Lunch Box Snatcher",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Stealing marked lunch boxes from office fridge.",
@@ -11526,7 +11526,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 30,
       "day": "Case 30",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "By EOD Procrastinator",
       "category": "அலுவலக அரசியல் & கலாட்டா 💼",
       "situation": "Promising 'By EOD today' every day for 6 months.",
@@ -11551,7 +11551,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 31,
       "day": "Case 31",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Fake News Forwarder",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Forwarding dangerous WhatsApp medical and panic rumors.",
@@ -11576,7 +11576,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 32,
       "day": "Case 32",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Theater Flashlight Searcher",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Blasting phone flashlight in pitch dark cinema.",
@@ -11601,7 +11601,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 33,
       "day": "Case 33",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Food Photography Staller",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Stopping hungry family from eating hot food for 15 mins for photos.",
@@ -11626,7 +11626,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 34,
       "day": "Case 34",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Blue Tick Ghosting Champion",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Seeing urgent emergency messages and ghosting.",
@@ -11651,7 +11651,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 35,
       "day": "Case 35",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "No Headset Video Caller",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Loud video calling in hospitals and sanctums.",
@@ -11676,7 +11676,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 36,
       "day": "Case 36",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "10-Minute Voice Note Sender",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Sending rambling 11 minute voice notes for yes/no.",
@@ -11701,7 +11701,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 37,
       "day": "Case 37",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Public WiFi Leecher",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Downloading 4K movies on free cafe WiFi.",
@@ -11726,7 +11726,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 38,
       "day": "Case 38",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Gym Machine Selfie Faker",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Hogging gym machine for 25 mins doing zero workout.",
@@ -11751,7 +11751,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 39,
       "day": "Case 39",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Birthday Surprise Spoiler",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Accidentally spoiling surprise plan in birthday boy's face.",
@@ -11776,7 +11776,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 40,
       "day": "Case 40",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Sunday Loan Spammer",
       "category": "டிஜிட்டல் தொல்லைகள் & சோஷியல் மீடியா 📱",
       "situation": "Calling for personal loan at Sunday 2 PM nap time.",
@@ -11801,7 +11801,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 41,
       "day": "Case 41",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Midnight Drilling Maestro",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Drilling walls at 12 midnight in apartment.",
@@ -11826,7 +11826,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 42,
       "day": "Case 42",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Wet Clothes Balcony Dripper",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Dripping wet laundry onto neighbor below.",
@@ -11851,7 +11851,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 43,
       "day": "Case 43",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Borrow-and-Forget Neighbor",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Borrowing mixer and tools, then claiming amnesia.",
@@ -11876,7 +11876,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 44,
       "day": "Case 44",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Grocery Fruit Squeezer",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Bruising mangoes with fingernails and walking away.",
@@ -11901,7 +11901,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 45,
       "day": "Case 45",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Corridor Shoe Mountain Maker",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Stacking 20 pairs of stinking shoes in common apartment walkway.",
@@ -11926,7 +11926,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 46,
       "day": "Case 46",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "5-Mins Away Fake Latecomer",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Lounging in towel while saying '5 mins away' for 90 mins.",
@@ -11951,7 +11951,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 47,
       "day": "Case 47",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Street Vendor Haggler",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Haggling ₹2 with poor granny after spending thousands at malls.",
@@ -11976,7 +11976,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 48,
       "day": "Case 48",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Wedding Gossip Auntie",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Interrogating young people on salary and marriage at weddings.",
@@ -12001,7 +12001,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 49,
       "day": "Case 49",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "2 AM Cracker Blaster",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Bursting 10,000 wala at 2 AM waking patients and babies.",
@@ -12026,7 +12026,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 50,
       "day": "Case 50",
-      "slot": "19:30 IST (7:30 PM IST — @நம்மஊருடிராமா)",
+      "slot": "21:00 IST (9:00 PM IST — @நம்மஊருடிராமா)",
       "title_en": "Chronic Complainer Who Fixes Nothing",
       "category": "அண்டைவீட்டார் & அன்றாட பஞ்சாயத்து 🏡",
       "situation": "Complaining all day about society without doing anything.",
@@ -13392,7 +13392,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 51,
       "day": "Ep 51",
-      "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Mindset Reset)",
       "target_drop": "PUBLISHED ✅",
       "priority_rank": 51,
       "title_en": "Tesla's 3-6-9 Motivation Rule",
@@ -13416,7 +13416,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 52,
       "day": "Ep 52",
-      "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Mindset Reset)",
       "target_drop": "Tue, Jan 27 @ 21:00 IST",
       "priority_rank": 52,
       "title_en": "Why 3-6-9 Fails Most People (Dreamer vs Builder)",
@@ -13436,7 +13436,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 53,
       "day": "Ep 53",
-      "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Mindset Reset)",
       "target_drop": "Wed, Jan 28 @ 21:00 IST",
       "priority_rank": 53,
       "title_en": "The 3-6-9 Time Equation (3 Min • 6 Weeks • 9 Months)",
@@ -13456,7 +13456,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 54,
       "day": "Ep 54",
-      "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Mindset Reset)",
       "target_drop": "Thu, Jan 29 @ 21:00 IST",
       "priority_rank": 54,
       "title_en": "Disappear With 3-6-9 (The 90-Day Monk Protocol)",
@@ -13476,7 +13476,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 55,
       "day": "Ep 55",
-      "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Mindset Reset)",
       "target_drop": "Fri, Jan 30 @ 21:00 IST",
       "priority_rank": 55,
       "title_en": "Control Any Moment in 3-6-9 (3s Move • 6s Breath • 9 More Reps)",
@@ -13496,7 +13496,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 56,
       "day": "Ep 56",
-      "slot": "21:00 IST (Mon-Fri Bedtime Reset)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Mindset Reset)",
       "target_drop": "Mon, Feb 02 @ 21:00 IST",
       "priority_rank": 56,
       "title_en": "Normal Effort vs 3-6-9 System (Compounding Vortex)",
@@ -13518,7 +13518,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 2,
       "day": "Day 2",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "The Truth Nobody Wants To Admit 💔 #Shorts",
       "concept": "Losing Trust",
       "category": "Heal By Words 🤍",
@@ -13549,7 +13549,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 1,
       "day": "Day 1",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "The Truth About The Apology You Never Got 💔 #Shorts",
       "concept": "The Truth About The Apology You Never Got 💔",
       "category": "Heal By Words 🤍",
@@ -13575,7 +13575,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 3,
       "day": "Day 3",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Why Being Too Forgiving Hurts You 🌧️ #Shorts",
       "concept": "Why Being Too Forgiving Hurts You 🌧️",
       "category": "Heal By Words 🤍",
@@ -13601,7 +13601,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 4,
       "day": "Day 4",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "From Best Friends To Strangers Overnight #Shorts",
       "concept": "From Best Friends To Strangers Overnight",
       "category": "Heal By Words 🤍",
@@ -13627,7 +13627,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 5,
       "day": "Day 5",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Stop Watering Dead Flowers 🥀 #Shorts",
       "concept": "Stop Watering Dead Flowers 🥀",
       "category": "Heal By Words 🤍",
@@ -13653,7 +13653,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 6,
       "day": "Day 6",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "The Quietest Exit Nobody Notices #Shorts",
       "concept": "The Quietest Exit Nobody Notices",
       "category": "Heal By Words 🤍",
@@ -13679,7 +13679,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 7,
       "day": "Day 7",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Loyal To Memories They Forgot 💔 #Shorts",
       "concept": "Loyal To Memories They Forgot 💔",
       "category": "Heal By Words 🤍",
@@ -13710,7 +13710,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 8,
       "day": "Day 8",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Never Beg Someone To Choose You #Shorts",
       "concept": "Never Beg Someone To Choose You",
       "category": "Heal By Words 🤍",
@@ -13741,7 +13741,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 9,
       "day": "Day 9",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "When Nobody Checks If You're Okay #Shorts",
       "concept": "When Nobody Checks If You're Okay",
       "category": "Heal By Words 🤍",
@@ -13772,7 +13772,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 10,
       "day": "Day 10",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Why We Lower Our Standards For Love #Shorts",
       "concept": "Why We Lower Our Standards For Love",
       "category": "Heal By Words 🤍",
@@ -13798,7 +13798,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 11,
       "day": "Day 11",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "You Survived Your Hardest Days ✨ #Shorts",
       "concept": "You Survived Your Hardest Days ✨",
       "category": "Heal By Words 🤍",
@@ -13819,12 +13819,15 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "SCHEDULED ⏳",
+      "youtube_id": "X5nJsrCaQHY",
+      "youtube_url": "https://youtube.com/shorts/X5nJsrCaQHY",
+      "target_drop": "Sat, Dec 05 @ 9:00 PM IST"
     },
     {
       "episode": 12,
       "day": "Day 12",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "The Morning You Finally Feel Free ☀️ #Shorts",
       "concept": "The Morning You Finally Feel Free ☀️",
       "category": "Heal By Words 🤍",
@@ -13850,7 +13853,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 13,
       "day": "Day 13",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Protect Your Purest Joy 💛 #Shorts",
       "concept": "Protect Your Purest Joy 💛",
       "category": "Heal By Words 🤍",
@@ -13876,7 +13879,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 14,
       "day": "Day 14",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "When Good Things Finally Find You ✨ #Shorts",
       "concept": "When Good Things Finally Find You ✨",
       "category": "Heal By Words 🤍",
@@ -13902,7 +13905,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 15,
       "day": "Day 15",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Zero Explanations Needed 🌿 #Shorts",
       "concept": "Zero Explanations Needed 🌿",
       "category": "Heal By Words 🤍",
@@ -13928,7 +13931,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 16,
       "day": "Day 16",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Your Future Self Is Proud Of You #Shorts",
       "concept": "Your Future Self Is Proud Of You",
       "category": "Heal By Words 🤍",
@@ -13954,7 +13957,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 17,
       "day": "Day 17",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "How The Right People Feel 🏡 #Shorts",
       "concept": "How The Right People Feel 🏡",
       "category": "Heal By Words 🤍",
@@ -13980,7 +13983,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 18,
       "day": "Day 18",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Celebrate Your Quiet Wins Today ✨ #Shorts",
       "concept": "Celebrate Your Quiet Wins Today ✨",
       "category": "Heal By Words 🤍",
@@ -14007,7 +14010,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 19,
       "day": "Day 19",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "What Real Healing Looks Like 💫 #Shorts",
       "concept": "What Real Healing Looks Like 💫",
       "category": "Heal By Words 🤍",
@@ -14034,7 +14037,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 20,
       "day": "Day 20",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Everything You Lost Made Space ☀️ #Shorts",
       "concept": "Everything You Lost Made Space ☀️",
       "category": "Heal By Words 🤍",
@@ -14061,7 +14064,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 21,
       "day": "Day 21",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Stop Fighting Imaginary Battles 🧠 #Shorts",
       "concept": "Stop Fighting Imaginary Battles 🧠",
       "category": "Heal By Words 🤍",
@@ -14088,7 +14091,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 22,
       "day": "Day 22",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Why Your Brain Overthinks Everything #Shorts",
       "concept": "Why Your Brain Overthinks Everything",
       "category": "Heal By Words 🤍",
@@ -14115,7 +14118,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 23,
       "day": "Day 23",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Read This If You're Stressed Tonight 🌬️ #Shorts",
       "concept": "Read This If You're Stressed Tonight 🌬️",
       "category": "Heal By Words 🤍",
@@ -14142,7 +14145,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 24,
       "day": "Day 24",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Stop Replaying Old Conversations #Shorts",
       "concept": "Stop Replaying Old Conversations",
       "category": "Heal By Words 🤍",
@@ -14169,7 +14172,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 25,
       "day": "Day 25",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "A Delayed Text Isn't Rejection #Shorts",
       "concept": "A Delayed Text Isn't Rejection",
       "category": "Heal By Words 🤍",
@@ -14196,7 +14199,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 26,
       "day": "Day 26",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Your Track Record Is 100% Undefeated #Shorts",
       "concept": "Your Track Record Is 100% Undefeated",
       "category": "Heal By Words 🤍",
@@ -14223,7 +14226,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 27,
       "day": "Day 27",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Stop Apologizing For Existing #Shorts",
       "concept": "Stop Apologizing For Existing",
       "category": "Heal By Words 🤍",
@@ -14250,7 +14253,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 28,
       "day": "Day 28",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Let People Misunderstand You #Shorts",
       "concept": "Let People Misunderstand You",
       "category": "Heal By Words 🤍",
@@ -14277,7 +14280,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 29,
       "day": "Day 29",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Rest Is Not Quitting 🌿 #Shorts",
       "concept": "Rest Is Not Quitting 🌿",
       "category": "Heal By Words 🤍",
@@ -14304,7 +14307,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 30,
       "day": "Day 30",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "What If It All Works Out? ✨ #Shorts",
       "concept": "What If It All Works Out? ✨",
       "category": "Heal By Words 🤍",
@@ -14331,7 +14334,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 31,
       "day": "Day 31",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "They Don't Miss You, They Miss Control #Shorts",
       "concept": "They Don't Miss You, They Miss Control",
       "category": "Heal By Words 🤍",
@@ -14358,7 +14361,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 32,
       "day": "Day 32",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Why People Hate Your Boundaries #Shorts",
       "concept": "Why People Hate Your Boundaries",
       "category": "Heal By Words 🤍",
@@ -14385,7 +14388,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 33,
       "day": "Day 33",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "It Wasn't A Mistake, It Was A Choice #Shorts",
       "concept": "It Wasn't A Mistake, It Was A Choice",
       "category": "Heal By Words 🤍",
@@ -14412,7 +14415,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 34,
       "day": "Day 34",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "When You Stop Being A Doormat #Shorts",
       "concept": "When You Stop Being A Doormat",
       "category": "Heal By Words 🤍",
@@ -14439,7 +14442,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 35,
       "day": "Day 35",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Words Without Change Are Manipulation #Shorts",
       "concept": "Words Without Change Are Manipulation",
       "category": "Heal By Words 🤍",
@@ -14466,7 +14469,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 36,
       "day": "Day 36",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Revoke Their Access Quietly 🔒 #Shorts",
       "concept": "Revoke Their Access Quietly 🔒",
       "category": "Heal By Words 🤍",
@@ -14493,7 +14496,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 37,
       "day": "Day 37",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Built A Wall From Their Stones #Shorts",
       "concept": "Built A Wall From Their Stones",
       "category": "Heal By Words 🤍",
@@ -14520,7 +14523,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 38,
       "day": "Day 38",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "The Best Revenge Is Moving On #Shorts",
       "concept": "The Best Revenge Is Moving On",
       "category": "Heal By Words 🤍",
@@ -14547,7 +14550,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 39,
       "day": "Day 39",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "They Understand, They Just Don't Care #Shorts",
       "concept": "They Understand, They Just Don't Care",
       "category": "Heal By Words 🤍",
@@ -14574,7 +14577,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 40,
       "day": "Day 40",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Believe People The First Time #Shorts",
       "concept": "Believe People The First Time",
       "category": "Heal By Words 🤍",
@@ -14601,7 +14604,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 41,
       "day": "Day 41",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "You Miss The Illusion, Not Them ⏳ #Shorts",
       "concept": "You Miss The Illusion, Not Them ⏳",
       "category": "Heal By Words 🤍",
@@ -14628,7 +14631,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 42,
       "day": "Day 42",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Never Shrink To Fit Old Rooms 🌱 #Shorts",
       "concept": "Never Shrink To Fit Old Rooms 🌱",
       "category": "Heal By Words 🤍",
@@ -14655,7 +14658,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 43,
       "day": "Day 43",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Right Person, Wrong Chapter 🕰️ #Shorts",
       "concept": "Right Person, Wrong Chapter 🕰️",
       "category": "Heal By Words 🤍",
@@ -14682,7 +14685,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 44,
       "day": "Day 44",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Staying Soft Is Real Strength 👑 #Shorts",
       "concept": "Staying Soft Is Real Strength 👑",
       "category": "Heal By Words 🤍",
@@ -14709,7 +14712,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 45,
       "day": "Day 45",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "The One Who Made You Feel Safe #Shorts",
       "concept": "The One Who Made You Feel Safe",
       "category": "Heal By Words 🤍",
@@ -14736,7 +14739,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 46,
       "day": "Day 46",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "What Discipline Actually Means 🔥 #Shorts",
       "concept": "What Discipline Actually Means 🔥",
       "category": "Heal By Words 🤍",
@@ -14763,7 +14766,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 47,
       "day": "Day 47",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Why Solitude Becomes Addictive 🧘 #Shorts",
       "concept": "Why Solitude Becomes Addictive 🧘",
       "category": "Heal By Words 🤍",
@@ -14790,7 +14793,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 48,
       "day": "Day 48",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Everything Connects Looking Back 🌌 #Shorts",
       "concept": "Everything Connects Looking Back 🌌",
       "category": "Heal By Words 🤍",
@@ -14817,7 +14820,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 49,
       "day": "Day 49",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Protect Your Inner Peace First 🛡️ #Shorts",
       "concept": "Protect Your Inner Peace First 🛡️",
       "category": "Heal By Words 🤍",
@@ -14844,7 +14847,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 50,
       "day": "Day 50",
-      "slot": "17:30 IST (5:30 PM IST — Heal By Words)",
+      "slot": "21:00 IST (9:00 PM IST — Daily Heal By Words)",
       "title": "Build Your Own Light 🕯️ #Shorts",
       "concept": "Build Your Own Light 🕯️",
       "category": "Heal By Words 🤍",
@@ -15280,10 +15283,10 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_004_applause_vs_silence_master.mp4",
       "cover_filename": "cover_mindful_palace_004.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_004.jpg",
-      "status": "READY 🚀",
-      "target_drop": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED ⏳",
+      "target_drop": "Sat, Dec 05 @ 9:00 PM IST",
+      "youtube_id": "-WOxbA1kmBM",
+      "youtube_url": "https://youtube.com/shorts/-WOxbA1kmBM",
       "views": null
     },
     {

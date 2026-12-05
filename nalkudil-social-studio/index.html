@@ -1893,7 +1893,7 @@
               <span class="cat-badge" style="background: rgba(230, 57, 70, 0.15); color: #FF4D6D; border: 1px solid rgba(230, 57, 70, 0.3); font-weight: 700;">🤍 ${escapeHtml(item.category || 'Heal By Words')}</span>
               <span class="cat-badge">⏱️ 2.0s Kinetic Loop</span>
               <span class="cat-badge" style="background: rgba(0, 245, 212, 0.12); color: #00F5D4; border: 1px solid rgba(0, 245, 212, 0.3);">❤️ ${escapeHtml(item.animation_type || '')}</span>
-              <span class="slot-badge">🕒 17:30 IST Evening Mood</span>
+              <span class="slot-badge">🕒 9:00 PM IST Daily Mood</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: ${isUnlisted ? 'rgba(245, 158, 11, 0.2)' : 'rgba(239, 68, 68, 0.2)'}; color: ${isUnlisted ? '#F59E0B' : '#EF4444'}; border: 1px solid ${isUnlisted ? 'rgba(245, 158, 11, 0.4)' : 'rgba(239, 68, 68, 0.4)'}; text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isUnlisted ? '🔗 Unlisted Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short'))}</a>` : ''}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
@@ -2105,7 +2105,7 @@ ${item.description}`;
               <span class="ep-badge gold" style="background: linear-gradient(135deg, #FFB800, #FF3D00); color: #070B11; font-weight: 800;">EPISODE #${String(ep).padStart(2, '0')}</span>
               <span class="cat-badge" style="background: rgba(255, 184, 0, 0.12); color: #FFD700; border: 1px solid rgba(255, 184, 0, 0.3);">⚡ ${escapeHtml(item.category)}</span>
               <span class="cat-badge">🌀 The Loop Minimalist Animation</span>
-              <span class="slot-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; font-weight: 700;">🕒 ${escapeHtml(item.target_drop || item.slot || '21:30 IST (Mon-Fri)')}</span>
+              <span class="slot-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; font-weight: 700;">🕒 ${escapeHtml(item.target_drop || item.slot || '9:00 PM IST (Daily)')}</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short')}</a>` : ''}
               <a href="${item.playlist_url || 'https://www.youtube.com/playlist?list=PLePHexsR8nF4'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFD700; border: 1px solid rgba(255, 184, 0, 0.4); text-decoration: none; font-weight: 700;">📑 Motivation Playlist</a>
             </div>

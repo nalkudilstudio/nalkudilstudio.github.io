@@ -737,9 +737,9 @@ window.PUBLISHING_CATALOG = {
       "views": 211,
       "view_count": 211,
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 22",
@@ -1724,9 +1724,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 188,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 49",
@@ -1760,9 +1760,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 38,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 50",
@@ -1901,9 +1901,9 @@ window.PUBLISHING_CATALOG = {
       "views": 49,
       "view_count": 49,
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 54",
@@ -1937,9 +1937,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 37,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 55",
@@ -1973,9 +1973,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 87,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 56",
@@ -2009,9 +2009,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 68,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 57",
@@ -2071,9 +2071,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 64,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 59",
@@ -2106,9 +2106,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 1200,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 60",
@@ -2141,9 +2141,9 @@ window.PUBLISHING_CATALOG = {
       "view_count": 31,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 61",
@@ -2177,8 +2177,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 62",
@@ -2207,13 +2207,13 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 62 / 100: No Code AI — (Day 62/100) Build an AI App Without Writing Code\n\nDive into today's bite-sized AI architecture breakdown! We unpack No Code AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 62 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "NGZPkt60CZs",
       "youtube_url": "https://youtube.com/shorts/NGZPkt60CZs",
-      "views": 98,
-      "view_count": 98,
+      "views": 239,
+      "view_count": 239,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 63",
@@ -2238,9 +2238,17 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Enterprise AI success is measured by high-quality automated ticket deflection, human-in-the-loop task acceleration, and maintaining positive unit economics.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 64 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 63/100\n\nIn Day 63 on Enterprise AI, what is the key metric for measuring enterprise AI business value?\n\nA) Deflection rate and cycle-time compression balanced against inference costs\nB) Total number of raw prompt queries submitted by non-technical employees\nC) The size in gigabytes of the fine-tuned checkpoint weights file on disk\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Enterprise AI success is measured by high-quality automated ticket deflection, human-in-the-loop task acceleration, and maintaining positive unit economics.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 64 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 63 / 100: Enterprise AI — (Day 63/100) Why Big Companies Are Slower to Use AI Than You Think\n\nDive into today's bite-sized AI architecture breakdown! We unpack Enterprise AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 63 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
-      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "youtube_id": "sgZZLYvH4i8",
+      "youtube_url": "https://youtube.com/shorts/sgZZLYvH4i8",
+      "views": 33,
+      "view_count": 33,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 64",
@@ -3607,11 +3615,12 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
-      "views": 556,
-      "view_count": 556,
+      "views": 557,
+      "view_count": 557,
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 14,
@@ -4009,9 +4018,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 106,
       "view_count": 106,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 28,
@@ -4528,7 +4537,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "youtube_id": "ltuvoJi5sro",
       "youtube_url": "https://youtube.com/shorts/ltuvoJi5sro",
-      "target_drop": "Sun, Dec 06 @ 12:30 PM IST"
+      "target_drop": "Sun, Dec 06 @ 12:30 PM IST",
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 47,
@@ -4672,9 +4684,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 61,
       "view_count": 61,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 54,
@@ -4701,7 +4713,7 @@ window.PUBLISHING_CATALOG = {
       "views": 48,
       "view_count": 48,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": true,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4730,7 +4742,7 @@ window.PUBLISHING_CATALOG = {
       "views": 90,
       "view_count": 90,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": true,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4808,9 +4820,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ktMsIeb3pY4",
       "youtube_url": "https://youtube.com/shorts/ktMsIeb3pY4",
       "target_drop": "PUBLISHED ✅",
-      "views": 44,
-      "view_count": 44,
-      "comment_posted": true,
+      "views": 49,
+      "view_count": 49,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4837,9 +4849,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "jpTjYm_jvwU",
       "youtube_url": "https://youtube.com/shorts/jpTjYm_jvwU",
       "target_drop": "PUBLISHED ✅",
-      "views": 91,
-      "view_count": 91,
-      "comment_posted": true,
+      "views": 96,
+      "view_count": 96,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4868,7 +4880,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/X2ednWuzbTo",
       "views": 41,
       "view_count": 41,
-      "comment_posted": true,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4895,11 +4907,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "9xdfIFzNRQM",
       "youtube_url": "https://youtube.com/shorts/9xdfIFzNRQM",
       "target_drop": "PUBLISHED ✅",
-      "views": 95,
-      "view_count": 95,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 99,
+      "view_count": 99,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 58,
@@ -4923,7 +4935,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "youtube_id": "72n6yB5hyEo",
       "youtube_url": "https://youtube.com/shorts/72n6yB5hyEo",
-      "target_drop": "Scheduled on @TheLoopVid ⏳"
+      "target_drop": "Scheduled on @TheLoopVid ⏳",
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 59,
@@ -4948,11 +4963,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "C5LKtKpzQeU",
       "youtube_url": "https://youtube.com/shorts/C5LKtKpzQeU",
       "target_drop": "PUBLISHED ✅",
-      "views": 199,
-      "view_count": 199,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 203,
+      "view_count": 203,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 60,
@@ -4977,11 +4992,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "6rxP3hOiljQ",
       "youtube_url": "https://youtube.com/shorts/6rxP3hOiljQ",
       "target_drop": "PUBLISHED ✅",
-      "views": 659,
-      "view_count": 659,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 649,
+      "view_count": 649,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 61,
@@ -5006,11 +5021,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "f6FztPItDhY",
       "youtube_url": "https://youtube.com/shorts/f6FztPItDhY",
       "target_drop": "PUBLISHED ✅",
-      "views": 95,
-      "view_count": 95,
+      "views": 98,
+      "view_count": 98,
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 62,
@@ -6439,14 +6454,14 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
-      "youtube_id": "dW631CaY4l0",
-      "youtube_url": "https://youtube.com/shorts/dW631CaY4l0",
-      "views": 102,
-      "view_count": 102,
+      "youtube_id": "ltuvoJi5sro",
+      "youtube_url": "https://youtube.com/shorts/ltuvoJi5sro",
+      "views": 7,
+      "view_count": 7,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 130,
@@ -11215,12 +11230,12 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "4H__rUlX1DU",
       "youtube_url": "https://youtube.com/shorts/4H__rUlX1DU",
-      "views": 116,
-      "view_count": 116,
+      "views": 117,
+      "view_count": 117,
       "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Trend 2",
@@ -11295,9 +11310,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "slug": "high_beam_blinder",
       "view_count": 76,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 8,
@@ -11322,12 +11337,12 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 556,
+      "views": 557,
       "slug": "pavement_rider",
-      "view_count": 556,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "view_count": 557,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 11,
@@ -11354,9 +11369,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "saUMcfAp-w0",
       "views": 498,
       "view_count": 498,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 2,
@@ -11377,16 +11392,16 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "NlpcTVodUY8",
       "youtube_url": "https://youtube.com/shorts/NlpcTVodUY8",
-      "views": 387,
+      "views": 389,
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 2,
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
-      "view_count": 387,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "view_count": 389,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 3,
@@ -11411,12 +11426,12 @@ window.PUBLISHING_CATALOG = {
       "slug": "signal_avathara_horn_guy",
       "youtube_id": "y0DYG2FgViM",
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
-      "views": 223,
-      "view_count": 223,
+      "views": 236,
+      "view_count": 236,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 4,
@@ -11595,11 +11610,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/dMHjSk1qJ8w",
       "youtube_id": "dMHjSk1qJ8w",
-      "views": 215,
-      "view_count": 215,
+      "views": 222,
+      "view_count": 222,
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 13,
@@ -11624,11 +11639,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_fGDYm3mewA",
       "youtube_id": "_fGDYm3mewA",
-      "views": 194,
-      "view_count": 194,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 196,
+      "view_count": 196,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 14,
@@ -11655,9 +11670,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "_WHKmal6na0",
       "views": 550,
       "view_count": 550,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 15,
@@ -11682,11 +11697,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/2C6jKPXRnPA",
       "youtube_id": "2C6jKPXRnPA",
-      "views": 419,
-      "view_count": 419,
+      "views": 429,
+      "view_count": 429,
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 16,
@@ -11704,14 +11719,18 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_016.jpg",
       "cover_filename": "cover_comic_016.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 16,
-      "target_drop": "Sun, Dec 06 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/oOrrRYrwWJM",
       "youtube_id": "oOrrRYrwWJM",
-      "views": null
+      "views": 42,
+      "view_count": 42,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 17,
@@ -12922,9 +12941,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 69,
       "view_count": 69,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 3,
@@ -12948,9 +12967,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 97,
       "view_count": 97,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 4,
@@ -13055,9 +13074,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/HvPMWePUfBs",
       "views": 58,
       "view_count": 58,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 8,
@@ -13082,7 +13101,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/XdfbENkm5E0",
       "views": 763,
       "view_count": 763,
-      "comment_posted": true,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13109,7 +13128,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/N7OCv7zCVko",
       "views": 1000,
       "view_count": 1000,
-      "comment_posted": true,
+      "comment_posted": false,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13137,9 +13156,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-cDPsLYZoEw",
       "views": 600,
       "view_count": 600,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 11,
@@ -13163,11 +13182,11 @@ window.PUBLISHING_CATALOG = {
       "cover_filename": "cover_motivation_042.jpg",
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
-      "views": 362,
-      "view_count": 362,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 363,
+      "view_count": 363,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 12,
@@ -13190,11 +13209,11 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 3,
       "youtube_id": "WdrtKbAg5D0",
       "youtube_url": "https://youtube.com/shorts/WdrtKbAg5D0",
-      "views": 338,
-      "view_count": 338,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 340,
+      "view_count": 340,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 13,
@@ -13301,11 +13320,11 @@ window.PUBLISHING_CATALOG = {
       "priority_rank": 8,
       "youtube_id": "UwWJqcyxwe0",
       "youtube_url": "https://youtube.com/shorts/UwWJqcyxwe0",
-      "views": 101,
-      "view_count": 101,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 104,
+      "view_count": 104,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 18,
@@ -14020,11 +14039,11 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 227,
-      "view_count": 227,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "views": 230,
+      "view_count": 230,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 52,
@@ -14158,9 +14177,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 111,
       "view_count": 111,
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 1,
@@ -14319,12 +14338,12 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "FQL_GLcJmRM",
       "youtube_url": "https://youtube.com/shorts/FQL_GLcJmRM",
-      "views": 161,
-      "view_count": 161,
+      "views": 163,
+      "view_count": 163,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 8,
@@ -14353,12 +14372,12 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "GY4WF81IPrw",
       "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
-      "views": 501,
-      "view_count": 501,
+      "views": 504,
+      "view_count": 504,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 9,
@@ -14387,12 +14406,12 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "Q3hiWJmB0hs",
       "youtube_url": "https://youtube.com/shorts/Q3hiWJmB0hs",
-      "views": 112,
-      "view_count": 112,
+      "views": 116,
+      "view_count": 116,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 10,
@@ -14418,10 +14437,15 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "youtube_id": "r5LWn_nMKsI",
       "youtube_url": "https://youtube.com/shorts/r5LWn_nMKsI",
-      "target_drop": "Sun, Dec 06 @ 9:00 PM IST"
+      "target_drop": "PUBLISHED ✅",
+      "views": 28,
+      "view_count": 28,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 11,
@@ -14451,11 +14475,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "X5nJsrCaQHY",
       "youtube_url": "https://youtube.com/shorts/X5nJsrCaQHY",
       "target_drop": "PUBLISHED ✅",
-      "views": 43,
-      "view_count": 43,
+      "views": 56,
+      "view_count": 56,
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 12,
@@ -15842,8 +15866,8 @@ window.PUBLISHING_CATALOG = {
       "views": 1200,
       "view_count": 1200,
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 3,
@@ -15884,8 +15908,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "9ZnDW-VUaYw",
       "youtube_url": "https://youtube.com/shorts/9ZnDW-VUaYw",
-      "views": 1000,
-      "view_count": 1000,
+      "views": 1200,
+      "view_count": 1200,
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "missing"
@@ -15932,8 +15956,8 @@ window.PUBLISHING_CATALOG = {
       "views": 1000,
       "view_count": 1000,
       "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 5,
@@ -15970,11 +15994,15 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_005_priority_vs_motivation_master.mp4",
       "cover_filename": "cover_mindful_palace_005.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_005.jpg",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Sun, Dec 06 @ 9:00 PM IST",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "95Q7gYhFDW0",
       "youtube_url": "https://youtube.com/shorts/95Q7gYhFDW0",
-      "views": null
+      "views": 105,
+      "view_count": 105,
+      "comment_posted": false,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 6,

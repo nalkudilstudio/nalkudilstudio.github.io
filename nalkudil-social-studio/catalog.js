@@ -737,7 +737,7 @@ window.PUBLISHING_CATALOG = {
       "views": 211,
       "view_count": 211,
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -1724,7 +1724,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 188,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -1760,7 +1760,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 38,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -1901,7 +1901,7 @@ window.PUBLISHING_CATALOG = {
       "views": 49,
       "view_count": 49,
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -1937,7 +1937,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 37,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -1973,7 +1973,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 87,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2009,7 +2009,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 68,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2071,7 +2071,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 64,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2106,7 +2106,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 1200,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2141,7 +2141,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 31,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2176,7 +2176,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 25,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2211,7 +2211,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": 239,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -2246,7 +2246,7 @@ window.PUBLISHING_CATALOG = {
       "views": 33,
       "view_count": 33,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4018,7 +4018,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 106,
       "view_count": 106,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4538,7 +4538,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ltuvoJi5sro",
       "youtube_url": "https://youtube.com/shorts/ltuvoJi5sro",
       "target_drop": "Sun, Dec 06 @ 12:30 PM IST",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4684,7 +4684,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 61,
       "view_count": 61,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4713,7 +4713,7 @@ window.PUBLISHING_CATALOG = {
       "views": 48,
       "view_count": 48,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4742,7 +4742,7 @@ window.PUBLISHING_CATALOG = {
       "views": 90,
       "view_count": 90,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4822,7 +4822,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 49,
       "view_count": 49,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4851,7 +4851,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 96,
       "view_count": 96,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4880,7 +4880,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/X2ednWuzbTo",
       "views": 41,
       "view_count": 41,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4909,7 +4909,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 99,
       "view_count": 99,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4936,7 +4936,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "72n6yB5hyEo",
       "youtube_url": "https://youtube.com/shorts/72n6yB5hyEo",
       "target_drop": "Scheduled on @TheLoopVid ⏳",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4965,7 +4965,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 203,
       "view_count": 203,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -4994,7 +4994,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 649,
       "view_count": 649,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -5023,7 +5023,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 98,
       "view_count": 98,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -6459,7 +6459,7 @@ window.PUBLISHING_CATALOG = {
       "views": 7,
       "view_count": 7,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11233,7 +11233,7 @@ window.PUBLISHING_CATALOG = {
       "views": 117,
       "view_count": 117,
       "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11310,7 +11310,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "slug": "high_beam_blinder",
       "view_count": 76,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11340,7 +11340,7 @@ window.PUBLISHING_CATALOG = {
       "views": 557,
       "slug": "pavement_rider",
       "view_count": 557,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11369,7 +11369,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "saUMcfAp-w0",
       "views": 498,
       "view_count": 498,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11399,7 +11399,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
       "view_count": 389,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11429,7 +11429,7 @@ window.PUBLISHING_CATALOG = {
       "views": 236,
       "view_count": 236,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11612,7 +11612,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "dMHjSk1qJ8w",
       "views": 222,
       "view_count": 222,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11641,7 +11641,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "_fGDYm3mewA",
       "views": 196,
       "view_count": 196,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11670,7 +11670,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "_WHKmal6na0",
       "views": 550,
       "view_count": 550,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11699,7 +11699,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "2C6jKPXRnPA",
       "views": 429,
       "view_count": 429,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -11726,9 +11726,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/oOrrRYrwWJM",
       "youtube_id": "oOrrRYrwWJM",
-      "views": 42,
-      "view_count": 42,
-      "comment_posted": false,
+      "views": 44,
+      "view_count": 44,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -12941,7 +12941,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 69,
       "view_count": 69,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -12967,7 +12967,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 97,
       "view_count": 97,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13074,7 +13074,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/HvPMWePUfBs",
       "views": 58,
       "view_count": 58,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13101,7 +13101,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/XdfbENkm5E0",
       "views": 763,
       "view_count": 763,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13128,7 +13128,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/N7OCv7zCVko",
       "views": 1000,
       "view_count": 1000,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13156,7 +13156,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-cDPsLYZoEw",
       "views": 600,
       "view_count": 600,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13184,7 +13184,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
       "views": 363,
       "view_count": 363,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13211,7 +13211,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/WdrtKbAg5D0",
       "views": 340,
       "view_count": 340,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -13322,7 +13322,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/UwWJqcyxwe0",
       "views": 104,
       "view_count": 104,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14041,7 +14041,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
       "views": 230,
       "view_count": 230,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14177,7 +14177,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 111,
       "view_count": 111,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14341,7 +14341,7 @@ window.PUBLISHING_CATALOG = {
       "views": 163,
       "view_count": 163,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14375,7 +14375,7 @@ window.PUBLISHING_CATALOG = {
       "views": 504,
       "view_count": 504,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14409,7 +14409,7 @@ window.PUBLISHING_CATALOG = {
       "views": 116,
       "view_count": 116,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14441,9 +14441,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "r5LWn_nMKsI",
       "youtube_url": "https://youtube.com/shorts/r5LWn_nMKsI",
       "target_drop": "PUBLISHED ✅",
-      "views": 28,
-      "view_count": 28,
-      "comment_posted": false,
+      "views": 31,
+      "view_count": 31,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -14477,7 +14477,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 56,
       "view_count": 56,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -15825,9 +15825,9 @@ window.PUBLISHING_CATALOG = {
       "views": 1200,
       "view_count": 1200,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "commented"
     },
     {
       "episode": 2,
@@ -15865,7 +15865,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/BUVnOTBJ77o",
       "views": 1200,
       "view_count": 1200,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -15910,9 +15910,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/9ZnDW-VUaYw",
       "views": 1200,
       "view_count": 1200,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "commented"
     },
     {
       "episode": 4,
@@ -15955,7 +15955,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-WOxbA1kmBM",
       "views": 1000,
       "view_count": 1000,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },
@@ -15998,9 +15998,9 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "95Q7gYhFDW0",
       "youtube_url": "https://youtube.com/shorts/95Q7gYhFDW0",
-      "views": 105,
-      "view_count": 105,
-      "comment_posted": false,
+      "views": 110,
+      "view_count": 110,
+      "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
     },

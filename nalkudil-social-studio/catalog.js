@@ -4104,12 +4104,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕰️✦\nIf the clock struck thirteen, would you stop and question reality or keep rushing?",
       "cover_url": "assets/the_loop/cover_tale_046.jpg",
       "cover_filename": "cover_tale_046.jpg",
-      "status": "READY",
+      "status": "SCHEDULED ⏳",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
-      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories"
+      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
+      "youtube_id": "ltuvoJi5sro",
+      "youtube_url": "https://youtube.com/shorts/ltuvoJi5sro",
+      "target_drop": "Sun, Dec 06 @ 12:30 PM IST"
     },
     {
       "episode": 47,
@@ -11195,13 +11198,13 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_016.jpg",
       "cover_filename": "cover_comic_016.jpg",
-      "status": "READY 🚀",
+      "status": "SCHEDULED ⏳",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 16,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
+      "target_drop": "Sun, Dec 06 @ 9:00 PM IST",
+      "youtube_url": "https://youtube.com/shorts/oOrrRYrwWJM",
+      "youtube_id": "oOrrRYrwWJM",
       "views": null
     },
     {
@@ -13799,7 +13802,10 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "SCHEDULED ⏳",
+      "youtube_id": "r5LWn_nMKsI",
+      "youtube_url": "https://youtube.com/shorts/r5LWn_nMKsI",
+      "target_drop": "Sun, Dec 06 @ 9:00 PM IST"
     },
     {
       "episode": 11,
@@ -15333,10 +15339,10 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_005_priority_vs_motivation_master.mp4",
       "cover_filename": "cover_mindful_palace_005.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_005.jpg",
-      "status": "READY 🚀",
-      "target_drop": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED ⏳",
+      "target_drop": "Sun, Dec 06 @ 9:00 PM IST",
+      "youtube_id": "95Q7gYhFDW0",
+      "youtube_url": "https://youtube.com/shorts/95Q7gYhFDW0",
       "views": null
     },
     {

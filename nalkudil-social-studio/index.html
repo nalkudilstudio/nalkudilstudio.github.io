@@ -917,10 +917,18 @@
           <p>Autonomous Publishing &amp; 1-Click Mobile Command Deck</p>
         </div>
       </div>
-      <div class="top-stats">
+      <div class="top-stats" style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
         <div class="stat-badge">
           <span class="stat-num" id="stat-published-count">0 / 100</span>
           <span class="stat-lbl" id="stat-suite-label">Published</span>
+        </div>
+        <div class="stat-badge" id="stat-buffer-badge" style="border-color: rgba(16, 185, 129, 0.35);">
+          <span class="stat-num" id="stat-buffer-count" style="color: #34D399;">0 Ready</span>
+          <span class="stat-lbl" id="stat-buffer-label">Buffer</span>
+        </div>
+        <div class="stat-badge" id="stat-comments-badge" style="border-color: rgba(56, 189, 248, 0.35); display: none;">
+          <span class="stat-num" id="stat-comments-count" style="color: #38BDF8; font-size: 14px;">💬 0 • 📌 0</span>
+          <span class="stat-lbl" id="stat-comments-label">Comments &amp; Pins</span>
         </div>
       </div>
     </div>
@@ -933,29 +941,29 @@
         <span>🤖 Sarav × AI</span>
         <span class="tab-count" id="count-sarav">100</span>
       </button>
-      <button class="nav-tab-btn" onclick="switchSuite('sarav_trends', this)">
-        <span>⚡ Tech Radar Trends</span>
-        <span class="tab-count" id="count-trends">6</span>
-      </button>
       <button class="nav-tab-btn" onclick="switchSuite('the_loop', this)">
         <span>🔁 The Loop</span>
         <span class="tab-count" id="count-loop">301</span>
-      </button>
-            <button class="nav-tab-btn" onclick="switchSuite('motivation_tales', this)">
-        <span>⚡ Motivation Tales</span>
-        <span class="tab-count" id="count-motivation">56</span>
-      </button>
-      <button class="nav-tab-btn" onclick="switchSuite('mindful_palace', this)">
-        <span>🏛️ Mindful Palace</span>
-        <span class="tab-count" id="count-mindful-palace">50</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('two_seconds', this)">
         <span>🤍 Heal By Words</span>
         <span class="tab-count" id="count-two-seconds">50</span>
       </button>
+      <button class="nav-tab-btn" onclick="switchSuite('mindful_palace', this)">
+        <span>🏛️ Mindful Palace</span>
+        <span class="tab-count" id="count-mindful-palace">50</span>
+      </button>
       <button class="nav-tab-btn" onclick="switchSuite('comic_tales', this)">
         <span>⚖️ Karma Court</span>
         <span class="tab-count" id="count-comic">50</span>
+      </button>
+      <button class="nav-tab-btn" onclick="switchSuite('sarav_trends', this)">
+        <span>⚡ Tech Radar Trends</span>
+        <span class="tab-count" id="count-trends">6</span>
+      </button>
+      <button class="nav-tab-btn" onclick="switchSuite('motivation_tales', this)">
+        <span>⚡ Motivation Tales</span>
+        <span class="tab-count" id="count-motivation">56</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('sid_isha', this)">
         <span>📖 Sid &amp; Isha</span>
@@ -967,7 +975,7 @@
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('sarav_playlists', this)">
         <span>📺 Playlists Hub</span>
-        <span class="tab-count" id="count-playlists">20</span>
+        <span class="tab-count" id="count-playlists">22</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('studio_apps', this)">
         <span>📱 Studio Apps</span>
@@ -1032,7 +1040,7 @@
     const catalog = window.PUBLISHING_CATALOG || { sarav_ai: [], the_loop: [], sid_isha: [], inkling_ig: [] };
 
     // Published Checklists (persisted in localStorage with version migration)
-    const CATALOG_VERSION = '2026-11-24-v3';
+    const CATALOG_VERSION = '2026-12-06-v1';
     const storageKeys = {
       sarav_ai: 'nss_published_sarav_ai',
       the_loop: 'nss_published_the_loop',
@@ -1078,6 +1086,26 @@
       } catch (e) {}
     }
 
+    function formatItemStatusText(item, isPub) {
+      if (isPub) return 'Published ✅';
+      const st = String((item && item.status) || '');
+      if (st.includes('SCHEDULED')) return 'Scheduled ⏳';
+      if (st.includes('UNLISTED')) return 'Unlisted 🔗';
+      if (st.includes('READY') || st === 'COMPLETED') return 'Ready 🚀';
+      return 'To Be Created 📝';
+    }
+
+    function renderCommentPinBadge(item) {
+      if (!item || item.status !== 'PUBLISHED' || !item.comment_status) return '';
+      if (item.comment_status === 'pinned') {
+        return `<span class="cat-badge" style="background: rgba(16, 185, 129, 0.18); color: #34D399; border: 1px solid rgba(16, 185, 129, 0.4); font-weight: 700;">💬 Commented • 📌 Pinned</span>`;
+      }
+      if (item.comment_status === 'commented') {
+        return `<span class="cat-badge" style="background: rgba(56, 189, 248, 0.15); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); font-weight: 700;">💬 Commented • ⏳ Unpinned</span>`;
+      }
+      return `<span class="cat-badge" style="background: rgba(245, 158, 11, 0.15); color: #FBBF24; border: 1px solid rgba(245, 158, 11, 0.35); font-weight: 700;">⚠️ No Comment</span>`;
+    }
+
     function togglePublishStatus(suite, id) {
       const set = getPublishedSet(suite);
       if (set.has(id)) {
@@ -1097,21 +1125,8 @@
         const checkLabel = cardEl.querySelector('.status-check-label');
         if (checkLabel) {
           checkLabel.classList.toggle('checked', isPub);
-          if (suite === 'sarav_trends') {
-            const trItem = (catalog.sarav_trends || []).find(x => x.episode === id);
-            checkLabel.querySelector('.status-text').textContent = isPub ? 'Published ✅' : (trItem && trItem.status === 'COMPLETED' ? 'Ready 🚀' : 'Queued ⏳');
-          } else if (suite === 'comic_tales') {
-            const ctItem = (catalog.comic_tales || []).find(x => x.episode === id);
-            checkLabel.querySelector('.status-text').textContent = isPub ? 'Published ✅' : (ctItem && ctItem.status && ctItem.status.includes('READY') ? 'Ready 🚀' : 'Queued ⏳');
-          } else if (suite === 'motivation_tales') {
-            const mtItem = (catalog.motivation_tales || []).find(x => x.episode === id);
-            checkLabel.querySelector('.status-text').textContent = isPub ? 'Published ✅' : (mtItem && mtItem.status && mtItem.status.includes('READY') ? 'Ready 🚀' : 'Queued ⏳');
-          } else if (suite === 'two_seconds') {
-            const tsItem = (catalog.two_seconds || []).find(x => x.episode === id);
-            checkLabel.querySelector('.status-text').textContent = isPub ? 'Published ✅' : (tsItem && tsItem.status ? tsItem.status : 'Ready 🚀');
-          } else {
-            checkLabel.querySelector('.status-text').textContent = isPub ? 'Published ✅' : 'Pending';
-          }
+          const item = (catalog[suite] || []).find(x => (suite === 'sid_isha' ? x.day === id : (suite === 'studio_apps' ? x.id === id : x.episode === id)));
+          checkLabel.querySelector('.status-text').textContent = formatItemStatusText(item, isPub);
         }
       }
     }
@@ -1121,13 +1136,61 @@
       const set = getPublishedSet(currentSuite);
       const countEl = document.getElementById('stat-published-count');
       const labelEl = document.getElementById('stat-suite-label');
+      const bufBadge = document.getElementById('stat-buffer-badge');
+      const bufCountEl = document.getElementById('stat-buffer-count');
+      const bufLabelEl = document.getElementById('stat-buffer-label');
+      const comBadge = document.getElementById('stat-comments-badge');
+      const comCountEl = document.getElementById('stat-comments-count');
+      const comLabelEl = document.getElementById('stat-comments-label');
+
+      if (currentSuite === 'sarav_playlists') {
+        if (countEl) countEl.textContent = `${items.length}`;
+        if (labelEl) labelEl.textContent = 'Playlists';
+        if (bufBadge) bufBadge.style.display = 'none';
+        if (comBadge) comBadge.style.display = 'none';
+        return;
+      }
+
       if (currentSuite === 'studio_apps') {
         const liveCount = items.filter(x => x.status === 'PUBLISHED' || (x.status && (x.status.includes('LIVE') || x.status.includes('REVIEW')))).length;
+        const readyCount = items.filter(x => x.status && (x.status.includes('READY') || x.status.includes('BUILT'))).length;
         if (countEl) countEl.textContent = `${liveCount} / ${items.length}`;
         if (labelEl) labelEl.textContent = 'Live / In Review';
-      } else {
-        if (countEl) countEl.textContent = `${set.size} / ${items.length}`;
-        if (labelEl) labelEl.textContent = 'Published';
+        if (bufBadge) bufBadge.style.display = 'flex';
+        if (bufCountEl) bufCountEl.textContent = `${readyCount} Ready`;
+        if (bufLabelEl) bufLabelEl.textContent = 'Built / Ready';
+        if (comBadge) comBadge.style.display = 'none';
+        return;
+      }
+
+      const readyCount = items.filter(x => {
+        const id = currentSuite === 'sid_isha' ? x.day : x.episode;
+        return !set.has(id) && x.status && (x.status.includes('READY') || x.status === 'COMPLETED');
+      }).length;
+      const schedCount = items.filter(x => {
+        const id = currentSuite === 'sid_isha' ? x.day : x.episode;
+        return !set.has(id) && x.status && x.status.includes('SCHEDULED');
+      }).length;
+
+      if (countEl) countEl.textContent = `${set.size} / ${items.length}`;
+      if (labelEl) labelEl.textContent = 'Published';
+
+      if (bufBadge) bufBadge.style.display = 'flex';
+      if (bufCountEl) bufCountEl.textContent = `${readyCount} Ready`;
+      if (bufLabelEl) bufLabelEl.textContent = schedCount > 0 ? `Buffer · ${schedCount} Sched` : 'Buffer';
+
+      const trackedComments = items.filter(x => x.status === 'PUBLISHED' && x.comment_status);
+      if (comBadge) {
+        if (trackedComments.length > 0) {
+          const commentedCount = trackedComments.filter(x => x.comment_status === 'commented' || x.comment_status === 'pinned').length;
+          const pinnedCount = trackedComments.filter(x => x.comment_status === 'pinned').length;
+          const missingCount = trackedComments.filter(x => x.comment_status === 'missing').length;
+          comBadge.style.display = 'flex';
+          if (comCountEl) comCountEl.textContent = `💬 ${commentedCount} · 📌 ${pinnedCount}`;
+          if (comLabelEl) comLabelEl.textContent = missingCount > 0 ? `${missingCount} No Comment` : 'All Commented';
+        } else {
+          comBadge.style.display = 'none';
+        }
       }
     }
 
@@ -1193,9 +1256,8 @@
 
       if (currentSuite === 'sarav_trends') {
         chips.push(
-          { id: 'active', label: '🚀 Active / Live' },
-          { id: 'queued', label: '⏳ Queued' },
-          { id: 'pending', label: '⏳ Pending' },
+          { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'sarav_ai') {
@@ -1207,15 +1269,19 @@
           { id: 'c5', label: 'Cluster 5: GenAI (41–50)' },
           { id: 'c6', label: 'Cluster 6: Ethics & Safety (51–60)' },
           { id: 'upcoming', label: 'Upcoming (61–100)' },
-          { id: 'pending', label: '⏳ Pending' },
+          { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'sarav_playlists') {
         chips.push(
-          { id: '100days', label: '⚡ 100 Days Clusters (11)' },
-          { id: 'techradar', label: '📡 Tech Radar (1)' },
+          { id: '100days', label: '🤖 Sarav × AI (11)' },
+          { id: 'inkling', label: '🔁 Inkling Tales (6)' },
+          { id: 'healbywords', label: '🤍 Heal By Words (1)' },
+          { id: 'mindfulpalace', label: '🏛️ Mindful Palace (1)' },
           { id: 'karma', label: '⚖️ Karma Court (1)' },
-          { id: 'inkling', label: '🔁 Inkling Tales (6)' }
+          { id: 'techradar', label: '⚡ Tech Radar (1)' },
+          { id: 'motivation', label: '⚡ Motivation Tales (1)' }
         );
       } else if (currentSuite === 'the_loop') {
         for (let i = 1; i <= 300; i += 10) {
@@ -1225,7 +1291,9 @@
           chips.push({ id: `b_${startStr}_${endStr}`, label: `Ep ${startStr}–${endStr}` });
         }
         chips.push(
-          { id: 'pending', label: '⏳ Pending' },
+          { id: 'scheduled', label: '⏳ Scheduled' },
+          { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'sid_isha') {
@@ -1234,7 +1302,7 @@
           { id: 'act2', label: 'Act II (Days 9–16)' },
           { id: 'act3', label: 'Act III (Days 17–24)' },
           { id: 'act4', label: 'Act IV (Days 25–30)' },
-          { id: 'pending', label: '⏳ Pending' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'inkling_ig') {
@@ -1244,7 +1312,7 @@
           { id: 'cat_love', label: 'Love' },
           { id: 'cat_scifi', label: 'Sci-Fi' },
           { id: 'cat_hope', label: 'Hope' },
-          { id: 'pending', label: '⏳ Pending' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'motivation_tales') {
@@ -1253,11 +1321,11 @@
           { id: 'all', label: `All (${motCount})` },
           { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'cat_discipline', label: '🛡️ Discipline & Habits' },
           { id: 'cat_perseverance', label: '⛏️ Persistence & Focus' },
           { id: 'cat_mindset', label: '🌱 Mindset & Growth' },
           { id: 'cat_systems', label: '⚡ Systems & Leverage' },
-          { id: 'pending', label: '⏳ Pending' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'mindful_palace') {
@@ -1267,8 +1335,7 @@
           { id: 'ready', label: '🚀 Ready' },
           { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'unlisted', label: '🔗 Unlisted' },
-          { id: 'queued', label: '📝 Queued' },
-          { id: 'pending', label: '⏳ Pending' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'two_seconds') {
@@ -1278,12 +1345,12 @@
           { id: 'unlisted', label: '🔗 Unlisted' },
           { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'cat_closure', label: '💔 Closure' },
           { id: 'cat_trust', label: '🥀 Trust' },
           { id: 'cat_boundaries', label: '🌧️ Boundaries' },
           { id: 'cat_strangers', label: '👤 Strangers' },
           { id: 'cat_letgo', label: '🌱 Let Go' },
-          { id: 'pending', label: '⏳ Pending' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'comic_tales') {
@@ -1292,12 +1359,12 @@
           { id: 'all', label: `All (${ctCount})` },
           { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'cat_traffic', label: '🚗 Traffic & Road' },
           { id: 'cat_digital', label: '📱 Digital & Social' },
           { id: 'cat_office', label: '💼 Corporate & Office' },
           { id: 'cat_civic', label: '🌱 Civic Sense' },
           { id: 'cat_daily', label: '🏡 Neighbors & Life' },
-          { id: 'pending', label: '⏳ Pending' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'studio_apps') {
@@ -1330,15 +1397,21 @@
 
       // Filtering
       const filtered = items.filter(item => {
-        // Published / Pending filter
-        const isPub = pubSet.has(item.episode || item.day);
-        if (currentFilter === 'pending' && isPub) return false;
+        // Unified Status Filter
+        const isPub = pubSet.has(item.episode || item.day || item.id);
+        const stStr = String(item.status || '');
         if (currentFilter === 'published' && !isPub) return false;
+        if (currentFilter === 'pending' && isPub) return false;
+        if (currentSuite !== 'studio_apps' && currentSuite !== 'sarav_playlists') {
+          if (currentFilter === 'ready' && (isPub || !(stStr.includes('READY') || stStr === 'COMPLETED'))) return false;
+          if (currentFilter === 'scheduled' && (isPub || !stStr.includes('SCHEDULED'))) return false;
+          if (currentFilter === 'unlisted' && (isPub || !stStr.includes('UNLISTED'))) return false;
+          if (currentFilter === 'to_be_created' && (isPub || !stStr.includes('TO BE CREATED'))) return false;
+        }
 
         // Suite specific filter
         if (currentSuite === 'sarav_trends') {
-          if (currentFilter === 'active' && item.status !== 'COMPLETED') return false;
-          if (currentFilter === 'queued' && item.status !== 'QUEUED') return false;
+          // unified status filters already handled above
         } else if (currentSuite === 'sarav_ai') {
           const ep = item.episode;
           if (currentFilter === 'c1' && !(ep >= 1 && ep <= 10)) return false;
@@ -1353,6 +1426,9 @@
           if (currentFilter === 'techradar' && item.category !== 'tech_radar') return false;
           if (currentFilter === 'karma' && item.category !== 'karma_court') return false;
           if (currentFilter === 'inkling' && item.category !== 'inkling_tales') return false;
+          if (currentFilter === 'healbywords' && !(item.title || '').includes('Heal By Words')) return false;
+          if (currentFilter === 'mindfulpalace' && item.category !== 'Mindful Palace') return false;
+          if (currentFilter === 'motivation' && item.category !== 'motivation_tales') return false;
         } else if (currentSuite === 'the_loop') {
           const ep = item.episode;
           if (currentFilter.startsWith('b_')) {
@@ -1502,11 +1578,12 @@
               <span class="ep-badge" style="background: linear-gradient(135deg, #EA580C, #F97316); color: #fff;">TREND #${String(ep).padStart(2, '0')}</span>
               <span class="cat-badge">⚡ ${escapeHtml(item.day)}</span>
               <span class="cat-badge">${escapeHtml(item.category || 'Tech Radar')}</span>
-              <span class="slot-badge">🕒 11:30 AM IST Daily</span>
+              <span class="slot-badge">🕒 9:00 PM IST Daily</span>
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('sarav_trends', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (item.status === 'COMPLETED' ? 'Ready 🚀' : 'Queued ⏳')}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -1578,12 +1655,13 @@
               <span class="ep-badge">EP #${String(ep).padStart(3, '0')}</span>
               <span class="cat-badge">${escapeHtml(item.day)}</span>
               <span class="cat-badge">${escapeHtml(item.category)}</span>
-              <span class="slot-badge">🕒 18:00 IST Daily</span>
+              <span class="slot-badge">🕒 9:00 PM IST Daily</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none;">▶️ Live Short</a>` : ''}
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('sarav_ai', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : 'Pending'}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -1692,13 +1770,14 @@
             <div class="card-meta-left">
               <span class="ep-badge cyan">EP #${String(ep).padStart(3, '0')}</span>
               <span class="cat-badge">${escapeHtml(item.day)}</span>
-              <span class="cat-badge">${escapeHtml(item.slot || '19:00 IST')}</span>
+              <span class="cat-badge">${escapeHtml(item.slot || '12:30 PM IST Daily')}</span>
               <span class="cat-badge">${escapeHtml(item.category)}</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: ${item.status && item.status.includes('UNLISTED') ? 'rgba(245, 158, 11, 0.2)' : 'rgba(239, 68, 68, 0.2)'}; color: ${item.status && item.status.includes('UNLISTED') ? '#F59E0B' : '#EF4444'}; border: 1px solid ${item.status && item.status.includes('UNLISTED') ? 'rgba(245, 158, 11, 0.4)' : 'rgba(239, 68, 68, 0.4)'}; text-decoration: none;">${item.status && item.status.includes('SCHEDULED') ? '⏳ Scheduled Short' : (item.status && item.status.includes('UNLISTED') ? '🔗 Unlisted Short' : '▶️ Live Short')}</a>` : ''}
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('the_loop', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (item.status && (item.status.includes('UNLISTED') || item.status.includes('SCHEDULED')) ? item.status : 'Pending')}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -1764,7 +1843,7 @@
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('sid_isha', ${day})">
-              <span class="status-text">${isPublished ? 'Published ✅' : 'Pending'}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -1837,7 +1916,7 @@
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('inkling_ig', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : 'Pending'}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -1895,10 +1974,11 @@
               <span class="cat-badge" style="background: rgba(0, 245, 212, 0.12); color: #00F5D4; border: 1px solid rgba(0, 245, 212, 0.3);">❤️ ${escapeHtml(item.animation_type || '')}</span>
               <span class="slot-badge">🕒 9:00 PM IST Daily Mood</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: ${isUnlisted ? 'rgba(245, 158, 11, 0.2)' : 'rgba(239, 68, 68, 0.2)'}; color: ${isUnlisted ? '#F59E0B' : '#EF4444'}; border: 1px solid ${isUnlisted ? 'rgba(245, 158, 11, 0.4)' : 'rgba(239, 68, 68, 0.4)'}; text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isUnlisted ? '🔗 Unlisted Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short'))}</a>` : ''}
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('two_seconds', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (item.status ? item.status : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -1962,12 +2042,13 @@
               <span class="cat-badge" style="background: rgba(230, 200, 117, 0.12); color: var(--gold-bright); border: 1px solid rgba(230, 200, 117, 0.3);">${escapeHtml(item.category)}</span>
               <span class="cat-badge">🏛️ Melogam Justice</span>
               <span class="cat-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; border: 1px solid rgba(255, 184, 0, 0.3); font-weight: 700;">🎭 @நம்மஊருடிராமா</span>
-              <span class="slot-badge">🕒 13:30 IST Lunchtime Drop</span>
+              <span class="slot-badge">🕒 9:00 PM IST Daily</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);'} text-decoration: none; font-weight: 700;">${isPublished ? '▶️ Live Short' : (isScheduled ? '⏳ Scheduled Short' : '▶️ Preview Short')}</a>` : ''}
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('comic_tales', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -2032,6 +2113,8 @@
       else if (item.category === 'karma_court') { badgeTheme = 'magenta'; catTag = 'KARMA COURT'; }
       else if (item.category === 'inkling_tales') { badgeTheme = 'cyan'; catTag = 'INKLING TALES'; }
       else if (item.category === 'motivation_tales') { badgeTheme = 'gold'; catTag = 'MOTIVATION TALES'; }
+      else if (item.category === 'Mindful Palace') { badgeTheme = 'gold'; catTag = 'MINDFUL PALACE'; }
+      else if ((item.title || '').includes('Heal By Words')) { badgeTheme = 'magenta'; catTag = 'HEAL BY WORDS'; }
       else if (isMaster) { badgeTheme = 'magenta'; catTag = 'MASTER SERIES'; }
 
       return `
@@ -2041,6 +2124,7 @@
               <span class="ep-badge ${badgeTheme}">${catTag}</span>
               <span class="cat-badge" style="color: var(--gold-bright);">${escapeHtml(item.video_count || '')}</span>
               <span class="cat-badge">${escapeHtml(item.cluster_title)}</span>
+              ${item.schedule ? `<span class="slot-badge">🕒 ${escapeHtml(item.schedule)}</span>` : ''}
               ${item.playlist_url ? `<a href="${item.playlist_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: bold;">▶️ Open on YouTube</a>` : '<span class="cat-badge" style="color: #94A3B8;">Staged in Studio</span>'}
             </div>
           </div>
@@ -2108,10 +2192,11 @@ ${item.description}`;
               <span class="slot-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; font-weight: 700;">🕒 ${escapeHtml(item.target_drop || item.slot || '9:00 PM IST (Daily)')}</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short')}</a>` : ''}
               <a href="${item.playlist_url || 'https://www.youtube.com/playlist?list=PLePHexsR8nF4'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFD700; border: 1px solid rgba(255, 184, 0, 0.4); text-decoration: none; font-weight: 700;">📑 Motivation Playlist</a>
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('motivation_tales', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isReady ? 'Ready 🚀' : 'Queued ⏳'))}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 
@@ -2169,10 +2254,11 @@ ${item.description}`;
               <span class="cat-badge">${escapeHtml(item.theme || '')}</span>
               <span class="slot-badge">⏱️ ${escapeHtml(String(item.duration_sec || 12))}s • 9:00 PM IST</span>
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : (isUnlisted ? 'background: rgba(56, 189, 248, 0.18); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);')} text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isUnlisted ? '🔗 Unlisted Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short'))}</a>` : ''}
+              ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('mindful_palace', ${ep})">
-              <span class="status-text">${isPublished ? 'Published ✅' : (isScheduled ? 'Scheduled ⏳' : (isUnlisted ? 'Unlisted 🔗' : (isReady ? 'Ready 🚀' : 'Queued ⏳')))}</span>
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
             </label>
           </div>
 

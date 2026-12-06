@@ -1,3 +1,4 @@
+// Nalkudil Social Studio — Master Publishing Catalog (Synced Dec 06, 2026)
 window.PUBLISHING_CATALOG = {
   "sarav_ai": [
     {
@@ -29,7 +30,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 1 / 100: Tokens — (Day 1/100) Your AI Doesn't Read Words. It Reads THIS\n\nDive into today's bite-sized AI architecture breakdown! We unpack Tokens with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/1beFkdxqO-s\n\n🗳️ Test your knowledge (Day 1 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/1beFkdxqO-s",
       "views": 146,
-      "view_count": 146
+      "view_count": 146,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 2",
@@ -60,7 +65,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 2 / 100: Context Window — (Day 2/100) AI Has a Secret Memory Limit: Context Windows\n\nDive into today's bite-sized AI architecture breakdown! We unpack Context Window with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/mvegAJR9Qdg\n\n🗳️ Test your knowledge (Day 2 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/mvegAJR9Qdg",
       "views": 75,
-      "view_count": 75
+      "view_count": 75,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 3",
@@ -92,7 +101,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/ghOUtQoi9x8",
       "views": 82,
       "view_count": 82,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 4",
@@ -123,7 +136,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 4 / 100: Transformers — (Day 4/100) The One Invention Behind Every AI: Transformers\n\nDive into today's bite-sized AI architecture breakdown! We unpack Transformers with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/kWRB1bpI1QY\n\n🗳️ Test your knowledge (Day 4 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/kWRB1bpI1QY",
       "views": 51,
-      "view_count": 51
+      "view_count": 51,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 5",
@@ -154,7 +171,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 5 / 100: Attention Mechanism — (Day 5/100) How AI Knows Which Words Matter Most: Attention\n\nDive into today's bite-sized AI architecture breakdown! We unpack Attention Mechanism with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/TgiUHtfkWig\n\n🗳️ Test your knowledge (Day 5 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/TgiUHtfkWig",
       "views": 63,
-      "view_count": 63
+      "view_count": 63,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 6",
@@ -185,7 +206,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 6 / 100: Temperature — (Day 6/100) This One Setting Controls AI Creativity: Temperature\n\nDive into today's bite-sized AI architecture breakdown! We unpack Temperature with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/-krKiNXAH_Y\n\n🗳️ Test your knowledge (Day 6 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/-krKiNXAH_Y",
       "views": 40,
-      "view_count": 40
+      "view_count": 40,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 7",
@@ -216,7 +241,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 7 / 100: Zero-shot Learning — (Day 7/100) How AI Solves Tasks It Was NEVER Trained For\n\nDive into today's bite-sized AI architecture breakdown! We unpack Zero-shot Learning with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/A7p_ETb7V48\n\n🗳️ Test your knowledge (Day 7 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/A7p_ETb7V48",
       "views": 143,
-      "view_count": 143
+      "view_count": 143,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 8",
@@ -247,7 +276,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 8 / 100: Few-Shot Prompting — (Day 8/100) Teach AI Anything Using Just 3 Examples: Few-Shot\n\nDive into today's bite-sized AI architecture breakdown! We unpack Few-Shot Prompting with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/EM7Ue3j2u1c\n\n🗳️ Test your knowledge (Day 8 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/EM7Ue3j2u1c",
       "views": 384,
-      "view_count": 384
+      "view_count": 384,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 9",
@@ -278,7 +311,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 9 / 100: Chain of Thought — (Day 9/100) Why \"Think Step by Step\" Makes AI 10x Smarter\n\nDive into today's bite-sized AI architecture breakdown! We unpack Chain of Thought with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/dI-iFQ1j_SY\n\n🗳️ Test your knowledge (Day 9 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/dI-iFQ1j_SY",
       "views": 398,
-      "view_count": 398
+      "view_count": 398,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 10",
@@ -309,7 +346,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 10 / 100: AI Hallucination — (Day 10/100) Why AI Confidently Lies to You: Hallucinations\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Hallucination with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/xnhOWpL_P0E\n\n🗳️ Test your knowledge (Day 10 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/xnhOWpL_P0E",
       "views": 63,
-      "view_count": 63
+      "view_count": 63,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 11",
@@ -340,7 +381,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 11 / 100: System Prompts — (Day 11/100) The Hidden Rules Controlling Every AI: System Prompts\n\nDive into today's bite-sized AI architecture breakdown! We unpack System Prompts with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/os_bDL3rLKM\n\n🗳️ Test your knowledge (Day 11 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/os_bDL3rLKM",
       "views": 147,
-      "view_count": 147
+      "view_count": 147,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 12",
@@ -371,7 +416,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 12 / 100: Prompt Chaining — (Day 12/100) Stop Asking AI One Giant Question: Prompt Chaining\n\nDive into today's bite-sized AI architecture breakdown! We unpack Prompt Chaining with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/tZ_ka5zOvz0\n\n🗳️ Test your knowledge (Day 12 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/tZ_ka5zOvz0",
       "views": 325,
-      "view_count": 325
+      "view_count": 325,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 13",
@@ -403,7 +452,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/xjEeQ-YiteU",
       "views": 156,
       "view_count": 156,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 14",
@@ -434,7 +487,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 14 / 100: Few-shot Prompting — (Day 14/100) Show, Don't Tell: How to Make AI Write Like You\n\nDive into today's bite-sized AI architecture breakdown! We unpack Few-shot Prompting with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/i9KuTmULUfs\n\n🗳️ Test your knowledge (Day 14 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/i9KuTmULUfs",
       "views": 112,
-      "view_count": 112
+      "view_count": 112,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 15",
@@ -465,7 +522,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 15 / 100: Negative Prompting — (Day 15/100) Stop AI From Using Robot Fluff: Negative Prompting\n\nDive into today's bite-sized AI architecture breakdown! We unpack Negative Prompting with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/KFLDBvjufkA\n\n🗳️ Test your knowledge (Day 15 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/KFLDBvjufkA",
       "views": 837,
-      "view_count": 837
+      "view_count": 837,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 16",
@@ -496,7 +557,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 16 / 100: Prompt Injection — (Day 16/100) How 1 Line of Hidden Text Hacks Enterprise AI\n\nDive into today's bite-sized AI architecture breakdown! We unpack Prompt Injection with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/_yAo-Ej18eg\n\n🗳️ Test your knowledge (Day 16 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/_yAo-Ej18eg",
       "views": 163,
-      "view_count": 163
+      "view_count": 163,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 17",
@@ -527,7 +592,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 17 / 100: Structured Output — (Day 17/100) Stop Parsing AI Text: Use Structured JSON Output\n\nDive into today's bite-sized AI architecture breakdown! We unpack Structured Output with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/LXaadvIMv6s\n\n🗳️ Test your knowledge (Day 17 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/LXaadvIMv6s",
       "views": 487,
-      "view_count": 487
+      "view_count": 487,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 18",
@@ -558,7 +627,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 18 / 100: Meta Prompting — (Day 18/100) Stop Writing AI Prompts Yourself: Meta-Prompting\n\nDive into today's bite-sized AI architecture breakdown! We unpack Meta Prompting with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/8lG7o0zeCLA\n\n🗳️ Test your knowledge (Day 18 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/8lG7o0zeCLA",
       "views": 375,
-      "view_count": 375
+      "view_count": 375,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 19",
@@ -589,7 +662,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 19 / 100: Iterative Prompting — (Day 19/100) Stop Accepting AI's First Draft: Fix It Fast\n\nDive into today's bite-sized AI architecture breakdown! We unpack Iterative Prompting with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/c-DmZdCa7W0\n\n🗳️ Test your knowledge (Day 19 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/c-DmZdCa7W0",
       "views": 168,
-      "view_count": 168
+      "view_count": 168,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 20",
@@ -621,7 +698,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/-XcuPBDl2aM",
       "views": 261,
       "view_count": 261,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 21",
@@ -654,7 +735,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxD5FtAgBKpTYGm1F8NxEmOUIba24D59OG",
       "video_url": "https://youtube.com/shorts/5MKvLB09J-c",
       "views": 211,
-      "view_count": 211
+      "view_count": 211,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 22",
@@ -685,7 +770,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 22 / 100: Semantic Search — (Day 22/100) Stop Using Keyword Search for AI: Vector DBs\n\nDive into today's bite-sized AI architecture breakdown! We unpack Semantic Search with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/-AaLQMEHZAU\n\n🗳️ Test your knowledge (Day 22 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/-AaLQMEHZAU",
       "views": 111,
-      "view_count": 111
+      "view_count": 111,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 23",
@@ -718,7 +807,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxS5uxlv44TgUwxuKHRst9KrmkojHgIFfv",
       "video_url": "https://youtube.com/shorts/cCyNsnQAe-Q",
       "views": 96,
-      "view_count": 96
+      "view_count": 96,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 24",
@@ -749,7 +842,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 24 / 100: Chunking — (Day 24/100) Stop Keyword Search for Long Docs: Embeddings\n\nDive into today's bite-sized AI architecture breakdown! We unpack Chunking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/8cc_WGDMOBU\n\n🗳️ Test your knowledge (Day 24 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/8cc_WGDMOBU",
       "views": 158,
-      "view_count": 158
+      "view_count": 158,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 25",
@@ -783,7 +880,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/qY2LbgivWWU",
       "views": 518,
       "view_count": 518,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 26",
@@ -817,7 +918,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/lswnFGuDIq8",
       "views": 578,
       "view_count": 578,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 27",
@@ -849,7 +954,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/KSSWj-5mPus",
       "views": 482,
       "view_count": 482,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 28",
@@ -880,7 +989,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 28 / 100: Hybrid Search — (Day 28/100) Stop Relying on One Search Method: Use Hybrid Search\n\nDive into today's bite-sized AI architecture breakdown! We unpack Hybrid Search with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/O6R4vPadEgk\n\n🗳️ Test your knowledge (Day 28 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/O6R4vPadEgk",
       "views": 139,
-      "view_count": 139
+      "view_count": 139,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 29",
@@ -912,7 +1025,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/fwShBL1tWvo",
       "views": 364,
       "view_count": 364,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 30",
@@ -943,7 +1060,11 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 30 / 100: Retrieval Latency — (Day 30/100) Stop Suffering 5-Second Latency: Optimize Vector Search\n\nDive into today's bite-sized AI architecture breakdown! We unpack Retrieval Latency with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/L61U79mMTLY\n\n🗳️ Test your knowledge (Day 30 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/L61U79mMTLY",
       "views": 127,
-      "view_count": 127
+      "view_count": 127,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 31",
@@ -976,7 +1097,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/Ugkx2NxO8_IbEQK-i7Xanyh7YunTlHQ6iRBi",
       "video_url": "https://youtube.com/shorts/ORpH9c0crUM",
       "views": 135,
-      "view_count": 135
+      "view_count": 135,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 32",
@@ -1009,7 +1134,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/Ugkxs8eMUMZFmtBp8N_IQmXkwu74fi1NU5Ml",
       "video_url": "https://youtube.com/shorts/smgvSDF_r2Y",
       "views": 56,
-      "view_count": 56
+      "view_count": 56,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 33",
@@ -1043,7 +1172,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/7EjgeXQrLsk",
       "views": 140,
       "view_count": 140,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 34",
@@ -1076,7 +1209,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxTKrW4y4_UKPOFt_74HaBYc0nU4Y9zTI9",
       "video_url": "https://youtube.com/shorts/08iitruCQgs",
       "views": 73,
-      "view_count": 73
+      "view_count": 73,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 35",
@@ -1109,7 +1246,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxIlHals7soIhcWL72P_ltkFVXP1-MuLFd",
       "video_url": "https://youtube.com/shorts/5UY-dd-ZHN4",
       "views": 80,
-      "view_count": 80
+      "view_count": 80,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 36",
@@ -1142,7 +1283,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxLtW5Y2jWcIvsTaXUO-zBW4MA-XoMHbQI",
       "video_url": "https://youtube.com/shorts/ktqwATHzvS8",
       "views": 87,
-      "view_count": 87
+      "view_count": 87,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 37",
@@ -1174,7 +1319,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/fav-pse9DUs",
       "views": 57,
       "view_count": 57,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 38",
@@ -1207,7 +1356,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxnMDOeZMoHQ8ehgwwNo8K3760K2_qgnyh",
       "video_url": "https://youtube.com/shorts/-BT8QtTRG8o",
       "views": 138,
-      "view_count": 138
+      "view_count": 138,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 39",
@@ -1240,7 +1393,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxGx0IdoIdUHDnobMMuT-G7UjiXkJCfttM",
       "video_url": "https://youtube.com/shorts/c-R3SjKeUTg",
       "views": 51,
-      "view_count": 51
+      "view_count": 51,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 40",
@@ -1273,7 +1430,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxPKuDumAB-qebjr4mVL4W_ahJLWxUlwcp",
       "video_url": "https://youtube.com/shorts/f-CCh39WHfg",
       "views": 60,
-      "view_count": 60
+      "view_count": 60,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 41",
@@ -1306,7 +1467,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxQAiP5H-jVjR95EwvlJXXNHgb0MI7kkcP",
       "video_url": "https://youtube.com/shorts/Cptnp27fcfY",
       "views": 61,
-      "view_count": 61
+      "view_count": 61,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 42",
@@ -1339,7 +1504,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxPsgsDVzZ4OEjEuEpH1AiPwFpJlYaIHFx",
       "video_url": "https://youtube.com/shorts/FQvfrZT9x1w",
       "views": 53,
-      "view_count": 53
+      "view_count": 53,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 43",
@@ -1372,7 +1541,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/Ugkx2zCIe3Xdt9RNc10VPMSfi_csFXjjpesE",
       "video_url": "https://youtube.com/shorts/Li-x6Zidv4I",
       "views": 84,
-      "view_count": 84
+      "view_count": 84,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 44",
@@ -1405,7 +1578,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxEsHmHlSwQ6wo828XbatwYW-bp7SKPLVS",
       "video_url": "https://youtube.com/shorts/AtzKJda8-3c",
       "views": 51,
-      "view_count": 51
+      "view_count": 51,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 45",
@@ -1438,7 +1615,11 @@ window.PUBLISHING_CATALOG = {
       "poll_url": "https://youtube.com/post/UgkxPixqKhf1B7eYG4PPTHBQqpu9X9vSO8rG",
       "video_url": "https://youtube.com/shorts/10PA16pK0-4",
       "views": 127,
-      "view_count": 127
+      "view_count": 127,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 46",
@@ -1469,7 +1650,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/IHC7t0wtvDc",
       "video_url": "https://youtube.com/shorts/IHC7t0wtvDc",
       "views": 127,
-      "view_count": 127
+      "view_count": 127,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 47",
@@ -1501,7 +1686,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/1EYX3jAKDOk",
       "views": 102,
       "view_count": 102,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 48",
@@ -1533,7 +1722,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/FtZl6NcNJWA",
       "views": 188,
       "view_count": 188,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 49",
@@ -1565,7 +1758,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/T0CGTB5g1_4",
       "views": 38,
       "view_count": 38,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 50",
@@ -1596,7 +1793,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/Fl8-G7aC0T4",
       "video_url": "https://youtube.com/shorts/Fl8-G7aC0T4",
       "views": 46,
-      "view_count": 46
+      "view_count": 46,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 51",
@@ -1628,7 +1829,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/1MXxKKUIpCc",
       "views": 173,
       "view_count": 173,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 52",
@@ -1659,7 +1864,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/RfIlWHoIpic",
       "video_url": "https://youtube.com/shorts/RfIlWHoIpic",
       "views": 40,
-      "view_count": 40
+      "view_count": 40,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 53",
@@ -1690,7 +1899,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/th-6GkMDpNc",
       "video_url": "https://youtube.com/shorts/th-6GkMDpNc",
       "views": 49,
-      "view_count": 49
+      "view_count": 49,
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 54",
@@ -1722,7 +1935,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/ZvS5CHxD5ZM",
       "views": 37,
       "view_count": 37,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 55",
@@ -1754,7 +1971,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/qzvuihrkzHI",
       "views": 87,
       "view_count": 87,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 56",
@@ -1786,7 +2007,11 @@ window.PUBLISHING_CATALOG = {
       "video_url": "https://youtube.com/shorts/6EbXVVwYRo0",
       "views": 68,
       "view_count": 68,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 57",
@@ -1811,8 +2036,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Differential privacy adds bounded mathematical noise during gradient descent, ensuring the inclusion of any individual record cannot be reverse-engineered.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 58 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 57/100\n\nIn Day 57 on AI Privacy, how does differential privacy protect individual records during training?\n\nA) Injects calibrated noise to prevent extraction of specific rows\nB) Deletes all punctuation marks and vowel characters from the training set\nC) Encrypts training data with private keys that the neural network decrypts\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Differential privacy adds bounded mathematical noise during gradient descent, ensuring the inclusion of any individual record cannot be reverse-engineered.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 58 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 57 / 100: AI Privacy — (Day 57/100) Is Your Data Training the Next AI Model?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Privacy with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 57 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 57 / 100: AI Privacy — (Day 57/100) Is Your Data Training the Next AI Model?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Privacy with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 57 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 58",
@@ -1843,7 +2069,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/pjAZyzNth5U",
       "views": 64,
       "view_count": 64,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 59",
@@ -1874,7 +2104,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/bGSjruIu9D4",
       "views": 1200,
       "view_count": 1200,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 60",
@@ -1905,7 +2139,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/IvvgtoymGrc",
       "views": 31,
       "view_count": 31,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Day 61",
@@ -1936,7 +2174,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/O_xItUvifmE",
       "views": 25,
       "view_count": 25,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 62",
@@ -1967,14 +2209,18 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/NGZPkt60CZs",
       "views": 98,
       "view_count": 98,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 63",
       "episode": 63,
       "concept": "Enterprise AI",
       "category": "Enterprise AI & Tools",
-      "filename": "SIGMA_BYTE_63_Why_Big_Companies_Are_Slo.mp4",
+      "filename": "SIGMA_BYTE_63_Why_Big_Companies_Move_Sl.mp4",
       "title": "(Day 63/100) Why Big Companies Are Slower to Use AI Than You Think #shorts #ai",
       "description": "Day 63 of 100 Days of Learning AI 👉 Stop Enterprise AI Delays: Security Is Key! 💡\nWhy do Fortune 500 companies take 12 months to deploy what startups build in a weekend? Enterprise AI demands strict security, audit, and governance.\n\n🧠 KEY TAKEAWAYS:\n- Enterprise barriers: SOC2 compliance, data residency, RBAC, and model governance.\n- Shadow AI creates massive security holes when unvetted tools bypass IT.\n- Winning architectures implement centralized API gateways with full token observability.\n- Security is not a blocker—it is the foundational requirement for scalable deployment.\n\n🔄 Startups move fast and break things; enterprises must deploy AI that never breaks.\n\n───────────────\n🎯 ABOUT THIS SERIES:\nWelcome to Day 63 of 100 Days of Learning AI (Sigma Byte series) with Sarav! Every day in under 45 seconds, we break down high-IQ Artificial Intelligence concepts into clear, practical intuition for creators, developers, and enterprise leaders.\n\n👇 TODAY'S QUESTION:\nIs your IT department blocking or accelerating AI adoption in your company? Drop 'BLOCKING' or 'ACCELERATING' below!\nDrop your thoughts in the comments below! 💬\n\n🔔 SUBSCRIBE to @iamsaravofficial to master AI one byte at a time!\n📌 SAVE the '100 Days of Learning AI' playlist to never miss an episode.\n🌐 Explore projects & architecture: https://iamsaravofficial.com/ai\n───────────────\n\n#shorts #enterpriseai #ai #artificialintelligence #promptengineering #aitools #learnai #sigmabyte #saravxai #100daysofai #machinelearning #techtips",
       "tags": "shorts, viral shorts, trending shorts, viral, trending, enterprise ai, enterprise ai explained, what is enterprise ai, enterprise ai adoption, why enterprises lag in ai, soc2 compliance llm, shadow ai security risk, enterprise genai strategy, chatgpt, ai, artificial intelligence, machine learning, learn ai, 100 days of ai, sigma byte, sarav x ai, iamsaravofficial, tech shorts, tech explained",
@@ -1992,8 +2238,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Enterprise AI success is measured by high-quality automated ticket deflection, human-in-the-loop task acceleration, and maintaining positive unit economics.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 64 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 63/100\n\nIn Day 63 on Enterprise AI, what is the key metric for measuring enterprise AI business value?\n\nA) Deflection rate and cycle-time compression balanced against inference costs\nB) Total number of raw prompt queries submitted by non-technical employees\nC) The size in gigabytes of the fine-tuned checkpoint weights file on disk\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Enterprise AI success is measured by high-quality automated ticket deflection, human-in-the-loop task acceleration, and maintaining positive unit economics.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 64 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 63 / 100: Enterprise AI — (Day 63/100) Why Big Companies Are Slower to Use AI Than You Think\n\nDive into today's bite-sized AI architecture breakdown! We unpack Enterprise AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 63 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "READY 🚀",
+      "whatsapp_post": "Day 63 / 100: Enterprise AI — (Day 63/100) Why Big Companies Are Slower to Use AI Than You Think\n\nDive into today's bite-sized AI architecture breakdown! We unpack Enterprise AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 63 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 64",
@@ -2018,8 +2265,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Mission-critical architectures use confidence score thresholds, routing borderline or high-liability decisions to human specialists for verification.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 65 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 64/100\n\nIn Day 64 on AI Automation, how should automated workflows handle edge cases and high-risk decisions?\n\nA) Implement human-in-the-loop escalation based on model confidence\nB) Force the model to make its best guess regardless of certainty metrics\nC) Silently drop failed transactions without notifying systems administrators\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Mission-critical architectures use confidence score thresholds, routing borderline or high-liability decisions to human specialists for verification.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 65 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 64 / 100: AI Automation — (Day 64/100) AI Doing Your Repetitive Tasks While You Sleep\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Automation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 64 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 64 / 100: AI Automation — (Day 64/100) AI Doing Your Repetitive Tasks While You Sleep\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Automation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 64 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 65",
@@ -2044,8 +2292,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Support bots require deterministic knowledge grounding: answering strictly from verified policy documents and declining to speculate when answers are missing.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 66 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 65/100\n\nIn Day 65 on AI Customer Support, what prevents enterprise customer support bots from hallucinating terms?\n\nA) Strict retrieval grounding with constraints and citation verification\nB) Training the model to always answer yes to every incoming customer question\nC) Disabling tokenization and streaming raw text files directly to the user\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Support bots require deterministic knowledge grounding: answering strictly from verified policy documents and declining to speculate when answers are missing.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 66 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 65 / 100: AI Customer Support — (Day 65/100) Why That Chat Support Might Be AI, Not Human\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Customer Support with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 65 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 65 / 100: AI Customer Support — (Day 65/100) Why That Chat Support Might Be AI, Not Human\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Customer Support with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 65 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 66",
@@ -2070,8 +2319,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Abstract Syntax Trees (AST) allow code copilots to resolve exact variable types, function calls, and import chains across large multi-file repositories.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 67 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 66/100\n\nIn Day 66 on AI Code Assistants, why do modern code assistants index repository AST syntax trees?\n\nA) Understand class hierarchies, symbol references, and dependencies\nB) Compress the entire codebase into a single 16-bit integer token stream\nC) Permanently prevent developers from writing invalid syntax in their editors\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Abstract Syntax Trees (AST) allow code copilots to resolve exact variable types, function calls, and import chains across large multi-file repositories.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 67 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 66 / 100: AI Code Assistants — (Day 66/100) How AI Writes Half Your Code Now\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Code Assistants with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 66 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 66 / 100: AI Code Assistants — (Day 66/100) How AI Writes Half Your Code Now\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Code Assistants with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 66 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 67",
@@ -2096,8 +2346,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Enterprise governance requires end-to-end auditability: tracking model versions, data provenance, red-team benchmarks, and user data privacy enforcement.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 68 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 67/100\n\nIn Day 67 on AI Governance, what constitutes a robust enterprise AI governance framework?\n\nA) Model registries, automated eval gates, telemetry, and compliance\nB) A single legal document signed by developers promising not to misuse models\nC) Blocking corporate internet access to external cloud providers\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Enterprise governance requires end-to-end auditability: tracking model versions, data provenance, red-team benchmarks, and user data privacy enforcement.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 68 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 67 / 100: AI Governance — (Day 67/100) The Rulebook Companies Need Before Using AI\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Governance with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 67 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 67 / 100: AI Governance — (Day 67/100) The Rulebook Companies Need Before Using AI\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Governance with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 67 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 68",
@@ -2122,8 +2373,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 POCs often neglect operational realities: recurring token costs, maintenance of vector DB pipelines, and friction when integrating into legacy enterprise tools.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 69 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 68/100\n\nIn Day 68 on AI ROI, why do many generative AI proof-of-concepts fail to achieve positive ROI?\n\nA) Unanticipated token inference costs, high latency, and lack of integration\nB) Open-source models requiring millions of dollars in monthly license fees\nC) Modern GPUs consuming more power than electrical grids can supply\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 POCs often neglect operational realities: recurring token costs, maintenance of vector DB pipelines, and friction when integrating into legacy enterprise tools.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 69 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 68 / 100: AI ROI — (Day 68/100) How Companies Know If AI Is Actually Worth It\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI ROI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 68 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 68 / 100: AI ROI — (Day 68/100) How Companies Know If AI Is Actually Worth It\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI ROI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 68 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 69",
@@ -2148,8 +2400,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Technology is rarely the sole blocker; successful transformation requires reskilling employees, transparent communication, and redesigning roles around AI leverage.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 70 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 69/100\n\nIn Day 69 on AI Change Management, what is the primary cultural barrier to organizational AI adoption?\n\nA) Employee fear of obsolescence and lack of continuous workflow training\nB) Hardware limitations preventing modern laptops from accessing web browsers\nC) Enterprise databases being fundamentally unable to store textual records\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Technology is rarely the sole blocker; successful transformation requires reskilling employees, transparent communication, and redesigning roles around AI leverage.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 70 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 69 / 100: AI Change Management — (Day 69/100) Why AI Rollouts Fail Even With Great Tech\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Change Management with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 69 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 69 / 100: AI Change Management — (Day 69/100) Why AI Rollouts Fail Even With Great Tech\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Change Management with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 69 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 70",
@@ -2174,8 +2427,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Model abstraction gateways standardize API interfaces, allowing seamless routing and failover across OpenAI, Anthropic, Google, and open-source models.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 71 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 70/100\n\nIn Day 70 on Vendor Lock-in, how can organizations protect against proprietary model vendor lock-in?\n\nA) Abstract model calls behind standardized gateways (LiteLLM, MCP)\nB) Rewrite every internal software application from scratch every six months\nC) Never use any artificial intelligence tools or cloud computing services\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Model abstraction gateways standardize API interfaces, allowing seamless routing and failover across OpenAI, Anthropic, Google, and open-source models.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 71 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 70 / 100: Vendor Lock-in — (Day 70/100) The Hidden Cost of Betting on One AI Provider\n\nDive into today's bite-sized AI architecture breakdown! We unpack Vendor Lock-in with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 70 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 70 / 100: Vendor Lock-in — (Day 70/100) The Hidden Cost of Betting on One AI Provider\n\nDive into today's bite-sized AI architecture breakdown! We unpack Vendor Lock-in with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 70 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 71",
@@ -2200,8 +2454,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 RAG is ideal for dynamic knowledge retrieval. Fine-tuning is used to instill specialized formatting, dialect, domain jargon, or classification patterns.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 72 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 71/100\n\nIn Day 71 on Fine-tuning, when should you choose fine-tuning over Retrieval-Augmented Generation?\n\nA) To adapt model style, specialized syntax, or domain tone rather than facts\nB) Whenever you need to add dynamic, frequently changing product catalogs\nC) To reduce initial engineering setup time from weeks down to a few minutes\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 RAG is ideal for dynamic knowledge retrieval. Fine-tuning is used to instill specialized formatting, dialect, domain jargon, or classification patterns.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 72 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 71 / 100: Fine-tuning — (Day 71/100) Teaching AI YOUR Specific Knowledge & Tone\n\nDive into today's bite-sized AI architecture breakdown! We unpack Fine-tuning with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 71 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 71 / 100: Fine-tuning — (Day 71/100) Teaching AI YOUR Specific Knowledge & Tone\n\nDive into today's bite-sized AI architecture breakdown! We unpack Fine-tuning with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 71 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 72",
@@ -2226,8 +2481,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 LoRA decomposes weight updates into two small low-rank matrices (A and B), updating less than 1% of parameters while preserving the pre-trained foundation.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 73 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 72/100\n\nIn Day 72 on LoRA, why is Low-Rank Adaptation (LoRA) dramatically cheaper than full fine-tuning?\n\nA) Freezes base weights and trains small low-rank adapter matrices\nB) Deletes 90% of model layers to run training on low-power smartphone chips\nC) Replaces neural backpropagation with simple linear regression calculations\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 LoRA decomposes weight updates into two small low-rank matrices (A and B), updating less than 1% of parameters while preserving the pre-trained foundation.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 73 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 72 / 100: LoRA — (Day 72/100) Train AI on a Laptop With 1% of the Weights: LoRA\n\nDive into today's bite-sized AI architecture breakdown! We unpack LoRA with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 72 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 72 / 100: LoRA — (Day 72/100) Train AI on a Laptop With 1% of the Weights: LoRA\n\nDive into today's bite-sized AI architecture breakdown! We unpack LoRA with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 72 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 73",
@@ -2252,8 +2508,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Quantization compresses weights from 16-bit floats to 4-bit integers, cutting VRAM requirements by 70%+ so large models fit on consumer GPUs with negligible quality loss.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 74 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 73/100\n\nIn Day 73 on Quantization, what is the trade-off when quantizing a model from FP16 to 4-bit INT4?\n\nA) Dramatically reduced VRAM and faster inference with minimal loss\nB) Increased memory consumption but higher numerical floating-point precision\nC) Complete elimination of all attention mechanisms in favor of lookup tables\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Quantization compresses weights from 16-bit floats to 4-bit integers, cutting VRAM requirements by 70%+ so large models fit on consumer GPUs with negligible quality loss.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 74 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 73 / 100: Quantization — (Day 73/100) How to Shrink Giant AI Models to Phone Size: Quantization\n\nDive into today's bite-sized AI architecture breakdown! We unpack Quantization with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 73 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 73 / 100: Quantization — (Day 73/100) How to Shrink Giant AI Models to Phone Size: Quantization\n\nDive into today's bite-sized AI architecture breakdown! We unpack Quantization with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 73 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 74",
@@ -2278,8 +2535,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 MoE architectures (like Mixtral or Grok) route each token to top-K experts, giving the model massive parameter capacity while computing only a fraction per forward pass.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 75 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 74/100\n\nIn Day 74 on Mixture of Experts, how does a Mixture of Experts (MoE) model achieve high capacity with low compute?\n\nA) A router dynamically activates a subset of specialist experts per token\nB) Every expert processes every single token simultaneously in parallel\nC) Model merges all expert layers into a single small dense checkpoint\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 MoE architectures (like Mixtral or Grok) route each token to top-K experts, giving the model massive parameter capacity while computing only a fraction per forward pass.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 75 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 74 / 100: Mixture of Experts — (Day 74/100) Why Modern AI Uses Multiple Mini-Brains: MoE\n\nDive into today's bite-sized AI architecture breakdown! We unpack Mixture of Experts with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 74 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 74 / 100: Mixture of Experts — (Day 74/100) Why Modern AI Uses Multiple Mini-Brains: MoE\n\nDive into today's bite-sized AI architecture breakdown! We unpack Mixture of Experts with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 74 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 75",
@@ -2304,8 +2562,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Distillation trains a lightweight student model to replicate the rich output probability distribution (dark knowledge) of a massive teacher, retaining high reasoning in a compact size.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 76 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 75/100\n\nIn Day 75 on Knowledge Distillation, how does a small student model learn from a large teacher model?\n\nA) Trained to match soft probability distribution logits from teacher\nB) Directly copies top 10% of GPU silicon cores from the teacher cluster\nC) Compresses teacher weights into a zip archive and decompresses into memory\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Distillation trains a lightweight student model to replicate the rich output probability distribution (dark knowledge) of a massive teacher, retaining high reasoning in a compact size.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 76 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 75 / 100: Knowledge Distillation — (Day 75/100) How Giant AI Models Teach Pocket SLMs: Distillation\n\nDive into today's bite-sized AI architecture breakdown! We unpack Knowledge Distillation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 75 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 75 / 100: Knowledge Distillation — (Day 75/100) How Giant AI Models Teach Pocket SLMs: Distillation\n\nDive into today's bite-sized AI architecture breakdown! We unpack Knowledge Distillation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 75 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 76",
@@ -2330,8 +2589,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 DeepMind's Chinchilla demonstrated that for compute-optimal training, parameter count and training token volume should double equally, proving earlier models were undertrained.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 77 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 76/100\n\nIn Day 76 on Scaling Laws, what do Chinchilla scaling laws state regarding optimal compute allocation?\n\nA) Model parameter count and token volume must scale in equal proportion\nB) Model parameter size should always scale 10x faster than tokens\nC) Compute should be allocated entirely to increasing attention layer count\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 DeepMind's Chinchilla demonstrated that for compute-optimal training, parameter count and training token volume should double equally, proving earlier models were undertrained.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 77 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 76 / 100: Scaling Laws — (Day 76/100) The Secret Equation That Predicts How Smart AI Gets\n\nDive into today's bite-sized AI architecture breakdown! We unpack Scaling Laws with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 76 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 76 / 100: Scaling Laws — (Day 76/100) The Secret Equation That Predicts How Smart AI Gets\n\nDive into today's bite-sized AI architecture breakdown! We unpack Scaling Laws with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 76 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 77",
@@ -2356,8 +2616,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Causal language models are trained on massive text corpora via self-supervised next-token prediction, minimizing cross-entropy loss without human manual labels.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 78 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 77/100\n\nIn Day 77 on Pretraining, what objective function drives self-supervised pretraining for causal LLMs?\n\nA) Autoregressive cross-entropy loss predicting the next token in a sequence\nB) Supervised classification matching input sentences to human-assigned labels\nC) Reinforcement learning maximizing engagement metrics on platforms\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Causal language models are trained on massive text corpora via self-supervised next-token prediction, minimizing cross-entropy loss without human manual labels.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 78 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 77 / 100: Pretraining — (Day 77/100) The 2 Training Steps Every AI Goes Through\n\nDive into today's bite-sized AI architecture breakdown! We unpack Pretraining with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 77 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 77 / 100: Pretraining — (Day 77/100) The 2 Training Steps Every AI Goes Through\n\nDive into today's bite-sized AI architecture breakdown! We unpack Pretraining with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 77 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 78",
@@ -2382,8 +2643,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Model collapse occurs when successive generations of models train on synthetic data without fresh human ground truth, eroding the tails of probability distributions.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 79 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 78/100\n\nIn Day 78 on Synthetic Data, what danger arises from recursively training models purely on AI-generated text?\n\nA) Model collapse: variance shrinks, causing degenerative hallucination loops\nB) The GPU compiler memory corrupts due to synthetic token syntax formatting\nC) Training speeds drop to zero because AI text lacks information entropy\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Model collapse occurs when successive generations of models train on synthetic data without fresh human ground truth, eroding the tails of probability distributions.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 79 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 78 / 100: Synthetic Data — (Day 78/100) Can AI Train AI Without Human Data? Synthetic Sets\n\nDive into today's bite-sized AI architecture breakdown! We unpack Synthetic Data with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 78 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 78 / 100: Synthetic Data — (Day 78/100) Can AI Train AI Without Human Data? Synthetic Sets\n\nDive into today's bite-sized AI architecture breakdown! We unpack Synthetic Data with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 78 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 79",
@@ -2408,8 +2670,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Distilling reasoning paths from large frontier reasoners into 7B or 14B models democratizes high-IQ problem-solving, making deep logic runnable on local laptops.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 80 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 79/100\n\nIn Day 79 on Model Distillation, why are distilled reasoning models (like DeepSeek-R1-Distill) disruptive?\n\nA) Pack frontier chain-of-thought reasoning into small consumer checkpoints\nB) Require zero GPU compute and run directly on 1990s microcontrollers\nC) Eliminate need for training data by generating answers from pure logic\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Distilling reasoning paths from large frontier reasoners into 7B or 14B models democratizes high-IQ problem-solving, making deep logic runnable on local laptops.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 80 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 79 / 100: Model Distillation — (Day 79/100) Cutting Token Bills by 90% With Distilled Models\n\nDive into today's bite-sized AI architecture breakdown! We unpack Model Distillation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 79 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 79 / 100: Model Distillation — (Day 79/100) Cutting Token Bills by 90% With Distilled Models\n\nDive into today's bite-sized AI architecture breakdown! We unpack Model Distillation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 79 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 80",
@@ -2434,8 +2697,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 By employing sparse activations (such as ReLU thresholding or MoE routing), only relevant pathways compute for each token, cutting power and computational cycles.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 81 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 80/100\n\nIn Day 80 on Sparse Models, how does activation sparsity improve modern transformer efficiency?\n\nA) Only a small fraction of neurons fire for any given token, saving FLOPs\nB) Deletes zero-value weights permanently from the hard disk storage volume\nC) Limits the dictionary vocabulary to only common everyday English words\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 By employing sparse activations (such as ReLU thresholding or MoE routing), only relevant pathways compute for each token, cutting power and computational cycles.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 81 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 80 / 100: Sparse Models — (Day 80/100) How Sparse Models Save Massive Computing Power\n\nDive into today's bite-sized AI architecture breakdown! We unpack Sparse Models with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 80 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 80 / 100: Sparse Models — (Day 80/100) How Sparse Models Save Massive Computing Power\n\nDive into today's bite-sized AI architecture breakdown! We unpack Sparse Models with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 80 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 81",
@@ -2460,8 +2724,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 AGI is widely defined by research institutions as highly autonomous software that surpasses human cognitive capabilities across the vast majority of economically valuable tasks.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 82 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 81/100\n\nIn Day 81 on AGI, what is the consensus benchmark definition of Artificial General Intelligence?\n\nA) Autonomous system outperforming humans across economically valuable work\nB) Any program passing a 5-minute text-based Turing test\nC) A robot physically capable of performing complex human household chores\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 AGI is widely defined by research institutions as highly autonomous software that surpasses human cognitive capabilities across the vast majority of economically valuable tasks.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 82 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 81 / 100: AGI — (Day 81/100) What Happens When AI Matches Human Intelligence?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AGI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 81 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 81 / 100: AGI — (Day 81/100) What Happens When AI Matches Human Intelligence?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AGI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 81 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 82",
@@ -2486,8 +2751,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Emergent abilities are behaviors (like multi-step translation, arithmetic, or symbolic reasoning) that show near-zero accuracy until models reach critical parameter thresholds.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 83 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 82/100\n\nIn Day 82 on Emergent Abilities, what characterizes an emergent ability in large foundation models?\n\nA) Capabilities that appear suddenly at scale but are absent in smaller models\nB) Features programmed directly by software engineers into model source code\nC) Hardware improvements that allow graphics cards to run at higher voltages\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Emergent abilities are behaviors (like multi-step translation, arithmetic, or symbolic reasoning) that show near-zero accuracy until models reach critical parameter thresholds.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 83 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 82 / 100: Emergent Abilities — (Day 82/100) AI Skills That Just... Appear Out of Nowhere\n\nDive into today's bite-sized AI architecture breakdown! We unpack Emergent Abilities with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 82 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 82 / 100: Emergent Abilities — (Day 82/100) AI Skills That Just... Appear Out of Nowhere\n\nDive into today's bite-sized AI architecture breakdown! We unpack Emergent Abilities with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 82 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 83",
@@ -2512,8 +2778,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Frontier models refer to leading-edge systems at the technological boundary, trained with unprecedented compute, multi-modal reasoning, and autonomous problem-solving capabilities.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 84 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 83/100\n\nIn Day 83 on Frontier Models, what defines a frontier AI model in contemporary AI engineering?\n\nA) State-of-the-art models pushing compute boundaries beyond 10^26 FLOPs\nB) Any open-source model available for download on public repositories\nC) Software designed specifically for aerospace and space exploration\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Frontier models refer to leading-edge systems at the technological boundary, trained with unprecedented compute, multi-modal reasoning, and autonomous problem-solving capabilities.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 84 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 83 / 100: Frontier Models — (Day 83/100) The 'Latest and Greatest' AI You Keep Hearing About\n\nDive into today's bite-sized AI architecture breakdown! We unpack Frontier Models with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 83 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 83 / 100: Frontier Models — (Day 83/100) The 'Latest and Greatest' AI You Keep Hearing About\n\nDive into today's bite-sized AI architecture breakdown! We unpack Frontier Models with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 83 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 84",
@@ -2538,8 +2805,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Open-weight models democratize frontier capabilities, enabling private on-prem deployment, custom architecture modifications, and transparent safety audits.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 85 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 84/100\n\nIn Day 84 on Open Source AI, why is the rise of open-weight models (like LLaMA and DeepSeek) crucial?\n\nA) Prevents monopoly control, ensures auditability, and lowers cost\nB) Guarantees that models can never produce incorrect or hallucinated answers\nC) Allows models to bypass physical laws of semiconductor power consumption\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Open-weight models democratize frontier capabilities, enabling private on-prem deployment, custom architecture modifications, and transparent safety audits.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 85 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 84 / 100: Open Source AI — (Day 84/100) Should AI Models Be Free for Everyone to See?\n\nDive into today's bite-sized AI architecture breakdown! We unpack Open Source AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 84 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 84 / 100: Open Source AI — (Day 84/100) Should AI Models Be Free for Everyone to See?\n\nDive into today's bite-sized AI architecture breakdown! We unpack Open Source AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 84 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 85",
@@ -2564,8 +2832,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Dedicated NPUs paired with high-bandwidth unified memory allow modern devices to run quantized models locally at 30+ tokens/second without draining battery.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 86 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 85/100\n\nIn Day 85 on On-device AI, what hardware accelerator enables real-time LLM inference on modern laptops?\n\nA) Neural Processing Units (NPUs) and unified high-bandwidth memory\nB) Standard spinning mechanical hard drives with high-speed read/write heads\nC) External cloud server arrays connected via 5G cellular wireless modems\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Dedicated NPUs paired with high-bandwidth unified memory allow modern devices to run quantized models locally at 30+ tokens/second without draining battery.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 86 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 85 / 100: On-device AI — (Day 85/100) Why Your Phone Might Not Need the Internet for AI Soon\n\nDive into today's bite-sized AI architecture breakdown! We unpack On-device AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 85 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 85 / 100: On-device AI — (Day 85/100) Why Your Phone Might Not Need the Internet for AI Soon\n\nDive into today's bite-sized AI architecture breakdown! We unpack On-device AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 85 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 86",
@@ -2590,8 +2859,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Autonomous agent economies will rely on programmatic micropayments, zero-knowledge identity proofs, and automated smart service contracts executing at machine speed.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 87 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 86/100\n\nIn Day 86 on AI Agents Economy, what infrastructure will power autonomous economic transactions between agents?\n\nA) Cryptographic micropayments and programmatic API service contracts\nB) Physical plastic credit cards handed between robotic mechanical actuators\nC) Human accountants manually approving every single 10-cent API transaction\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Autonomous agent economies will rely on programmatic micropayments, zero-knowledge identity proofs, and automated smart service contracts executing at machine speed.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 87 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 86 / 100: AI Agents Economy — (Day 86/100) Are AI Agents About to Get Their Own Jobs?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Agents Economy with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 86 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 86 / 100: AI Agents Economy — (Day 86/100) Are AI Agents About to Get Their Own Jobs?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Agents Economy with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 86 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 87",
@@ -2616,8 +2886,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Ollama and llama.cpp leverage optimized C++ and Metal/CUDA kernels to run GGUF-quantized models effortlessly across consumer macOS, Windows, and Linux hardware.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 88 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 87/100\n\nIn Day 87 on Local LLMs, what open-source framework is the standard for running local models on desktop?\n\nA) Ollama and llama.cpp compiling optimized GGUF quantization runtimes\nB) Proprietary cloud containers streaming responses from remote datacenters\nC) Raw text editors interpreting Python code scripts line-by-line in real time\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Ollama and llama.cpp leverage optimized C++ and Metal/CUDA kernels to run GGUF-quantized models effortlessly across consumer macOS, Windows, and Linux hardware.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 88 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 87 / 100: Local LLMs — (Day 87/100) Run a Full AI Model Without the Internet\n\nDive into today's bite-sized AI architecture breakdown! We unpack Local LLMs with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 87 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 87 / 100: Local LLMs — (Day 87/100) Run a Full AI Model Without the Internet\n\nDive into today's bite-sized AI architecture breakdown! We unpack Local LLMs with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 87 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 88",
@@ -2642,8 +2913,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 KV caching saves the computed attention matrices of long static documents (like system prompts or codebases), charging only discounted read prices on subsequent requests.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 89 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 88/100\n\nIn Day 88 on Context Caching, how does prompt context caching slash enterprise API costs by up to 90%?\n\nA) Reuses computed key-value (KV) attention states across prompt prefixes\nB) Deletes previous user conversation history from memory after every turn\nC) Translates prompts into compressed abbreviations before sending\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 KV caching saves the computed attention matrices of long static documents (like system prompts or codebases), charging only discounted read prices on subsequent requests.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 89 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 88 / 100: Context Caching — (Day 88/100) How AI Apps Got Cheaper AND Faster\n\nDive into today's bite-sized AI architecture breakdown! We unpack Context Caching with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 88 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 88 / 100: Context Caching — (Day 88/100) How AI Apps Got Cheaper AND Faster\n\nDive into today's bite-sized AI architecture breakdown! We unpack Context Caching with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 88 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 89",
@@ -2668,8 +2940,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 MCP establishes structured client-server boundaries, requiring explicit user authorization for tool scopes, resource access, and external data mutations.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 90 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 89/100\n\nIn Day 89 on MCP, how does Model Context Protocol protect servers from unauthorized tool calls?\n\nA) Defines JSON-RPC schema contracts, permissions, and approved scopes\nB) Encrypts all network cables with proprietary hardware scrambling devices\nC) Requires human admins to manually type 'ALLOW' for each tool call\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 MCP establishes structured client-server boundaries, requiring explicit user authorization for tool scopes, resource access, and external data mutations.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 90 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 89 / 100: MCP — (Day 89/100) Why Every AI Company Is Suddenly Adopting ONE Standard\n\nDive into today's bite-sized AI architecture breakdown! We unpack MCP with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 89 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 89 / 100: MCP — (Day 89/100) Why Every AI Company Is Suddenly Adopting ONE Standard\n\nDive into today's bite-sized AI architecture breakdown! We unpack MCP with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 89 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 90",
@@ -2694,8 +2967,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Model designations codify architecture specs: parameter size ('70B'), training mode ('Instruct'), and numerical quantization format ('Q4_K_M' = 4-bit medium k-quant).\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 91 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 90/100\n\nIn Day 90 on AI Model Names, what do model naming suffixes like 'Q4_K_M' or '70B-Instruct' denote?\n\nA) Quantization scheme (4-bit) and parameter count with instruction tuning\nB) The manufacturing batch serial number assigned during factory assembly\nC) The pricing tier in dollars charged per one million processed output tokens\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Model designations codify architecture specs: parameter size ('70B'), training mode ('Instruct'), and numerical quantization format ('Q4_K_M' = 4-bit medium k-quant).\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 91 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 90 / 100: AI Model Names — (Day 90/100) Why AI Models Have Such Weird, Epic Names\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Model Names with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 90 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 90 / 100: AI Model Names — (Day 90/100) Why AI Models Have Such Weird, Epic Names\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Model Names with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 90 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 91",
@@ -2720,8 +2994,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 The frontier engineer's role shifts from manual syntax typing to system architecture: defining agent specifications, building automated evals, and designing cognitive loops.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 92 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 91/100\n\nIn Day 91 on AI Skills, what is the highest-leverage skill for modern software engineers in 2026?\n\nA) Architecting multi-agent systems, writing evals, and prompt engineering\nB) Memorizing raw assembly code syntax and manual pointer arithmetic\nC) Typing boilerplate CRUD boilerplate code faster than generative AI models\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 The frontier engineer's role shifts from manual syntax typing to system architecture: defining agent specifications, building automated evals, and designing cognitive loops.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 92 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 91 / 100: AI Skills — (Day 91/100) This Skill Could Be as Valuable as Coding Soon\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Skills with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 91 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 91 / 100: AI Skills — (Day 91/100) This Skill Could Be as Valuable as Coding Soon\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Skills with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 91 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 92",
@@ -2746,8 +3021,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Vector-embedded personal knowledge graphs retrieve related ideas across disparate projects, revealing non-obvious connections between meetings, books, and code.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 93 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 92/100\n\nIn Day 92 on AI Note Taking, how do semantic vector notes outperform traditional keyword search systems?\n\nA) Surface conceptual connections across notes without matching keywords\nB) Automatically delete duplicate thoughts from notebooks every midnight\nC) Format all written paragraphs into formal academic Latin prose style\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Vector-embedded personal knowledge graphs retrieve related ideas across disparate projects, revealing non-obvious connections between meetings, books, and code.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 93 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 92 / 100: AI Note Taking — (Day 92/100) Turn Messy Notes Into Organized Summaries Instantly\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Note Taking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 92 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 92 / 100: AI Note Taking — (Day 92/100) Turn Messy Notes Into Organized Summaries Instantly\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Note Taking with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 92 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 93",
@@ -2772,8 +3048,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Modern coding agents navigate entire repositories, inspect git diffs, execute terminal tests, observe compiler errors, and iterate autonomously until builds pass.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 94 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 93/100\n\nIn Day 93 on AI Coding, what differentiates frontier coding tools (like Cursor or Claude Code)?\n\nA) Full codebase indexing, terminal tool execution, and multi-file editing\nB) Generating single-line code completions inside a single isolated text file\nC) Compiling code directly without any operating system compiler\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Modern coding agents navigate entire repositories, inspect git diffs, execute terminal tests, observe compiler errors, and iterate autonomously until builds pass.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 94 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 93 / 100: AI Coding — (Day 93/100) Write Code 10x Faster With This Workflow\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Coding with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 93 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 93 / 100: AI Coding — (Day 93/100) Write Code 10x Faster With This Workflow\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Coding with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 93 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 94",
@@ -2798,8 +3075,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Effective triage uses structured LLM classification to extract action items, score urgency against user priorities, and generate drafts for one-click human approval.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 95 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 94/100\n\nIn Day 94 on AI Email, how should automated AI triage prioritize high-stakes incoming messages?\n\nA) Semantic categorization, urgency scoring, and drafting approved replies\nB) Automatically replying to every email with a generic canned AI confirmation\nC) Deleting any incoming email message that contains more than 100 characters\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Effective triage uses structured LLM classification to extract action items, score urgency against user priorities, and generate drafts for one-click human approval.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 95 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 94 / 100: AI Email — (Day 94/100) Never Stare at a Blank Email Again\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Email with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 94 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 94 / 100: AI Email — (Day 94/100) Never Stare at a Blank Email Again\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Email with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 94 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 95",
@@ -2824,8 +3102,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Deep research systems execute dozens of recursive search queries, reading source documents, cross-referencing claims, and compiling multi-page reports with verifiable citations.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 96 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 95/100\n\nIn Day 95 on AI Research, how do iterative deep-research agents synthesize comprehensive reports?\n\nA) Recursively search, read pages, extract citations, and refine queries\nB) Summarize only top single Wikipedia article returned for topic query\nC) Generate 20-page papers from imagination without consulting web sources\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Deep research systems execute dozens of recursive search queries, reading source documents, cross-referencing claims, and compiling multi-page reports with verifiable citations.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 96 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 95 / 100: AI Research — (Day 95/100) Turn Hours of Research Into Minutes\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Research with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 95 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 95 / 100: AI Research — (Day 95/100) Turn Hours of Research Into Minutes\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Research with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 95 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 96",
@@ -2850,8 +3129,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 LLMs struggle with raw mental math. Code Interpreter allows models to write and run Python scripts (pandas, numpy), returning exact calculations and verified charts.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 97 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 96/100\n\nIn Day 96 on AI Data Analysis, why is the Code Interpreter sandbox pattern the gold standard for data analysis?\n\nA) The LLM writes Python to execute precise mathematical math on verified data\nB) The LLM guesses statistical formulas from imagination without running code\nC) It replaces database SQL queries with fuzzy next-token prediction guesses\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 LLMs struggle with raw mental math. Code Interpreter allows models to write and run Python scripts (pandas, numpy), returning exact calculations and verified charts.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 97 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 96 / 100: AI Data Analysis — (Day 96/100) Ask Your Spreadsheet Questions in Plain English\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Data Analysis with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 96 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 96 / 100: AI Data Analysis — (Day 96/100) Ask Your Spreadsheet Questions in Plain English\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Data Analysis with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 96 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 97",
@@ -2876,8 +3156,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Separating content from presentation via structured formats (like Marp Markdown or Reveal.js) guarantees readable typography, consistent layouts, and effortless editing.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 98 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 97/100\n\nIn Day 97 on AI Presentations, what is the best pattern for generating presentation slide decks with AI?\n\nA) Generate clean structured Markdown/HTML slides, then render with Marp\nB) Ask an image model to generate one giant image containing all slide text\nC) Have LLM manually position each letter on screen using pixel coordinates\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Separating content from presentation via structured formats (like Marp Markdown or Reveal.js) guarantees readable typography, consistent layouts, and effortless editing.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 98 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 97 / 100: AI Presentations — (Day 97/100) Turn a Rough Outline Into Full Slides\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Presentations with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 97 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 97 / 100: AI Presentations — (Day 97/100) Turn a Rough Outline Into Full Slides\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Presentations with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 97 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 98",
@@ -2902,8 +3183,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Socratic prompting instructs the model to act as an encouraging professor: testing comprehension, offering hints, and challenging edge cases rather than spoon-feeding solutions.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 99 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 98/100\n\nIn Day 98 on AI Learning, how can you use an LLM as an optimal personalized Socratic tutor?\n\nA) Prompt it to question your assumptions and guide you step-by-step\nB) Ask it to give you the direct answer immediately so you can copy and paste\nC) Have it generate 1,000 pages of unformatted technical jargon to memorize\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Socratic prompting instructs the model to act as an encouraging professor: testing comprehension, offering hints, and challenging edge cases rather than spoon-feeding solutions.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 99 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 98 / 100: AI Learning — (Day 98/100) Your Personal Tutor Is Now Available 24/7\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Learning with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 98 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 98 / 100: AI Learning — (Day 98/100) Your Personal Tutor Is Now Available 24/7\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Learning with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 98 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 99",
@@ -2928,8 +3210,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 The sandwich workflow pairs human judgment for creative framing, AI speed for rapid first-draft synthesis, and human taste for final polish, ethics, and fact-checking.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 100 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 99/100\n\nIn Day 99 on AI Productivity, what is the 'sandwich method' of human-AI collaborative productivity?\n\nA) Human sets intent -> AI generates rough draft -> Human curates and refines\nB) AI sets goals -> Human writes draft -> AI delivers presentation\nC) Human works in morning and AI works exclusively in the evening\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 The sandwich workflow pairs human judgment for creative framing, AI speed for rapid first-draft synthesis, and human taste for final polish, ethics, and fact-checking.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 100 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 99 / 100: AI Productivity — (Day 99/100) 5 Tasks You're Still Doing Manually (Stop That)\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Productivity with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 99 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 99 / 100: AI Productivity — (Day 99/100) 5 Tasks You're Still Doing Manually (Stop That)\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Productivity with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 99 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     },
     {
       "day": "Day 100",
@@ -2954,8 +3237,9 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Frameworks, models, and wrapper apps churn constantly. Deep understanding of tokens, context windows, vector embeddings, and agentic loops remains permanently valuable.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 1 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 100/100\n\nIn Day 100 on AI Tools, what is the single most durable principle for staying ahead in the AI era?\n\nA) Master foundational architectures; tools change, fundamentals endure\nB) Switch your entire tech stack every week whenever a new tool launches\nC) Refuse to adopt any new software until the industry completely stabilizes\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Frameworks, models, and wrapper apps churn constantly. Deep understanding of tokens, context windows, vector embeddings, and agentic loops remains permanently valuable.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 1 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 100 / 100: AI Tools — (Day 100/100) Stop Using ONE AI for Everything\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Tools with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 100 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "TO BE CREATED 📝",
+      "whatsapp_post": "Day 100 / 100: AI Tools — (Day 100/100) Stop Using ONE AI for Everything\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Tools with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 100 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
     }
   ],
   "the_loop": [
@@ -2982,7 +3266,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "views": 169,
-      "view_count": 169
+      "view_count": 169,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 2,
@@ -3008,7 +3295,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 619,
-      "view_count": 619
+      "view_count": 619,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 3,
@@ -3034,7 +3324,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "target_drop": "PUBLISHED ✅",
       "views": 364,
-      "view_count": 364
+      "view_count": 364,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 4,
@@ -3059,7 +3352,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "views": 183,
-      "view_count": 183
+      "view_count": 183,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 5,
@@ -3085,7 +3381,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 110,
-      "view_count": 110
+      "view_count": 110,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 6,
@@ -3111,7 +3410,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 307,
-      "view_count": 307
+      "view_count": 307,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 7,
@@ -3136,7 +3438,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "views": 205,
-      "view_count": 205
+      "view_count": 205,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 8,
@@ -3162,7 +3467,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
       "views": 84,
       "view_count": 84,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 9,
@@ -3187,7 +3495,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLR9g7dI8ZMx0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "views": 161,
-      "view_count": 161
+      "view_count": 161,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 10,
@@ -3212,7 +3523,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "views": 1200,
-      "view_count": 1200
+      "view_count": 1200,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 11,
@@ -3237,7 +3551,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "views": 88,
-      "view_count": 88
+      "view_count": 88,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 12,
@@ -3263,7 +3580,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "views": 105,
       "view_count": 105,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 13,
@@ -3288,7 +3608,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "views": 556,
-      "view_count": 556
+      "view_count": 556,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 14,
@@ -3313,7 +3636,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "views": 160,
-      "view_count": 160
+      "view_count": 160,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 15,
@@ -3338,7 +3664,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLR9g7dI8ZMx0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "views": 98,
-      "view_count": 98
+      "view_count": 98,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 16,
@@ -3364,7 +3693,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 102,
-      "view_count": 102
+      "view_count": 102,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 17,
@@ -3389,7 +3721,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "views": 87,
-      "view_count": 87
+      "view_count": 87,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 18,
@@ -3415,7 +3750,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "target_drop": "PUBLISHED ✅",
       "views": 106,
-      "view_count": 106
+      "view_count": 106,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 19,
@@ -3440,7 +3778,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "views": 186,
-      "view_count": 186
+      "view_count": 186,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 20,
@@ -3465,7 +3806,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "views": 178,
-      "view_count": 178
+      "view_count": 178,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 21,
@@ -3491,7 +3835,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 298,
-      "view_count": 298
+      "view_count": 298,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 22,
@@ -3516,7 +3863,10 @@ window.PUBLISHING_CATALOG = {
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "views": 78,
-      "view_count": 78
+      "view_count": 78,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 23,
@@ -3542,7 +3892,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 129,
-      "view_count": 129
+      "view_count": 129,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 24,
@@ -3568,7 +3921,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 93,
-      "view_count": 93
+      "view_count": 93,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 25,
@@ -3594,7 +3950,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 586,
-      "view_count": 586
+      "view_count": 586,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 26,
@@ -3620,7 +3979,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "target_drop": "PUBLISHED ✅",
       "views": 468,
-      "view_count": 468
+      "view_count": 468,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 27,
@@ -3646,7 +4008,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 106,
-      "view_count": 106
+      "view_count": 106,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 28,
@@ -3672,7 +4037,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 387,
-      "view_count": 387
+      "view_count": 387,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 29,
@@ -3698,7 +4066,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 349,
-      "view_count": 349
+      "view_count": 349,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 30,
@@ -3724,7 +4095,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 66,
-      "view_count": 66
+      "view_count": 66,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 31,
@@ -3750,7 +4124,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 1000,
-      "view_count": 1000
+      "view_count": 1000,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 32,
@@ -3776,7 +4153,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 823,
-      "view_count": 823
+      "view_count": 823,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 33,
@@ -3802,7 +4182,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 445,
-      "view_count": 445
+      "view_count": 445,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 34,
@@ -3828,7 +4211,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "target_drop": "PUBLISHED ✅",
       "views": 147,
-      "view_count": 147
+      "view_count": 147,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 35,
@@ -3854,7 +4240,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "target_drop": "PUBLISHED ✅",
       "views": 207,
-      "view_count": 207
+      "view_count": 207,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 36,
@@ -3880,7 +4269,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 324,
-      "view_count": 324
+      "view_count": 324,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 38,
@@ -3906,7 +4298,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "target_drop": "PUBLISHED ✅",
       "views": 68,
-      "view_count": 68
+      "view_count": 68,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 39,
@@ -3932,7 +4327,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 208,
-      "view_count": 208
+      "view_count": 208,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 40,
@@ -3958,7 +4356,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 193,
-      "view_count": 193
+      "view_count": 193,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 41,
@@ -3984,7 +4385,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 88,
-      "view_count": 88
+      "view_count": 88,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 42,
@@ -4010,7 +4414,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 187,
-      "view_count": 187
+      "view_count": 187,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 43,
@@ -4036,7 +4443,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "target_drop": "PUBLISHED ✅",
       "views": 146,
-      "view_count": 146
+      "view_count": 146,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 44,
@@ -4062,7 +4472,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/s-0ygz6iNa4",
       "target_drop": "PUBLISHED ✅",
       "views": 823,
-      "view_count": 823
+      "view_count": 823,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 45,
@@ -4088,7 +4501,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/oFhpifrtMmY",
       "target_drop": "PUBLISHED ✅",
       "views": 128,
-      "view_count": 128
+      "view_count": 128,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 46,
@@ -4138,7 +4554,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/sEvksdP8MDU",
       "target_drop": "PUBLISHED ✅",
       "views": 49,
-      "view_count": 49
+      "view_count": 49,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 48,
@@ -4164,7 +4583,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/bGw7bHpWv7A",
       "target_drop": "PUBLISHED ✅",
       "views": 75,
-      "view_count": 75
+      "view_count": 75,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 49,
@@ -4190,7 +4612,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/fDyDopEm_ik",
       "target_drop": "PUBLISHED ✅",
       "views": 58,
-      "view_count": 58
+      "view_count": 58,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 50,
@@ -4217,7 +4642,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "nMtrc8KZXqY",
       "target_drop": "PUBLISHED ✅",
       "views": 57,
-      "view_count": 57
+      "view_count": 57,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 53,
@@ -4243,7 +4671,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-PBuSGKMccg",
       "target_drop": "PUBLISHED ✅",
       "views": 61,
-      "view_count": 61
+      "view_count": 61,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 54,
@@ -4269,7 +4700,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/xAEHuVsYj-g",
       "views": 48,
       "view_count": 48,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 55,
@@ -4295,7 +4729,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/GAps25Cciz0",
       "views": 90,
       "view_count": 90,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 1111,
@@ -4322,7 +4759,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "0dYr-MKUVy4",
       "target_drop": "PUBLISHED ✅",
       "views": 104,
-      "view_count": 104
+      "view_count": 104,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 37,
@@ -4369,7 +4809,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/ktMsIeb3pY4",
       "target_drop": "PUBLISHED ✅",
       "views": 44,
-      "view_count": 44
+      "view_count": 44,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 52,
@@ -4395,7 +4838,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/jpTjYm_jvwU",
       "target_drop": "PUBLISHED ✅",
       "views": 91,
-      "view_count": 91
+      "view_count": 91,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 56,
@@ -4421,7 +4867,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "X2ednWuzbTo",
       "youtube_url": "https://youtube.com/shorts/X2ednWuzbTo",
       "views": 41,
-      "view_count": 41
+      "view_count": 41,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 57,
@@ -4447,7 +4896,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/9xdfIFzNRQM",
       "target_drop": "PUBLISHED ✅",
       "views": 95,
-      "view_count": 95
+      "view_count": 95,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 58,
@@ -4497,7 +4949,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/C5LKtKpzQeU",
       "target_drop": "PUBLISHED ✅",
       "views": 199,
-      "view_count": 199
+      "view_count": 199,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 60,
@@ -4523,7 +4978,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/6rxP3hOiljQ",
       "target_drop": "PUBLISHED ✅",
       "views": 659,
-      "view_count": 659
+      "view_count": 659,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 61,
@@ -4549,7 +5007,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/f6FztPItDhY",
       "target_drop": "PUBLISHED ✅",
       "views": 95,
-      "view_count": 95
+      "view_count": 95,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 62,
@@ -4565,7 +5026,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🪶✦\nDid someone learn how to fly, or did something take them into the sky?",
       "cover_url": "assets/the_loop/cover_tale_062.jpg",
       "cover_filename": "cover_tale_062.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4586,7 +5047,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ✨✦\nAre we just stardust looking back at ourselves in the mirror?",
       "cover_url": "assets/the_loop/cover_tale_063.jpg",
       "cover_filename": "cover_tale_063.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4607,7 +5068,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? ⚰️✦\nDid he hear her final confession before his last breath, or was she speaking to silence?",
       "cover_url": "assets/the_loop/cover_tale_064.jpg",
       "cover_filename": "cover_tale_064.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4628,7 +5089,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🦅✦\nWhen life brings a storm, do you seek ground shelter or fly above the clouds?",
       "cover_url": "assets/the_loop/cover_tale_065.jpg",
       "cover_filename": "cover_tale_065.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4649,7 +5110,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 📸✦\nWhy do the moments that leave no trace on paper burn the brightest in the soul?",
       "cover_url": "assets/the_loop/cover_tale_066.jpg",
       "cover_filename": "cover_tale_066.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -4670,7 +5131,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🤝✦\nIs forgiveness louder in our arguments, or in the quiet ways we hold on while sleeping?",
       "cover_url": "assets/the_loop/cover_tale_067.jpg",
       "cover_filename": "cover_tale_067.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -4691,7 +5152,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🚀✦\nWere the ancient humans ancestors who escaped Earth... or travelers from our own future?",
       "cover_url": "assets/the_loop/cover_tale_068.jpg",
       "cover_filename": "cover_tale_068.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -4712,7 +5173,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 👾✦\nWhat happens to the monsters we fear when we simply greet them with kindness?",
       "cover_url": "assets/the_loop/cover_tale_069.jpg",
       "cover_filename": "cover_tale_069.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4733,7 +5194,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌊✦\nWhat hard stone in your life is your patience slowly reshaping right now?",
       "cover_url": "assets/the_loop/cover_tale_070.jpg",
       "cover_filename": "cover_tale_070.jpg",
-      "status": "QUEUED",
+      "status": "READY 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -4754,7 +5215,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🏴‍☠️✦\nWas the buried treasure a trap, or a reminder of what greed does to freedom?",
       "cover_url": "assets/the_loop/cover_tale_071.jpg",
       "cover_filename": "cover_tale_071.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4775,7 +5236,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🎂✦\nWhat wish was made by the wind on that lonely birthday cake?",
       "cover_url": "assets/the_loop/cover_tale_072.jpg",
       "cover_filename": "cover_tale_072.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -4796,7 +5257,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🪙✦\nHave you ever tried to let go of a dream, only for destiny to follow you anyway?",
       "cover_url": "assets/the_loop/cover_tale_073.jpg",
       "cover_filename": "cover_tale_073.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4817,7 +5278,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🌅✦\nWhy does the darkest hour always arrive right before the light breaks through?",
       "cover_url": "assets/the_loop/cover_tale_074.jpg",
       "cover_filename": "cover_tale_074.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4838,7 +5299,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🛗✦\nIf the building had no basement, where was the elevator taking them?",
       "cover_url": "assets/the_loop/cover_tale_075.jpg",
       "cover_filename": "cover_tale_075.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4859,7 +5320,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕰️✦\nCan a single smile truly decide the next fifty years of your life?",
       "cover_url": "assets/the_loop/cover_tale_076.jpg",
       "cover_filename": "cover_tale_076.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -4880,7 +5341,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🐺✦\nWho drew the map you are following... and do they truly have your safety in mind?",
       "cover_url": "assets/the_loop/cover_tale_077.jpg",
       "cover_filename": "cover_tale_077.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4901,7 +5362,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🚉✦\nDo we spend so much time rushing for the next train that we miss the life on the platform?",
       "cover_url": "assets/the_loop/cover_tale_078.jpg",
       "cover_filename": "cover_tale_078.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -4922,7 +5383,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 💾✦\nIf human consciousness is uploaded to code, what happens when the power shuts off?",
       "cover_url": "assets/the_loop/cover_tale_079.jpg",
       "cover_filename": "cover_tale_079.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -4943,7 +5404,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🛣️✦\nWhen your road keeps going but the car stops, what drives you forward?",
       "cover_url": "assets/the_loop/cover_tale_080.jpg",
       "cover_filename": "cover_tale_080.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -4964,7 +5425,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌟✦\nHow much of the beauty we admire today was created by lights that burned out long ago?",
       "cover_url": "assets/the_loop/cover_tale_081.jpg",
       "cover_filename": "cover_tale_081.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -4985,7 +5446,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🔮✦\nWhat did the fortune teller see in her own future that made her freeze?",
       "cover_url": "assets/the_loop/cover_tale_082.jpg",
       "cover_filename": "cover_tale_082.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5006,7 +5467,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 👣✦\nWhen everyone doubts your path, what gives your footsteps the conviction to roar yes?",
       "cover_url": "assets/the_loop/cover_tale_083.jpg",
       "cover_filename": "cover_tale_083.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -5027,7 +5488,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🎠✦\nCan rust ever erase the echoes of pure childhood joy?",
       "cover_url": "assets/the_loop/cover_tale_084.jpg",
       "cover_filename": "cover_tale_084.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -5048,7 +5509,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🕊️✦\nAfter being caged for so long, how does the heart still remember how to fly?",
       "cover_url": "assets/the_loop/cover_tale_085.jpg",
       "cover_filename": "cover_tale_085.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -5069,7 +5530,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🏡✦\nDid you have to travel the whole world just to discover home was within you all along?",
       "cover_url": "assets/the_loop/cover_tale_086.jpg",
       "cover_filename": "cover_tale_086.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -5090,7 +5551,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🪞✦\nAt what moment did you look in the mirror and realize you were becoming your parents?",
       "cover_url": "assets/the_loop/cover_tale_087.jpg",
       "cover_filename": "cover_tale_087.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -5111,7 +5572,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🎶✦\nHow do two lonely voices in the dark always manage to find their harmony?",
       "cover_url": "assets/the_loop/cover_tale_088.jpg",
       "cover_filename": "cover_tale_088.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -5132,7 +5593,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🥂✦\nWhy is it often luxury and success that destroys us, after we survived the greatest hardships?",
       "cover_url": "assets/the_loop/cover_tale_089.jpg",
       "cover_filename": "cover_tale_089.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5153,7 +5614,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🔐✦\nIf the greatest treasure in the vault was a mirror, what was the real secret?",
       "cover_url": "assets/the_loop/cover_tale_090.jpg",
       "cover_filename": "cover_tale_090.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5174,7 +5635,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🥖✦\nWhat childhood scent can instantly transport you back thirty years in time?",
       "cover_url": "assets/the_loop/cover_tale_091.jpg",
       "cover_filename": "cover_tale_091.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -5195,7 +5656,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🏚️✦\nWho do you think was coming up from the cellar after the phone stopped ringing?",
       "cover_url": "assets/the_loop/cover_tale_092.jpg",
       "cover_filename": "cover_tale_092.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5216,7 +5677,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🪞✦\nAre we often the thief who steals our own peace, joy, and time?",
       "cover_url": "assets/the_loop/cover_tale_093.jpg",
       "cover_filename": "cover_tale_093.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5237,7 +5698,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🔥✦\nHave you ever had a moment where silence spoke louder and healed deeper than any words?",
       "cover_url": "assets/the_loop/cover_tale_094.jpg",
       "cover_filename": "cover_tale_094.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -5258,7 +5719,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🧭✦\nWhen the waves crash around your life, what compass keeps you steady?",
       "cover_url": "assets/the_loop/cover_tale_095.jpg",
       "cover_filename": "cover_tale_095.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -5279,7 +5740,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🏘️✦\nWhy do the giant places of our childhood seem so small when we return as adults?",
       "cover_url": "assets/the_loop/cover_tale_096.jpg",
       "cover_filename": "cover_tale_096.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -5300,7 +5761,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? ⚡✦\nIf yesterday was standing right in front of you, what would you apologize for?",
       "cover_url": "assets/the_loop/cover_tale_097.jpg",
       "cover_filename": "cover_tale_097.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -5321,7 +5782,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 📝✦\nWhat blank page in your life are you ready to write your best chapter on?",
       "cover_url": "assets/the_loop/cover_tale_098.jpg",
       "cover_filename": "cover_tale_098.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -5342,7 +5803,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 💃✦\nHave you ever danced in silence, listening only to the rhythm of two hearts?",
       "cover_url": "assets/the_loop/cover_tale_099.jpg",
       "cover_filename": "cover_tale_099.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -5363,7 +5824,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕯️✦\nWhy did the darkness whisper thanks when the light went out?",
       "cover_url": "assets/the_loop/cover_tale_100.jpg",
       "cover_filename": "cover_tale_100.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5384,7 +5845,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🔒✦\nIf every single door was locked from the outside... who was calling from inside the house?",
       "cover_url": "assets/the_loop/cover_tale_101.jpg",
       "cover_filename": "cover_tale_101.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5405,7 +5866,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🏖️✦\nIf the footsteps echoed behind you, whose prints were washing away in the wet sand?",
       "cover_url": "assets/the_loop/cover_tale_102.jpg",
       "cover_filename": "cover_tale_102.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5426,7 +5887,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? ⛓️✦\nDid he escape a physical prison only to find himself trapped in his own mind?",
       "cover_url": "assets/the_loop/cover_tale_103.jpg",
       "cover_filename": "cover_tale_103.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5447,7 +5908,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🖼️✦\nIf nobody in the photograph survived, why is their smile still watching you?",
       "cover_url": "assets/the_loop/cover_tale_104.jpg",
       "cover_filename": "cover_tale_104.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5468,7 +5929,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🚪✦\nWho was knocking at midnight if the front porch had already collapsed into the dark?",
       "cover_url": "assets/the_loop/cover_tale_105.jpg",
       "cover_filename": "cover_tale_105.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5489,7 +5950,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 📖✦\nDid he write her name out of obsessive love, or was she the ghost haunting every line?",
       "cover_url": "assets/the_loop/cover_tale_106.jpg",
       "cover_filename": "cover_tale_106.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5510,7 +5971,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🪦✦\nIf your gravestone had tomorrow's date at dawn, what is the one thing you would do tonight?",
       "cover_url": "assets/the_loop/cover_tale_107.jpg",
       "cover_filename": "cover_tale_107.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5531,7 +5992,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🪞✦\nWhy did the mirror wink back after you had already turned away?",
       "cover_url": "assets/the_loop/cover_tale_108.jpg",
       "cover_filename": "cover_tale_108.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5552,7 +6013,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🛗✦\nIf the elevator was falling down, why were the floor numbers counting up toward the sky?",
       "cover_url": "assets/the_loop/cover_tale_109.jpg",
       "cover_filename": "cover_tale_109.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5573,7 +6034,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🩺✦\nDid he cure his patients, or did he create them all to cure his own loneliness?",
       "cover_url": "assets/the_loop/cover_tale_110.jpg",
       "cover_filename": "cover_tale_110.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5594,7 +6055,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ☎️✦\nIf the wire snapped in two, whose voice was still humming on the dial tone?",
       "cover_url": "assets/the_loop/cover_tale_111.jpg",
       "cover_filename": "cover_tale_111.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5615,7 +6076,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🏴‍☠️✦\nWhat was buried inside that chest that made the dirt push back against the shovel?",
       "cover_url": "assets/the_loop/cover_tale_112.jpg",
       "cover_filename": "cover_tale_112.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5636,7 +6097,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🏮✦\nIf the keeper vanished into thin air, who was fueling the lighthouse beam every night?",
       "cover_url": "assets/the_loop/cover_tale_113.jpg",
       "cover_filename": "cover_tale_113.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5657,7 +6118,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🎨✦\nWas the portrait alive, or was the painter slowly trapping her soul on the canvas?",
       "cover_url": "assets/the_loop/cover_tale_114.jpg",
       "cover_filename": "cover_tale_114.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5678,7 +6139,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 😱✦\nDid you hear someone scream... or was your own throat raw from crying out in the dark?",
       "cover_url": "assets/the_loop/cover_tale_115.jpg",
       "cover_filename": "cover_tale_115.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5699,7 +6160,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🚆✦\nWhere was the train heading if none of the passengers cast a reflection on the glass?",
       "cover_url": "assets/the_loop/cover_tale_116.jpg",
       "cover_filename": "cover_tale_116.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5720,7 +6181,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ⏱️✦\nIf his pulse stopped beating, why was the watch on his wrist ticking louder?",
       "cover_url": "assets/the_loop/cover_tale_117.jpg",
       "cover_filename": "cover_tale_117.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5741,7 +6202,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🏚️✦\nWho was whispering behind the locked attic door that had been sealed for fifty years?",
       "cover_url": "assets/the_loop/cover_tale_118.jpg",
       "cover_filename": "cover_tale_118.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5762,7 +6223,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🧥✦\nIf the silhouette outside was wearing your jacket... who was standing inside your room?",
       "cover_url": "assets/the_loop/cover_tale_119.jpg",
       "cover_filename": "cover_tale_119.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5783,7 +6244,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🐾✦\nWere we hunting a monster in the woods, or following our own dark footprints home?",
       "cover_url": "assets/the_loop/cover_tale_120.jpg",
       "cover_filename": "cover_tale_120.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5804,7 +6265,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 📻✦\nIf the radio broadcasted your private thoughts, who was listening on the other frequency?",
       "cover_url": "assets/the_loop/cover_tale_121.jpg",
       "cover_filename": "cover_tale_121.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5825,7 +6286,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🧪✦\nWhy did the poison feel warm and soothing while the antidote burned like fire?",
       "cover_url": "assets/the_loop/cover_tale_122.jpg",
       "cover_filename": "cover_tale_122.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5846,7 +6307,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🏛️✦\nWhat did the empty room tell you when the silence finally gave the answer?",
       "cover_url": "assets/the_loop/cover_tale_123.jpg",
       "cover_filename": "cover_tale_123.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5867,7 +6328,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 💰✦\nDid winning the lottery set him free, or did the ransom note arrive to take it all?",
       "cover_url": "assets/the_loop/cover_tale_124.jpg",
       "cover_filename": "cover_tale_124.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5888,7 +6349,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🪜✦\nIf you lived upstairs completely alone, who was knocking on the downstairs door?",
       "cover_url": "assets/the_loop/cover_tale_125.jpg",
       "cover_filename": "cover_tale_125.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5909,7 +6370,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 💍✦\nDid he honor her memory by wearing her ashes, or was she tethered to his side forever?",
       "cover_url": "assets/the_loop/cover_tale_126.jpg",
       "cover_filename": "cover_tale_126.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5930,7 +6391,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🎭✦\nDid the puppet come alive to cut its strings, or did the maker die of his own creation?",
       "cover_url": "assets/the_loop/cover_tale_127.jpg",
       "cover_filename": "cover_tale_127.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5951,7 +6412,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🏥✦\nWhen the surgeon pulled the bandages off the stranger, why was he staring into his own face?",
       "cover_url": "assets/the_loop/cover_tale_128.jpg",
       "cover_filename": "cover_tale_128.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5982,7 +6443,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/dW631CaY4l0",
       "views": 102,
       "view_count": 102,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 130,
@@ -5998,7 +6462,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🪙✦\nDid saving every penny matter in the end, when moths feasted on the wooden casket?",
       "cover_url": "assets/the_loop/cover_tale_130.jpg",
       "cover_filename": "cover_tale_130.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6019,7 +6483,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🕯️✦\nHow does a shadow cross the ceiling when no lamp has been lit in years?",
       "cover_url": "assets/the_loop/cover_tale_131.jpg",
       "cover_filename": "cover_tale_131.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6040,7 +6504,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🩸✦\nWhy does the water wash the hands clean while the mirror refuses to erase the stain?",
       "cover_url": "assets/the_loop/cover_tale_132.jpg",
       "cover_filename": "cover_tale_132.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6061,7 +6525,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🧭✦\nIf Earth was no longer beneath the compass, where was the ship truly sailing?",
       "cover_url": "assets/the_loop/cover_tale_133.jpg",
       "cover_filename": "cover_tale_133.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6082,7 +6546,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🐕✦\nWhat was the stray guarding behind the closet door that no human could see?",
       "cover_url": "assets/the_loop/cover_tale_134.jpg",
       "cover_filename": "cover_tale_134.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6103,7 +6567,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🔥✦\nWho mailed your diary to you, and what secret was burned on the very last page?",
       "cover_url": "assets/the_loop/cover_tale_135.jpg",
       "cover_filename": "cover_tale_135.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6124,7 +6588,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌉✦\nDid the water refuse his body because it was not his time, or because he was already a phantom?",
       "cover_url": "assets/the_loop/cover_tale_136.jpg",
       "cover_filename": "cover_tale_136.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6145,7 +6609,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 📻✦\nWhose deep voice was humming through the baby monitor in the empty nursery?",
       "cover_url": "assets/the_loop/cover_tale_137.jpg",
       "cover_filename": "cover_tale_137.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6166,7 +6630,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 📱✦\nIf Face ID rejected your face, whose identity did you wake up with this morning?",
       "cover_url": "assets/the_loop/cover_tale_138.jpg",
       "cover_filename": "cover_tale_138.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6187,7 +6651,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🎼✦\nWho wound the music box if the bronze key had been lost in the river decades ago?",
       "cover_url": "assets/the_loop/cover_tale_139.jpg",
       "cover_filename": "cover_tale_139.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6208,7 +6672,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🕵️✦\nWas the spy an intruder, or was he wearing our own badge from the very start?",
       "cover_url": "assets/the_loop/cover_tale_140.jpg",
       "cover_filename": "cover_tale_140.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6229,7 +6693,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ☔✦\nHave you ever shared an umbrella with someone and wished the rain would never stop?",
       "cover_url": "assets/the_loop/cover_tale_141.jpg",
       "cover_filename": "cover_tale_141.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6250,7 +6714,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? ✨✦\nWhose laugh has the power to pause the entire noisy world around you?",
       "cover_url": "assets/the_loop/cover_tale_142.jpg",
       "cover_filename": "cover_tale_142.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6271,7 +6735,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 💌✦\nDo you remember the words of a letter that changed your heart forever?",
       "cover_url": "assets/the_loop/cover_tale_143.jpg",
       "cover_filename": "cover_tale_143.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6292,7 +6756,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🤝✦\nHow can two hands brushing softly make the whole universe fall completely quiet?",
       "cover_url": "assets/the_loop/cover_tale_144.jpg",
       "cover_filename": "cover_tale_144.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6313,7 +6777,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? ☕✦\nWho is the one person you could talk with until the coffee turns completely cold?",
       "cover_url": "assets/the_loop/cover_tale_145.jpg",
       "cover_filename": "cover_tale_145.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6334,7 +6798,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🧥✦\nWhy does wearing someone else's sweater feel like being wrapped in home?",
       "cover_url": "assets/the_loop/cover_tale_146.jpg",
       "cover_filename": "cover_tale_146.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6355,7 +6819,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌧️✦\nHave you ever danced in the pouring rain just to feel alive with someone you love?",
       "cover_url": "assets/the_loop/cover_tale_147.jpg",
       "cover_filename": "cover_tale_147.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6376,7 +6840,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 💖✦\nDoes true love love our scars because they tell the story of how brave we had to be?",
       "cover_url": "assets/the_loop/cover_tale_148.jpg",
       "cover_filename": "cover_tale_148.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6397,7 +6861,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌙✦\nHave you ever looked up at the midnight moon knowing someone miles away was looking too?",
       "cover_url": "assets/the_loop/cover_tale_149.jpg",
       "cover_filename": "cover_tale_149.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6418,7 +6882,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🤲✦\nWhy does the heart remember a lover's touch long after the mind forgets its own name?",
       "cover_url": "assets/the_loop/cover_tale_150.jpg",
       "cover_filename": "cover_tale_150.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6439,7 +6903,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 💍✦\nCan gold ever compete with a simple paper ring folded with true love?",
       "cover_url": "assets/the_loop/cover_tale_151.jpg",
       "cover_filename": "cover_tale_151.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6460,7 +6924,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🚂✦\nWould you jump off the train before the stop just to avoid losing a single second with them?",
       "cover_url": "assets/the_loop/cover_tale_152.jpg",
       "cover_filename": "cover_tale_152.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6481,7 +6945,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 👀✦\nHave you ever looked into someone's eyes and felt like home had finally found you?",
       "cover_url": "assets/the_loop/cover_tale_153.jpg",
       "cover_filename": "cover_tale_153.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6502,7 +6966,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌱✦\nWhat small dream did you build together that ended up outgrowing the entire sky?",
       "cover_url": "assets/the_loop/cover_tale_154.jpg",
       "cover_filename": "cover_tale_154.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6523,7 +6987,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 💓✦\nWhy do two hearts in love not need words when their rhythm keeps the song alive?",
       "cover_url": "assets/the_loop/cover_tale_155.jpg",
       "cover_filename": "cover_tale_155.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6544,7 +7008,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ❄️✦\nHow does a simple gentle touch make decades of hurt melt away like morning snow?",
       "cover_url": "assets/the_loop/cover_tale_156.jpg",
       "cover_filename": "cover_tale_156.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6565,7 +7029,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🚉✦\nDid you miss the final train on purpose just to stay on the platform together?",
       "cover_url": "assets/the_loop/cover_tale_157.jpg",
       "cover_filename": "cover_tale_157.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6586,7 +7050,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🌸✦\nWhose laughter healed the quiet cracks you tried so hard to hide inside?",
       "cover_url": "assets/the_loop/cover_tale_158.jpg",
       "cover_filename": "cover_tale_158.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6607,7 +7071,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🎨✦\nCan memory paint a clearer portrait of someone than any camera ever could?",
       "cover_url": "assets/the_loop/cover_tale_159.jpg",
       "cover_filename": "cover_tale_159.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6628,7 +7092,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 👥✦\nWhen two people walk through life as one, whose shadow leads the way?",
       "cover_url": "assets/the_loop/cover_tale_160.jpg",
       "cover_filename": "cover_tale_160.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6649,7 +7113,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🛌✦\nWhat is the secret sanctuary where no monsters in the world can ever touch you?",
       "cover_url": "assets/the_loop/cover_tale_161.jpg",
       "cover_filename": "cover_tale_161.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6670,7 +7134,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ⚓✦\nDid you have to cross stormy oceans just to discover that her heart was your only harbor?",
       "cover_url": "assets/the_loop/cover_tale_162.jpg",
       "cover_filename": "cover_tale_162.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6691,7 +7155,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 📱✦\nWhat voicemail do you listen to every twilight just to hear that familiar voice?",
       "cover_url": "assets/the_loop/cover_tale_163.jpg",
       "cover_filename": "cover_tale_163.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6712,7 +7176,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🍳✦\nWhat is the simplest thing you learned to do just to see a smile on their face?",
       "cover_url": "assets/the_loop/cover_tale_164.jpg",
       "cover_filename": "cover_tale_164.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6733,7 +7197,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🧥✦\nCan one shared coat in a summer shower keep two hearts warm for fifty years?",
       "cover_url": "assets/the_loop/cover_tale_165.jpg",
       "cover_filename": "cover_tale_165.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6754,7 +7218,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌟✦\nWhen stars burn out in the cosmic night, what is the light that burns brighter?",
       "cover_url": "assets/the_loop/cover_tale_166.jpg",
       "cover_filename": "cover_tale_166.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6775,7 +7239,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🕊️✦\nHow many paper cranes would you fold just for one genuine smile from the one you love?",
       "cover_url": "assets/the_loop/cover_tale_167.jpg",
       "cover_filename": "cover_tale_167.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6796,7 +7260,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🚪✦\nWhose arrival in your doorway makes the entire house feel alive again?",
       "cover_url": "assets/the_loop/cover_tale_168.jpg",
       "cover_filename": "cover_tale_168.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6817,7 +7281,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 👁️✦\nHave you ever shared a glance across a crowded room that gave away your whole secret?",
       "cover_url": "assets/the_loop/cover_tale_169.jpg",
       "cover_filename": "cover_tale_169.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6838,7 +7302,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 📚✦\nWho is the person who carried your books when you were young, and your burdens when you grew?",
       "cover_url": "assets/the_loop/cover_tale_170.jpg",
       "cover_filename": "cover_tale_170.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6859,7 +7323,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ⏳✦\nWhen you whisper a promise to someone, does time become your witness or your test?",
       "cover_url": "assets/the_loop/cover_tale_171.jpg",
       "cover_filename": "cover_tale_171.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6880,7 +7344,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕊️✦\nCan a kiss on the forehead bring peace to a heart that has fought a thousand battles?",
       "cover_url": "assets/the_loop/cover_tale_172.jpg",
       "cover_filename": "cover_tale_172.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6901,7 +7365,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🛤️✦\nWhen you meet someone at a crossroads, what tells your heart to take the same path?",
       "cover_url": "assets/the_loop/cover_tale_173.jpg",
       "cover_filename": "cover_tale_173.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6922,7 +7386,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 💓✦\nIf two pulses sync into one rhythm, can distance ever truly separate them?",
       "cover_url": "assets/the_loop/cover_tale_174.jpg",
       "cover_filename": "cover_tale_174.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6943,7 +7407,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🌹✦\nWhy does a single quiet gesture often speak louder than a thousand grand words?",
       "cover_url": "assets/the_loop/cover_tale_175.jpg",
       "cover_filename": "cover_tale_175.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6964,7 +7428,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 👵✦\nIf love stays young inside, does growing old together ever feel scary?",
       "cover_url": "assets/the_loop/cover_tale_176.jpg",
       "cover_filename": "cover_tale_176.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -6985,7 +7449,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🪑✦\nWho is the one person you want to sit beside on a quiet porch when you are eighty?",
       "cover_url": "assets/the_loop/cover_tale_177.jpg",
       "cover_filename": "cover_tale_177.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -7006,7 +7470,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 💧✦\nCan someone catch your silent tear and turn it into strength?",
       "cover_url": "assets/the_loop/cover_tale_178.jpg",
       "cover_filename": "cover_tale_178.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -7027,7 +7491,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🍵✦\nHave you ever shared midnight tea with someone and felt completely drunk on quiet dreams?",
       "cover_url": "assets/the_loop/cover_tale_179.jpg",
       "cover_filename": "cover_tale_179.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -7048,7 +7512,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🎬✦\nWas every moment in your life before meeting your soulmate merely a rehearsal?",
       "cover_url": "assets/the_loop/cover_tale_180.jpg",
       "cover_filename": "cover_tale_180.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
@@ -7069,7 +7533,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🚲✦\nWhat rusted childhood treasure in your garage still holds your most vivid memories?",
       "cover_url": "assets/the_loop/cover_tale_181.jpg",
       "cover_filename": "cover_tale_181.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7090,7 +7554,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🪑✦\nWhy does an empty chair often make a quiet room feel completely full of presence?",
       "cover_url": "assets/the_loop/cover_tale_182.jpg",
       "cover_filename": "cover_tale_182.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7111,7 +7575,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🕰️✦\nWhy does childhood feel like it sprinted away while the clocks ticked so slowly?",
       "cover_url": "assets/the_loop/cover_tale_183.jpg",
       "cover_filename": "cover_tale_183.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7132,7 +7596,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 📼✦\nWhat song on an old cassette tape can instantly bring your youth singing back?",
       "cover_url": "assets/the_loop/cover_tale_184.jpg",
       "cover_filename": "cover_tale_184.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7153,7 +7617,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 📦✦\nWhen packing up a loved one's room, why is their scent the hardest thing to leave behind?",
       "cover_url": "assets/the_loop/cover_tale_185.jpg",
       "cover_filename": "cover_tale_185.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7174,7 +7638,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🍂✦\nHave you ever realized that life turned seasons while you were still waiting to finish the chapter?",
       "cover_url": "assets/the_loop/cover_tale_186.jpg",
       "cover_filename": "cover_tale_186.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7195,7 +7659,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🔧✦\nWhat is the one broken thing from your past that no amount of fixing could restore?",
       "cover_url": "assets/the_loop/cover_tale_187.jpg",
       "cover_filename": "cover_tale_187.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7216,7 +7680,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🎹✦\nCan an untouched piano still play the melodies of the hands that once loved it?",
       "cover_url": "assets/the_loop/cover_tale_188.jpg",
       "cover_filename": "cover_tale_188.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7237,7 +7701,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🏫✦\nWhen you walk past your old school, do you still hear the ghosts of your childhood laughter?",
       "cover_url": "assets/the_loop/cover_tale_189.jpg",
       "cover_filename": "cover_tale_189.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7258,7 +7722,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🎫✦\nWhat concert ticket stub in your drawer holds a night that never really ended?",
       "cover_url": "assets/the_loop/cover_tale_190.jpg",
       "cover_filename": "cover_tale_190.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7279,7 +7743,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 📞✦\nHave you ever dialed an old childhood number just hoping the past would pick up?",
       "cover_url": "assets/the_loop/cover_tale_191.jpg",
       "cover_filename": "cover_tale_191.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7300,7 +7764,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🌳✦\nDo the initials carved into an old tree fade away, or does the tree grow them into the sky?",
       "cover_url": "assets/the_loop/cover_tale_192.jpg",
       "cover_filename": "cover_tale_192.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7321,7 +7785,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🍞✦\nWhat recipe from your grandmother still holds the warmth of a kitchen from thirty years ago?",
       "cover_url": "assets/the_loop/cover_tale_193.jpg",
       "cover_filename": "cover_tale_193.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7342,7 +7806,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🐕✦\nIs there anything more heartbreaking than an old dog sitting by a door that never opens?",
       "cover_url": "assets/the_loop/cover_tale_194.jpg",
       "cover_filename": "cover_tale_194.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7363,7 +7827,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌅✦\nWhy did yesterday feel like home while tomorrow arrived before we were even ready?",
       "cover_url": "assets/the_loop/cover_tale_195.jpg",
       "cover_filename": "cover_tale_195.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7384,7 +7848,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 📬✦\nWhat handwritten letters in your shoebox are worth more to you than all the gold on earth?",
       "cover_url": "assets/the_loop/cover_tale_196.jpg",
       "cover_filename": "cover_tale_196.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7405,7 +7869,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 📱✦\nWhy does the heart continue dialing a number that the fingers already deleted?",
       "cover_url": "assets/the_loop/cover_tale_197.jpg",
       "cover_filename": "cover_tale_197.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7426,7 +7890,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 📏✦\nDo the pencil marks on the doorframe outlive the house where you grew up?",
       "cover_url": "assets/the_loop/cover_tale_198.jpg",
       "cover_filename": "cover_tale_198.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7447,7 +7911,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 📻✦\nWhat vinyl record crackle brings a ghost from your past spinning right back to life?",
       "cover_url": "assets/the_loop/cover_tale_199.jpg",
       "cover_filename": "cover_tale_199.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7468,7 +7932,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🛏️✦\nHow does grief manage to wear the warm socks of the person who is no longer there?",
       "cover_url": "assets/the_loop/cover_tale_200.jpg",
       "cover_filename": "cover_tale_200.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7489,7 +7953,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ⌛✦\nIf no grain of sand in the hourglass can flow upward, why do our minds live in reverse?",
       "cover_url": null,
       "cover_filename": "cover_tale_201.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7510,7 +7974,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🏰✦\nWhen the treehouse rots away, where does the king of the world go?",
       "cover_url": null,
       "cover_filename": "cover_tale_202.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7531,7 +7995,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🧣✦\nWhy do we hold a simple folded scarf closer to our chest than any diamond?",
       "cover_url": null,
       "cover_filename": "cover_tale_203.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7552,7 +8016,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🔥✦\nDecades vanished like morning smoke, but did your eyes manage to keep their fire?",
       "cover_url": null,
       "cover_filename": "cover_tale_204.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7573,7 +8037,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🫙✦\nDid you ever catch fireflies in a glass jar and believe you had trapped summer forever?",
       "cover_url": null,
       "cover_filename": "cover_tale_205.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7594,7 +8058,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🧥✦\nWhy does winter feel twice as cold when an empty winter coat hangs on the rack?",
       "cover_url": null,
       "cover_filename": "cover_tale_206.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7615,7 +8079,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌇✦\nDid we spend our whole youth chasing setting suns, only to let night catch us unaware?",
       "cover_url": null,
       "cover_filename": "cover_tale_207.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7636,7 +8100,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🔪✦\nWhat old keepsake from your grandfather carved your very first courage into wood?",
       "cover_url": null,
       "cover_filename": "cover_tale_208.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7657,7 +8121,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌊✦\nIf the sea took everything, why does the solitary shoe on shore feel like a monument?",
       "cover_url": null,
       "cover_filename": "cover_tale_209.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7678,7 +8142,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🏞️✦\nIf the river never pauses for anyone, why did we ever expect our youth to wait?",
       "cover_url": null,
       "cover_filename": "cover_tale_210.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7699,7 +8163,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 💡✦\nDo you remember the buzzing streetlights that told you it was finally time to run home?",
       "cover_url": null,
       "cover_filename": "cover_tale_211.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7720,7 +8184,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🪴✦\nCan watering someone's favorite plant keep their memory alive, or does grief wither in silence?",
       "cover_url": null,
       "cover_filename": "cover_tale_212.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7741,7 +8205,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 📷✦\nWhy do old photographs turn yellow while the smiles captured inside stay razor sharp?",
       "cover_url": null,
       "cover_filename": "cover_tale_213.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7762,7 +8226,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌧️✦\nWere the chalk drawings washed away by the rain, or did the sidewalk keep their spirit?",
       "cover_url": null,
       "cover_filename": "cover_tale_214.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7783,7 +8247,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🍽️✦\nWhy does an unused dinner plate at the table feel heavier than a mountain?",
       "cover_url": null,
       "cover_filename": "cover_tale_215.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7804,7 +8268,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🔥✦\nIf youth was a roaring flame, is the quiet ash of old age what truly warms the soul?",
       "cover_url": null,
       "cover_filename": "cover_tale_216.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7825,7 +8289,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🎸✦\nWhat anthem on the radio wakes up the teenage rebel you used to be?",
       "cover_url": null,
       "cover_filename": "cover_tale_217.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7846,7 +8310,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🌺✦\nDoes a garden grow wild out of sorrow when the hands that tended it are gone?",
       "cover_url": null,
       "cover_filename": "cover_tale_218.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7867,7 +8331,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 💨✦\nWe spent decades building stone walls—did we forget that wind turns everything back to dust?",
       "cover_url": null,
       "cover_filename": "cover_tale_219.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7888,7 +8352,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 📚✦\nWhat old book on your shelf holds a world that you traveled to and never quite returned from?",
       "cover_url": null,
       "cover_filename": "cover_tale_220.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7909,7 +8373,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🪐✦\nWhen Earth fell asleep into silence, what kind of humanity lit the first fire on Mars?",
       "cover_url": null,
       "cover_filename": "cover_tale_221.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -7930,7 +8394,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🔮✦\nDid the oracle go blind, or did losing human sight finally reveal the true cosmos?",
       "cover_url": null,
       "cover_filename": "cover_tale_222.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -7951,7 +8415,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🤖✦\nWhen thinking machines ask about God, are they searching for their programmer or their soul?",
       "cover_url": null,
       "cover_filename": "cover_tale_223.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -7972,7 +8436,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🌌✦\nIf Voyager left our galaxy and found human footprints, were we exploring the future or our past?",
       "cover_url": null,
       "cover_filename": "cover_tale_224.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -7993,7 +8457,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ⏳✦\nCan we ever truly escape our timeline, or does history just run ahead to meet us?",
       "cover_url": null,
       "cover_filename": "cover_tale_225.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8014,7 +8478,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🧘✦\nIs the meaning of life something you find at the end, or was the searching itself the answer?",
       "cover_url": null,
       "cover_filename": "cover_tale_226.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8035,7 +8499,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? ❄️✦\nIf the clone wakes up before the original, who owns the memories in the morning?",
       "cover_url": null,
       "cover_filename": "cover_tale_227.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8056,7 +8520,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🔺✦\nWhen the pyramids hum in response to shifting stars, what ancient signal are they echoing?",
       "cover_url": null,
       "cover_filename": "cover_tale_228.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8077,7 +8541,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 💀✦\nWhen Death asked Life why people love it so much, why did Life just smile and breathe?",
       "cover_url": null,
       "cover_filename": "cover_tale_229.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8098,7 +8562,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🛸✦\nIf the alien ship finally landed only to return our own ashes, where did we perish?",
       "cover_url": null,
       "cover_filename": "cover_tale_230.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8119,7 +8583,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌀✦\nWas every mistake and detour along your path actually guiding you to your true destiny?",
       "cover_url": null,
       "cover_filename": "cover_tale_231.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8140,7 +8604,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌓✦\nDoes light need darkness to be seen, or does shadow exist only because light dared to shine?",
       "cover_url": null,
       "cover_filename": "cover_tale_232.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8161,7 +8625,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🧠✦\nIf we upload human consciousness into infinite servers, will code ever understand how to dream?",
       "cover_url": null,
       "cover_filename": "cover_tale_233.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8182,7 +8646,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🌌✦\nDid cosmic gravity pull two distant souls together, or was it the quiet pull of choice?",
       "cover_url": null,
       "cover_filename": "cover_tale_234.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8203,7 +8667,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? ⛰️✦\nIf soft water outlives the hard mountain, why do we still trust brute force over patience?",
       "cover_url": null,
       "cover_filename": "cover_tale_235.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8224,7 +8688,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🔵✦\nWhen the sun turned dark blue, did humanity learn how to glow from within?",
       "cover_url": null,
       "cover_filename": "cover_tale_236.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8245,7 +8709,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🪞✦\nIf shattering the mirror revealed seven different futures, which one would you step into?",
       "cover_url": null,
       "cover_filename": "cover_tale_237.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8266,7 +8730,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🤫✦\nIs silence truly empty, or is it pregnant with every answer the universe ever kept?",
       "cover_url": null,
       "cover_filename": "cover_tale_238.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8287,7 +8751,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 💧✦\nWhen the android touched its first human tear, did it finally understand mortality?",
       "cover_url": null,
       "cover_filename": "cover_tale_239.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8308,7 +8772,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🌠✦\nWhen the constellations shift across the sky, what new destiny awakens on Earth?",
       "cover_url": null,
       "cover_filename": "cover_tale_240.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8329,7 +8793,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🌊✦\nCan you ever step into the same river twice, or does every moment wash away who you were?",
       "cover_url": null,
       "cover_filename": "cover_tale_241.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8350,7 +8814,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 💡✦\nIf we build artificial stars to banish darkness, will humanity forget how to look for dawn?",
       "cover_url": null,
       "cover_filename": "cover_tale_242.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8371,7 +8835,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🧵✦\nWhen the thread of fate was severed, how did the knot manage to tie itself even tighter?",
       "cover_url": null,
       "cover_filename": "cover_tale_243.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8392,7 +8856,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕊️✦\nIf the cage door has been thrown wide open, why does the bird choose to stay inside?",
       "cover_url": null,
       "cover_filename": "cover_tale_244.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8413,7 +8877,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 📡✦\nIf a deep cosmic signal is encoded with our own DNA, who broadcasted it from the stars?",
       "cover_url": null,
       "cover_filename": "cover_tale_245.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8434,7 +8898,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ⚡✦\nDid running away from the omen lead you straight into the arms of your destiny?",
       "cover_url": null,
       "cover_filename": "cover_tale_246.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8455,7 +8919,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🌌✦\nHow could total nothingness give birth to every single star, galaxy, and breath you see?",
       "cover_url": null,
       "cover_filename": "cover_tale_247.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8476,7 +8940,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🔋✦\nWhen the very last battery dies on Earth, will nature reclaim the silicon without a trace?",
       "cover_url": null,
       "cover_filename": "cover_tale_248.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8497,7 +8961,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🃏✦\nWhy did the Death card smile politely when it was dealt face-up on the table?",
       "cover_url": null,
       "cover_filename": "cover_tale_249.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8518,7 +8982,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🗺️✦\nDo you have to become completely lost in the wilderness before you can truly discover yourself?",
       "cover_url": null,
       "cover_filename": "cover_tale_250.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8539,7 +9003,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌊✦\nIf gravity reversed for five seconds, what secret would the oceans whisper to the clouds?",
       "cover_url": null,
       "cover_filename": "cover_tale_251.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8560,7 +9024,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 👑✦\nWhen the king placed the golden crown on his head, why did his throne dissolve into dust?",
       "cover_url": null,
       "cover_filename": "cover_tale_252.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8581,7 +9045,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🍵✦\nIs a cup truly useful for holding tea, or is its value only found in its emptiness?",
       "cover_url": null,
       "cover_filename": "cover_tale_253.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8602,7 +9066,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🧬✦\nIf we mapped the human soul down to binary code, what is the one line that cannot be computed?",
       "cover_url": null,
       "cover_filename": "cover_tale_254.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8623,7 +9087,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🪙✦\nWhen the coin flipped midair and landed on its edge, what third destiny unlocked for you?",
       "cover_url": null,
       "cover_filename": "cover_tale_255.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8644,7 +9108,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? ⚔️✦\nWhy can a man conquer an entire empire with armies, yet remain powerless against his own desire?",
       "cover_url": null,
       "cover_filename": "cover_tale_256.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8665,7 +9129,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌙✦\nIf the moon drifted away into deep space, whose tides would the oceans follow in the dark?",
       "cover_url": null,
       "cover_filename": "cover_tale_257.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8686,7 +9150,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ☄️✦\nWhen a comet strikes at dawn, is it an ending for an old world or a rebirth for a new one?",
       "cover_url": null,
       "cover_filename": "cover_tale_258.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8707,7 +9171,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? ☝️✦\nAre words merely fingers pointing at the truth, while the moon shines completely untouched?",
       "cover_url": null,
       "cover_filename": "cover_tale_259.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
@@ -8728,7 +9192,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 👁️✦\nWhen synthetic eyes saw beauty for the first time, why did circuitry weep real oil?",
       "cover_url": null,
       "cover_filename": "cover_tale_260.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
@@ -8749,7 +9213,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌸✦\nAfter the fiercest storm of your life, what fresh flowers bloomed in your morning garden?",
       "cover_url": null,
       "cover_filename": "cover_tale_261.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8770,7 +9234,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? ✊✦\nCan true bravery exist without your hands shaking as you take that first step?",
       "cover_url": null,
       "cover_filename": "cover_tale_262.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8791,7 +9255,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌱✦\nWhen life buries you deep in the dark soil, do you realize you have been planted to grow?",
       "cover_url": null,
       "cover_filename": "cover_tale_263.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8812,7 +9276,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ❄️✦\nWinter claimed every branch, but did spring ever surrender its promise to return?",
       "cover_url": null,
       "cover_filename": "cover_tale_264.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8833,7 +9297,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🪨✦\nWhen the giant of doubt stands tall, what small pebble of truth do you reach for?",
       "cover_url": null,
       "cover_filename": "cover_tale_265.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8854,7 +9318,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🦋✦\nDoes the caterpillar know it will grow golden wings, or does it simply trust the sleep?",
       "cover_url": null,
       "cover_filename": "cover_tale_266.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8875,7 +9339,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🕯️✦\nWhen all your candles blew out, did you see the early dawn breaking across the horizon?",
       "cover_url": null,
       "cover_filename": "cover_tale_267.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8896,7 +9360,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 👣✦\nWhen the whole world tells you to stay down, what whispers to your feet to stand back up?",
       "cover_url": null,
       "cover_filename": "cover_tale_268.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8917,7 +9381,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌾✦\nDid you know that the tears that watered your sorrow are the exact ground where joy grows?",
       "cover_url": null,
       "cover_filename": "cover_tale_269.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8938,7 +9402,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🏝️✦\nWhen the boat took on water, was the island on the horizon a miracle or destiny?",
       "cover_url": null,
       "cover_filename": "cover_tale_270.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8959,7 +9423,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🕊️✦\nFear can shout as loud as thunder, but why does faith always whisper clearer?",
       "cover_url": null,
       "cover_filename": "cover_tale_271.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -8980,7 +9444,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 👶✦\nWhen a child takes their first stumble, does the whole earth rise up to catch them?",
       "cover_url": null,
       "cover_filename": "cover_tale_272.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9001,7 +9465,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? ✨✦\nWhat deep wound in your life ended up glowing as your brightest scar of honor?",
       "cover_url": null,
       "cover_filename": "cover_tale_273.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9022,7 +9486,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🔥✦\nWhen darkness covers the entire valley, how does a single match have the power to break it?",
       "cover_url": null,
       "cover_filename": "cover_tale_274.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9043,7 +9507,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 💃✦\nWhen the music ended too soon, why did the dancers keep on moving across the floor?",
       "cover_url": null,
       "cover_filename": "cover_tale_275.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9064,7 +9528,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🌧️✦\nHow does a parched desert know how to bloom the very second it smells the first rain?",
       "cover_url": null,
       "cover_filename": "cover_tale_276.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9085,7 +9549,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🛡️✦\nWhen you stand alone against the crowd, what truth stands right beside you in silence?",
       "cover_url": null,
       "cover_filename": "cover_tale_277.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9106,7 +9570,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🤱✦\nWhen a mother holds her newborn child, does the whole universe take a deep, safe breath?",
       "cover_url": null,
       "cover_filename": "cover_tale_278.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9127,7 +9591,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🕊️✦\nWhen the cage door unhinges, what is the first sky you want to fly toward?",
       "cover_url": null,
       "cover_filename": "cover_tale_279.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9148,7 +9612,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🎤✦\nEven when your voice cracks with fear, why is singing your truth the only way forward?",
       "cover_url": null,
       "cover_filename": "cover_tale_280.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9169,7 +9633,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 💓✦\nIf your heart was given a second chance to beat, what song would you make it sing?",
       "cover_url": null,
       "cover_filename": "cover_tale_281.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9190,7 +9654,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🪟✦\nWhen every heavy door stayed shut in your face, what small window swung open for light?",
       "cover_url": null,
       "cover_filename": "cover_tale_282.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9211,7 +9675,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🏜️✦\nWho crossed the burning sands with you to find the sweet water waiting at the end?",
       "cover_url": null,
       "cover_filename": "cover_tale_283.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9232,7 +9696,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🍂✦\nWhen the old oak tree sheds its leaves, does it mourn the branches or drink winter peace?",
       "cover_url": null,
       "cover_filename": "cover_tale_284.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9253,7 +9717,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🌈✦\nAfter the heaviest storm clouds broke, did you look up to see the sky painted in victory?",
       "cover_url": null,
       "cover_filename": "cover_tale_285.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9274,7 +9738,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 👑✦\nHow can empty hands holding pure hope cause mighty empires to crumble before them?",
       "cover_url": null,
       "cover_filename": "cover_tale_286.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9295,7 +9759,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 👶✦\nWhen a newborn takes their first breath, can you feel the ancestors cheering from above?",
       "cover_url": null,
       "cover_filename": "cover_tale_287.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9316,7 +9780,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🏮✦\nThe glass of the lighthouse cracked in the tempest, but did the flame ever go out?",
       "cover_url": null,
       "cover_filename": "cover_tale_288.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9337,7 +9801,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🛡️✦\nYour shield was broken in two, but did your heart emerge completely whole and undefeated?",
       "cover_url": null,
       "cover_filename": "cover_tale_289.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9358,7 +9822,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🌧️✦\nWhen warm rain soaks parched ground, does the earth breathe the sweetest scent of life?",
       "cover_url": null,
       "cover_filename": "cover_tale_290.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9379,7 +9843,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🤝✦\nWhen all hope seemed lost in the shadows, whose small hand reached out to hold yours?",
       "cover_url": null,
       "cover_filename": "cover_tale_291.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9400,7 +9864,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? ⚔️✦\nDid you step into the fire of adversity only to come out forged into unbreakable steel?",
       "cover_url": null,
       "cover_filename": "cover_tale_292.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9421,7 +9885,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🎶✦\nCan dancing through sorrow turn your deepest grief into the greatest anthem of joy?",
       "cover_url": null,
       "cover_filename": "cover_tale_293.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9442,7 +9906,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? ⛵✦\nWhen the heavy anchor snapped free, did the wind catch your sails toward your new life?",
       "cover_url": null,
       "cover_filename": "cover_tale_294.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9463,7 +9927,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🗣️✦\nWhen one courageous voice spoke out in the quiet, did a million voices rise to answer?",
       "cover_url": null,
       "cover_filename": "cover_tale_295.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9484,7 +9948,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🐕✦\nWhat green fields of peace does an old, faithful companion dream of under the porch?",
       "cover_url": null,
       "cover_filename": "cover_tale_296.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9505,7 +9969,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🖋️✦\nEven when the ink runs dry on paper, can anyone stop your story from being lived?",
       "cover_url": null,
       "cover_filename": "cover_tale_297.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9526,7 +9990,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 👁️✦\nWhen you stood toe-to-toe with the dark abyss, did the abyss blink first?",
       "cover_url": null,
       "cover_filename": "cover_tale_298.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9547,7 +10011,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🌲✦\nLeaves fall every autumn without fear—does the forest ever doubt that life will return?",
       "cover_url": null,
       "cover_filename": "cover_tale_299.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -9568,7 +10032,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🌅✦\nThe darkest night must always end—will you be there when the dawn keeps its golden promise?",
       "cover_url": null,
       "cover_filename": "cover_tale_300.jpg",
-      "status": "QUEUED",
+      "status": "TO BE CREATED 📝",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
@@ -10708,7 +11172,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "Nk2dD2AaCG0",
       "youtube_url": "https://youtube.com/shorts/Nk2dD2AaCG0",
       "views": 162,
-      "view_count": 162
+      "view_count": 162,
+      "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Trend 3",
@@ -10726,7 +11194,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "jmD_9Muyrtk",
       "youtube_url": "https://youtube.com/shorts/jmD_9Muyrtk",
       "views": 105,
-      "view_count": 105
+      "view_count": 105,
+      "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Trend 4",
@@ -10744,7 +11216,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "4H__rUlX1DU",
       "youtube_url": "https://youtube.com/shorts/4H__rUlX1DU",
       "views": 116,
-      "view_count": 116
+      "view_count": 116,
+      "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "day": "Trend 2",
@@ -10758,7 +11234,8 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "👇 Stop burning $200/mo on AI wrappers! Comment 'BLUEPRINT' for the full open-source setup guide.\n\nDrop your tech stack below 💬\n\n📌 Subscribe to @iamsaravofficial — Daily AI Tech Radar at 11:30 AM IST! 🚀\n🌐 https://iamsaravofficial.com",
       "cover_url": "assets/sarav_trends/cover_trend02.png",
       "cover_filename": "Shorts_Cover_Trend02_Free_Setup.png",
-      "status": "READY 🚀"
+      "status": "READY 🚀",
+      "slot": "21:00 IST (9:00 PM IST — Tech Radar)"
     },
     {
       "day": "Trend 5",
@@ -10772,7 +11249,8 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "👇 Want to automate your development stack overnight? Comment 'AUTONOMOUS' for the architecture flow diagram!\n\nDrop your questions below 💬\n\n📌 Subscribe to @iamsaravofficial — Daily AI Tech Radar at 11:30 AM IST! 🚀\n🌐 https://iamsaravofficial.com",
       "cover_url": "assets/sarav_trends/cover_trend05.png",
       "cover_filename": "Shorts_Cover_Trend05_Break_1K_Views_Wall.png",
-      "status": "READY 🚀"
+      "status": "READY 🚀",
+      "slot": "21:00 IST (9:00 PM IST — Tech Radar)"
     },
     {
       "day": "Trend 6",
@@ -10786,7 +11264,8 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "👇 Have you tried local AI coding yet? Comment 'LOCAL' for the 1-command install script!\n\nDrop your hardware specs below 💬\n\n📌 Subscribe to @iamsaravofficial — Daily AI Tech Radar at 11:30 AM IST! 🚀\n🌐 https://iamsaravofficial.com",
       "cover_url": "assets/sarav_trends/cover_trend06.png",
       "cover_filename": "Shorts_Cover_Trend06.png",
-      "status": "QUEUED"
+      "status": "TO BE CREATED 📝",
+      "slot": "21:00 IST (9:00 PM IST — Tech Radar)"
     }
   ],
   "comic_tales": [
@@ -10815,7 +11294,10 @@ window.PUBLISHING_CATALOG = {
       "case_number": 1,
       "target_drop": "PUBLISHED ✅",
       "slug": "high_beam_blinder",
-      "view_count": 76
+      "view_count": 76,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 8,
@@ -10842,7 +11324,10 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": 556,
       "slug": "pavement_rider",
-      "view_count": 556
+      "view_count": 556,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 11,
@@ -10868,7 +11353,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/saUMcfAp-w0",
       "youtube_id": "saUMcfAp-w0",
       "views": 498,
-      "view_count": 498
+      "view_count": 498,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 2,
@@ -10895,7 +11383,10 @@ window.PUBLISHING_CATALOG = {
       "case_number": 2,
       "target_drop": "PUBLISHED ✅",
       "slug": "shoulder_phone_rider",
-      "view_count": 387
+      "view_count": 387,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 3,
@@ -10922,7 +11413,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
       "views": 223,
       "view_count": 223,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 4,
@@ -10940,7 +11434,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "டிராபிக்ல வண்டி ஓட்டும்போது ரீல்ஸ் ஸ்க்ரோல் பண்றவங்களுக்கு இந்த தண்டனை சரியா? 📱⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nஉங்க ஏரியாவுலயும் இந்த மாதிரி ஆட்கள் இருக்காங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_004.jpg",
       "cover_filename": "cover_comic_004.jpg",
-      "status": "READY",
+      "status": "READY 🚀",
       "note": "Master V6 Definitive Release delivered to Telegram @SaravMPBot",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
@@ -11102,7 +11596,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/dMHjSk1qJ8w",
       "youtube_id": "dMHjSk1qJ8w",
       "views": 215,
-      "view_count": 215
+      "view_count": 215,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 13,
@@ -11128,7 +11625,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/_fGDYm3mewA",
       "youtube_id": "_fGDYm3mewA",
       "views": 194,
-      "view_count": 194
+      "view_count": 194,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 14,
@@ -11154,7 +11654,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/_WHKmal6na0",
       "youtube_id": "_WHKmal6na0",
       "views": 550,
-      "view_count": 550
+      "view_count": 550,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 15,
@@ -11180,7 +11683,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/2C6jKPXRnPA",
       "youtube_id": "2C6jKPXRnPA",
       "views": 419,
-      "view_count": 419
+      "view_count": 419,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 16,
@@ -11323,11 +11829,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_021.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 21,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11348,11 +11854,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_022.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 22,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11373,11 +11879,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_023.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 23,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11398,11 +11904,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_024.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 24,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11423,11 +11929,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_025.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 25,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11448,11 +11954,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_026.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 26,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11473,11 +11979,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_027.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 27,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11498,11 +12004,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_028.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 28,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11523,11 +12029,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_029.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 29,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11548,11 +12054,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_030.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 30,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11573,11 +12079,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_031.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 31,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11598,11 +12104,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_032.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 32,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11623,11 +12129,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_033.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 33,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11648,11 +12154,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_034.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 34,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11673,11 +12179,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_035.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 35,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11698,11 +12204,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_036.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 36,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11723,11 +12229,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_037.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 37,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11748,11 +12254,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_038.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 38,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11773,11 +12279,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_039.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 39,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11798,11 +12304,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_040.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 40,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11823,11 +12329,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_041.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 41,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11848,11 +12354,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_042.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 42,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11873,11 +12379,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_043.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 43,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11898,11 +12404,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_044.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 44,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11923,11 +12429,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_045.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 45,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11948,11 +12454,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_046.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 46,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11973,11 +12479,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_047.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 47,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -11998,11 +12504,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_048.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 48,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -12023,11 +12529,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_049.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 49,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -12048,11 +12554,11 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_050.jpg",
-      "status": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 50,
-      "target_drop": "QUEUED ⏳",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_url": null,
       "youtube_id": null,
       "views": null
@@ -12067,9 +12573,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 01–100",
       "video_count": "46 Videos",
       "title": "100 Days of Learning AI | Sigma Byte",
-      "description": "The complete 100-Day roadmap to mastering Artificial Intelligence from the ground up! 🚀\n\nHosted by Enterprise AI Architect Sarav (@iamsaravofficial), this 100-video curriculum demystifies foundational LLM mechanics, advanced prompt engineering, production RAG & vector databases, multi-agent swarms, model fine-tuning, and modern agentic architectures.\n\n📚 CURRICULUM CLUSTERS:\n• Cluster 1 (Days 01–10): LLM Fundamentals & Neural Mechanics\n• Cluster 2 (Days 11–20): Prompt Engineering & Context Windows\n• Cluster 3 (Days 21–30): Production RAG & Vector Search\n• Cluster 4 (Days 31–40): Agentic AI & Autonomous Systems\n• Cluster 5 (Days 41–50): Multimodal AI & Generative Media\n• Cluster 6 (Days 51–60): AI Safety, Ethics & Alignment\n• Cluster 7 (Days 61–70): Enterprise AI & Copilots\n• Cluster 8 (Days 71–80): Model Architectures, Quantization & MoE\n• Cluster 9 (Days 81–90): AI Trends, Frontier Models & Tokenomics\n• Cluster 10 (Days 91–100): Practical AI Skills & 10x Workflows\n\n───────────────\n🔔 SUBSCRIBE to @iamsaravofficial & bookmark this playlist to never miss a daily byte!\n🌐 Architecture Blueprints, Code & 1-on-1 Advisory: https://iamsaravofficial.com\n───────────────\n\n#shorts #ai #artificialintelligence #learnai #machinelearning #promptengineering #rag #agenticai #sigmabyte #saravxai #100daysofai",
+      "description": "The complete 100-Day roadmap to mastering Artificial Intelligence from the ground up! 🚀\n\nHosted by Enterprise AI Architect Sarav (@iamsaravofficial), this 100-video curriculum demystifies foundational LLM mechanics, advanced prompt engineering, production RAG & vector databases, multi-agent swarms, model fine-tuning, and modern agentic architectures.\n\n📚 CURRICULUM CLUSTERS:\n• Cluster 1 (Days 01–10): LLM Fundamentals & Neural Mechanics\n• Cluster 2 (Days 11–20): Prompt Engineering & Context Windows\n• Cluster 3 (Days 21–30): Production RAG & Vector Search\n• Cluster 4 (Days 31–40): Agentic AI & Autonomous Systems\n• Cluster 5 (Days 41–50): Multimodal AI & Generative Media\n• Cluster 6 (Days 51–60): AI Safety, Ethics & Alignment\n• Cluster 7 (Days 61–70): Enterprise AI & Copilots\n• Cluster 8 (Days 71–80): Model Architectures, Quantization & MoE\n• Cluster 9 (Days 81–90): AI Trends, Frontier Models & Tokenomics\n• Cluster 10 (Days 91–100): Practical AI Skills & 10x Workflows\n\n───────────────\n🔔 SUBSCRIBE to @iamsaravofficial & bookmark this playlist to never miss a daily byte!\n🌐 Architecture Blueprints, Code & 1-on-1 Advisory: https://iamsaravofficial.com\n───────────────\n\n#shorts #ai #artificialintelligence #learnai #machinelearning #promptengineering #rag #agenticai #sigmabyte #saravxai #100daysofai Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #machinelearning #promptengineering #rag #agenticai #sigmabyte #saravxai #100daysofai",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_01",
@@ -12079,9 +12587,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 01–10",
       "video_count": "10 Videos",
       "title": "100 Days of Learning AI 👉 Cluster 1: LLM Fundamentals (Ep 01–10) | Sigma Byte",
-      "description": "Master LLM Fundamentals in 10 bite-sized high-IQ episodes! 💡 Stop treating AI like magic. In this 10-part series, Enterprise AI Architect Sarav breaks down tokens, context windows, vector embeddings, transformers, and attention mechanisms.\n\n#shorts #ai #artificialintelligence #learnai #llmfundamentals #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master LLM Fundamentals in 10 bite-sized high-IQ episodes! 💡 Stop treating AI like magic. In this 10-part series, Enterprise AI Architect Sarav breaks down tokens, context windows, vector embeddings, transformers, and attention mechanisms.\n\n#shorts #ai #artificialintelligence #learnai #llmfundamentals #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #llmfundamentals #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLT6PUK5n-H9U"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLT6PUK5n-H9U",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_02",
@@ -12091,9 +12601,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 11–20",
       "video_count": "10 Videos",
       "title": "100 Days of Learning AI 👉 Cluster 2: Prompt Engineering Mastery (Ep 11–20) | Sigma Byte",
-      "description": "Master Prompt Engineering Mastery in 10 bite-sized high-IQ episodes! 💡 99% of people prompt AI like an intern. Discover system prompts, prompt chaining, negative prompting, JSON structured output, and meta-prompting.\n\n#shorts #ai #artificialintelligence #learnai #promptengineeringmastery #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Prompt Engineering Mastery in 10 bite-sized high-IQ episodes! 💡 99% of people prompt AI like an intern. Discover system prompts, prompt chaining, negative prompting, JSON structured output, and meta-prompting.\n\n#shorts #ai #artificialintelligence #learnai #promptengineeringmastery #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #promptengineeringmastery #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLePv_aItYtqo"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLePv_aItYtqo",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_03",
@@ -12103,9 +12615,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 21–30",
       "video_count": "10 Videos",
       "title": "100 Days of Learning AI 👉 Cluster 3: Production RAG & Vector Search (Ep 21–30) | Sigma Byte",
-      "description": "Master Production RAG & Vector Search in 10 bite-sized high-IQ episodes! 💡 Feeding whole PDFs to AI is broken. This cluster reveals how vector databases index meaning, how recursive chunking preserves context, and how hybrid search eliminates hallucinations.\n\n#shorts #ai #artificialintelligence #learnai #productionragvectorsearch #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Production RAG & Vector Search in 10 bite-sized high-IQ episodes! 💡 Feeding whole PDFs to AI is broken. This cluster reveals how vector databases index meaning, how recursive chunking preserves context, and how hybrid search eliminates hallucinations.\n\n#shorts #ai #artificialintelligence #learnai #productionragvectorsearch #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #productionragvectorsearch #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLBFH1sOvs76o"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLBFH1sOvs76o",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_04",
@@ -12115,9 +12629,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 31–40",
       "video_count": "10 Videos",
       "title": "100 Days of Learning AI 👉 Cluster 4: Agentic AI & Autonomous Systems (Ep 31–40) | Sigma Byte",
-      "description": "Master Agentic AI & Autonomous Systems in 10 bite-sized high-IQ episodes! 💡 Chatbots talk. AI Agents execute. Learn function calling, ReAct loops, multi-agent squads, and Anthropic's Model Context Protocol (MCP).\n\n#shorts #ai #artificialintelligence #learnai #agenticaiautonomoussystems #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Agentic AI & Autonomous Systems in 10 bite-sized high-IQ episodes! 💡 Chatbots talk. AI Agents execute. Learn function calling, ReAct loops, multi-agent squads, and Anthropic's Model Context Protocol (MCP).\n\n#shorts #ai #artificialintelligence #learnai #agenticaiautonomoussystems #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #agenticaiautonomoussystems #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLKVhcsbIqnjU"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLKVhcsbIqnjU",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_05",
@@ -12127,9 +12643,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 41–50",
       "video_count": "6 Videos Live",
       "title": "100 Days of Learning AI 👉 Cluster 5: Multimodal & GenAI Creative (Ep 41–50) | Sigma Byte",
-      "description": "Master Multimodal AI & Generative Creative Models in 10 bite-sized high-IQ episodes! 💡 Text-to-image synthesis, spatiotemporal video world models, neural vocoders, latent diffusion denoising, and 3D avatar blendshapes.\n\n#shorts #ai #artificialintelligence #learnai #multimodalaudioimage #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Multimodal AI & Generative Creative Models in 10 bite-sized high-IQ episodes! 💡 Text-to-image synthesis, spatiotemporal video world models, neural vocoders, latent diffusion denoising, and 3D avatar blendshapes.\n\n#shorts #ai #artificialintelligence #learnai #multimodalaudioimage #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #multimodalaudioimage #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLZJefzvLqrLs"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLZJefzvLqrLs",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_06",
@@ -12139,9 +12657,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 51–60",
       "video_count": "Curriculum Staged",
       "title": "100 Days of Learning AI 👉 Cluster 6: AI Safety, Ethics & Alignment (Ep 51–60) | Sigma Byte",
-      "description": "Master AI Safety, Governance & Alignment in 10 bite-sized high-IQ episodes! 💡 Reinforcement Learning from Human Feedback (RLHF), Constitutional AI, guardrails, and adversarial testing.\n\n#shorts #ai #artificialintelligence #learnai #aisafety #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master AI Safety, Governance & Alignment in 10 bite-sized high-IQ episodes! 💡 Reinforcement Learning from Human Feedback (RLHF), Constitutional AI, guardrails, and adversarial testing.\n\n#shorts #ai #artificialintelligence #learnai #aisafety #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #aisafety #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLRi26KAnloz4"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLRi26KAnloz4",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_07",
@@ -12151,9 +12671,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 61–70",
       "video_count": "Curriculum Staged",
       "title": "100 Days of Learning AI 👉 Cluster 7: Enterprise AI & Copilots (Ep 61–70) | Sigma Byte",
-      "description": "Master Enterprise AI Implementations & Copilot Architecture in 10 bite-sized episodes! 💡 Role-based access controls, telemetry auditing, cost optimization, and enterprise governance.\n\n#shorts #ai #artificialintelligence #learnai #enterprisegovernance #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Enterprise AI Implementations & Copilot Architecture in 10 bite-sized episodes! 💡 Role-based access controls, telemetry auditing, cost optimization, and enterprise governance.\n\n#shorts #ai #artificialintelligence #learnai #enterprisegovernance #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #enterprisegovernance #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": ""
+      "playlist_url": "",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_08",
@@ -12163,9 +12685,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 71–80",
       "video_count": "Curriculum Staged",
       "title": "100 Days of Learning AI 👉 Cluster 8: Model Architectures & Quantization (Ep 71–80) | Sigma Byte",
-      "description": "Master Model Quantization, Mixture of Experts (MoE) & Edge AI in 10 bite-sized episodes! 💡 GGUF quantization, 4-bit precision, local Ollama NPUs, and hybrid routing.\n\n#shorts #ai #artificialintelligence #learnai #quantization #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Model Quantization, Mixture of Experts (MoE) & Edge AI in 10 bite-sized episodes! 💡 GGUF quantization, 4-bit precision, local Ollama NPUs, and hybrid routing.\n\n#shorts #ai #artificialintelligence #learnai #quantization #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #quantization #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": ""
+      "playlist_url": "",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_09",
@@ -12175,9 +12699,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 81–90",
       "video_count": "Curriculum Staged",
       "title": "100 Days of Learning AI 👉 Cluster 9: AI Economics & Frontier Models (Ep 81–90) | Sigma Byte",
-      "description": "Master AI Economics, Tokenomics & Frontier Intelligence in 10 bite-sized episodes! 💡 Inference unit economics, prompt caching discounts, and the road to AGI.\n\n#shorts #ai #artificialintelligence #learnai #tokenomics #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master AI Economics, Tokenomics & Frontier Intelligence in 10 bite-sized episodes! 💡 Inference unit economics, prompt caching discounts, and the road to AGI.\n\n#shorts #ai #artificialintelligence #learnai #tokenomics #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #tokenomics #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": ""
+      "playlist_url": "",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "cluster_10",
@@ -12187,33 +12713,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 91–100",
       "video_count": "Curriculum Staged",
       "title": "100 Days of Learning AI 👉 Cluster 10: Practical AI Skills (Ep 91–100) | Sigma Byte",
-      "description": "Master Practical 10x AI Workflows in 10 bite-sized high-IQ episodes! 💡 High-velocity research, automated coding, dynamic spreadsheet analysis, automated email triage, and accelerated self-learning.\n\n#shorts #ai #artificialintelligence #learnai #aiproductivity #aicoding #10xengineer #sigmabyte #saravxai #100daysofai #techtips",
+      "description": "Master Practical 10x AI Workflows in 10 bite-sized high-IQ episodes! 💡 High-velocity research, automated coding, dynamic spreadsheet analysis, automated email triage, and accelerated self-learning.\n\n#shorts #ai #artificialintelligence #learnai #aiproductivity #aicoding #10xengineer #sigmabyte #saravxai #100daysofai #techtips Daily @ 9:00 PM IST on @iamsaravofficial.",
       "hashtags": "#shorts #ai #artificialintelligence #learnai #aiproductivity #aicoding #10xengineer #sigmabyte #saravxai #100daysofai #techtips",
-      "playlist_url": ""
-    },
-    {
-      "id": "tech_radar",
-      "category": "tech_radar",
-      "cluster_num": 99,
-      "cluster_title": "Sarav × AI Tech Radar (Daily AI Trends)",
-      "episodes_range": "Trends 01–06+",
-      "video_count": "3 Videos Live",
-      "title": "Tech Radar | AI Tools, Coding Agents & Enterprise Workflows",
-      "description": "Daily breaking AI tools, open-source utilities, developer setups, and architecture blueprints by Enterprise AI Architect Sarav (@iamsaravofficial). Covering Claude Code, Google Antigravity, 9Router rate-limit failovers, Gemini 4 Carbon + Hydrogen, and zero-cost AI stacks.\n\n#shorts #ai #coding #developer #techradar #saravxai #claudecode #antigravity",
-      "hashtags": "#shorts #ai #coding #developer #techradar #saravxai #claudecode #antigravity",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLHN3aMEl-g28"
-    },
-    {
-      "id": "karma_court",
-      "category": "karma_court",
-      "cluster_num": 101,
-      "cluster_title": "Karma Court / Comic Tales (Series 02)",
-      "episodes_range": "Cases 01–50",
-      "video_count": "1 Video Live (Case 11)",
-      "title": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
-      "description": "நம்ம ஊர் தெருக்களில் நடக்கும் அநியாயங்களுக்கு உடனடி தீர்ப்பு! தவறு செய்பவர்களை கர்மா எப்படி வச்சு செய்யுதுன்னு பாருங்க. (Instant karma & civic satire loops from Namma Ooru.)\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #TamilComedy #TamilSatire #ChennaiLife",
-      "hashtags": "#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #TamilComedy #TamilSatire #ChennaiLife",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw"
+      "playlist_url": "",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "inkling_complete",
@@ -12223,9 +12727,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 001–300",
       "video_count": "45 Videos Live",
       "title": "Inkling Tales: 8-Word Stories | Complete Series",
-      "description": "300 complete micro-stories told in exactly 8 words with seamless 6.00s loops on @theloopvid. A masterclass in high-retention micro-fiction, unexpected twists, and unforgettable emotion.\n\n#shorts #TheLoop #InklingTales #8WordStory #MicroFiction",
+      "description": "300 complete micro-stories told in exactly 8 words with seamless 6.00s loops on @theloopvid. A masterclass in high-retention micro-fiction, unexpected twists, and unforgettable emotion.\n\n#shorts #TheLoop #InklingTales #8WordStory #MicroFiction Daily @ 12:30 PM IST on @theloopvid.",
       "hashtags": "#shorts #TheLoop #InklingTales #8WordStory #MicroFiction",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "schedule": "Daily @ 12:30 PM IST",
+      "channel": "@theloopvid"
     },
     {
       "id": "inkling_dark_twists",
@@ -12235,9 +12741,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Curated Tales",
       "video_count": "15 Videos",
       "title": "Dark Twists & Mysteries | 8-Word Stories",
-      "description": "Chilling psychological twists, unexpected endings, and mysterious turns that demand a re-watch.\n\n#shorts #TheLoop #DarkTwist #Mystery #8WordStory",
+      "description": "Chilling psychological twists, unexpected endings, and mysterious turns that demand a re-watch.\n\n#shorts #TheLoop #DarkTwist #Mystery #8WordStory Daily @ 12:30 PM IST on @theloopvid.",
       "hashtags": "#shorts #TheLoop #DarkTwist #Mystery #8WordStory",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
+      "schedule": "Daily @ 12:30 PM IST",
+      "channel": "@theloopvid"
     },
     {
       "id": "inkling_hope_courage",
@@ -12247,9 +12755,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Curated Tales",
       "video_count": "10 Videos",
       "title": "Hope, Courage & Rebirth | 8-Word Stories",
-      "description": "Uplifting 8-word stories of resilience, triumph, quiet bravery, and second chances.\n\n#shorts #TheLoop #Hope #Courage #8WordStory",
+      "description": "Uplifting 8-word stories of resilience, triumph, quiet bravery, and second chances.\n\n#shorts #TheLoop #Hope #Courage #8WordStory Daily @ 12:30 PM IST on @theloopvid.",
       "hashtags": "#shorts #TheLoop #Hope #Courage #8WordStory",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
+      "schedule": "Daily @ 12:30 PM IST",
+      "channel": "@theloopvid"
     },
     {
       "id": "inkling_heartbreak",
@@ -12259,9 +12769,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Curated Tales",
       "video_count": "8 Videos",
       "title": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
-      "description": "Poignant, tender micro-fictions exploring grief, memories of yesterday, and the beauty of what once was.\n\n#shorts #TheLoop #Nostalgia #Heartbreak #8WordStory",
+      "description": "Poignant, tender micro-fictions exploring grief, memories of yesterday, and the beauty of what once was.\n\n#shorts #TheLoop #Nostalgia #Heartbreak #8WordStory Daily @ 12:30 PM IST on @theloopvid.",
       "hashtags": "#shorts #TheLoop #Nostalgia #Heartbreak #8WordStory",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
+      "schedule": "Daily @ 12:30 PM IST",
+      "channel": "@theloopvid"
     },
     {
       "id": "inkling_scifi",
@@ -12271,9 +12783,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Curated Tales",
       "video_count": "6 Videos",
       "title": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
-      "description": "Time travel loops, alternate dimensions, AI consciousness, and cosmic paradoxes condensed into 8 words.\n\n#shorts #TheLoop #SciFi #Paradox #8WordStory",
+      "description": "Time travel loops, alternate dimensions, AI consciousness, and cosmic paradoxes condensed into 8 words.\n\n#shorts #TheLoop #SciFi #Paradox #8WordStory Daily @ 12:30 PM IST on @theloopvid.",
       "hashtags": "#shorts #TheLoop #SciFi #Paradox #8WordStory",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLWoVZdxSkuGw"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLWoVZdxSkuGw",
+      "schedule": "Daily @ 12:30 PM IST",
+      "channel": "@theloopvid"
     },
     {
       "id": "inkling_love",
@@ -12283,9 +12797,66 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Curated Tales",
       "video_count": "4 Videos",
       "title": "Love & Silent Goodbyes | 8-Word Stories",
-      "description": "Whispered romances, unspoken feelings across crowded rooms, and enduring bonds that transcend time.\n\n#shorts #TheLoop #Romance #LoveStory #8WordStory",
+      "description": "Whispered romances, unspoken feelings across crowded rooms, and enduring bonds that transcend time.\n\n#shorts #TheLoop #Romance #LoveStory #8WordStory Daily @ 12:30 PM IST on @theloopvid.",
       "hashtags": "#shorts #TheLoop #Romance #LoveStory #8WordStory",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLR9g7dI8ZMx0"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLR9g7dI8ZMx0",
+      "schedule": "Daily @ 12:30 PM IST",
+      "channel": "@theloopvid"
+    },
+    {
+      "id": "heal_by_words",
+      "cluster_num": 13,
+      "cluster_title": "Heal By Words ✨ (Emotional Loops & Micro Lore)",
+      "title": "Heal By Words ✨ | 6-Second Emotional Loops",
+      "category": "the_loop",
+      "video_count": "5 Videos Live / 50 Scheduled",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
+      "hashtags": "#HealByWords #TheLoop #Shorts #Quotes #Heartbreak #SelfHealing",
+      "description": "Emotional kinetic micro-loops • Real Spill • Healing Words • Daily @ 9:00 PM IST on @theloopvid.",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@theloopvid"
+    },
+    {
+      "id": "mindful_palace_main",
+      "category": "Mindful Palace",
+      "cluster_num": 1,
+      "cluster_title": "Mindful Palace",
+      "episodes_range": "Ep 01–50",
+      "video_count": 50,
+      "title": "Mindful Palace 🏛️ | High-Stakes Mindset Comparisons",
+      "description": "High-contrast 2-lane mindset comparisons, discipline vs. closure loops, and daily mental resets. New Shorts daily at 9:00 PM IST on @MindfulPalace.",
+      "hashtags": "#MindfulPalace #Mindset #Discipline #Shorts",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
+      "channel": "@MindfulPalace",
+      "schedule": "Daily @ 9:00 PM IST"
+    },
+    {
+      "id": "karma_court",
+      "category": "karma_court",
+      "cluster_num": 101,
+      "cluster_title": "Karma Court / Comic Tales (Series 02)",
+      "episodes_range": "Cases 01–50",
+      "video_count": "1 Video Live (Case 11)",
+      "title": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
+      "description": "நம்ம ஊர் தெருக்களில் நடக்கும் அநியாயங்களுக்கு உடனடி தீர்ப்பு! தவறு செய்பவர்களை கர்மா எப்படி வச்சு செய்யுதுன்னு பாருங்க. (Instant karma & civic satire loops from Namma Ooru.)\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #TamilComedy #TamilSatire #ChennaiLife Daily @ 9:00 PM IST on @நம்மஊருடிராமா.",
+      "hashtags": "#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #TamilComedy #TamilSatire #ChennaiLife",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@நம்மஊருடிராமா"
+    },
+    {
+      "id": "tech_radar",
+      "category": "tech_radar",
+      "cluster_num": 99,
+      "cluster_title": "Sarav × AI Tech Radar (Daily AI Trends)",
+      "episodes_range": "Trends 01–06+",
+      "video_count": "3 Videos Live",
+      "title": "Tech Radar | AI Tools, Coding Agents & Enterprise Workflows",
+      "description": "Daily breaking AI tools, open-source utilities, developer setups, and architecture blueprints by Enterprise AI Architect Sarav (@iamsaravofficial). Covering Claude Code, Google Antigravity, 9Router rate-limit failovers, Gemini 4 Carbon + Hydrogen, and zero-cost AI stacks.\n\n#shorts #ai #coding #developer #techradar #saravxai #claudecode #antigravity Daily @ 9:00 PM IST on @iamsaravofficial.",
+      "hashtags": "#shorts #ai #coding #developer #techradar #saravxai #claudecode #antigravity",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLHN3aMEl-g28",
+      "schedule": "Daily @ 9:00 PM IST",
+      "channel": "@iamsaravofficial"
     },
     {
       "id": "motivation_tales",
@@ -12295,20 +12866,11 @@ window.PUBLISHING_CATALOG = {
       "episodes_range": "Ep 001–10+",
       "video_count": "10 Videos Ready",
       "title": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
-      "description": "Profound human life lessons, atomic habits, and mindset shifts animated in minimalist looping line-art. ⚡\n\nEvery episode of Motivation Tales delivers an actionable psychological truth designed to break mental friction — discipline over fleeting motivation, persistence before breakthroughs, overcoming past regret, mastering temper, and running your own race.\n\n🕒 DAILY DROP: Every night at 10:30 PM IST (Bedtime Mindset Reset)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🎯 FORMAT: 20.00s Minimalist Vector Line-Art Loops\n\n───────────────\n📚 CORE THEMES & CLUSTERS:\n• Discipline & Daily Habits (1% Staircase, 5 AM Storm, Discipline vs Obsession)\n• Persistence & Unbroken Focus (Gold Mine Paradox, The Solitary Grind, The Runner's Reset)\n• Mindset, Peace & Silent Growth (Absorbing the Fire, Dropping Old Baggage, The Bamboo Seed)\n\n───────────────\n🔔 SUBSCRIBE to @theloopvid and save this playlist for your daily 10:30 PM mental reset!\n🌐 Interactive Command Deck: https://nalkudilstudio.github.io/nalkudil-social-studio/\n\n#Shorts #Motivation #Discipline #Mindset #SelfImprovement #TheLoop #AtomicHabits #LifeLessons",
+      "description": "Profound human life lessons, atomic habits, and mindset shifts animated in minimalist looping line-art. ⚡\n\nEvery episode of Motivation Tales delivers an actionable psychological truth designed to break mental friction — discipline over fleeting motivation, persistence before breakthroughs, overcoming past regret, mastering temper, and running your own race.\n\n🕒 DAILY DROP: Every night at 10:30 PM IST (Bedtime Mindset Reset)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🎯 FORMAT: 20.00s Minimalist Vector Line-Art Loops\n\n───────────────\n📚 CORE THEMES & CLUSTERS:\n• Discipline & Daily Habits (1% Staircase, 5 AM Storm, Discipline vs Obsession)\n• Persistence & Unbroken Focus (Gold Mine Paradox, The Solitary Grind, The Runner's Reset)\n• Mindset, Peace & Silent Growth (Absorbing the Fire, Dropping Old Baggage, The Bamboo Seed)\n\n───────────────\n🔔 SUBSCRIBE to @theloopvid and save this playlist for your daily 10:30 PM mental reset!\n🌐 Interactive Command Deck: https://nalkudilstudio.github.io/nalkudil-social-studio/\n\n#Shorts #Motivation #Discipline #Mindset #SelfImprovement #TheLoop #AtomicHabits #LifeLessons 9:00 PM IST on @theloopvid.",
       "hashtags": "#Shorts #Motivation #Discipline #Mindset #SelfImprovement #TheLoop #AtomicHabits #LifeLessons",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4"
-    },
-    {
-      "id": "heal_by_words",
-      "cluster_num": 13,
-      "cluster_title": "Heal By Words ✨ (Emotional Loops & Micro Lore)",
-      "title": "Heal By Words ✨ | 2-Second Emotional Trauma Loops",
-      "category": "the_loop",
-      "video_count": "5 Videos Live / 50 Scheduled",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
-      "hashtags": "#HealByWords #TheLoop #Shorts #Quotes #Heartbreak #SelfHealing",
-      "description": "2-Second Emotional Loops • Real Spill • Healing Words • Micro Lore.\n\nSubscribe to @TheLoopVid for daily reflections and stories."
+      "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
+      "schedule": "9:00 PM IST",
+      "channel": "@theloopvid"
     }
   ],
   "motivation_tales": [
@@ -12333,7 +12895,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/-40OryoM7Cc",
       "target_drop": "PUBLISHED ✅",
       "views": 2000,
-      "view_count": 2000
+      "view_count": 2000,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 2,
@@ -12346,7 +12911,7 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_004_one_percent_staircase_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_004.jpg",
       "title": "The 1% Staircase (The Shortcut Illusion) ⚡ Motivation Tales - Ep 2 #Shorts",
-      "description": "\"Shortcuts lead to crashes. 1% daily progress builds an unbreakable ladder.\"\n\n🧱 THE SHORTCUT TRAP:\n- Shortcut Guy: Tries to jump to the summit in one giant leap, slips and crashes repeatedly.\n- 1% Builder: Lays one solid brick every single day, calmly walks up to the summit.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 10:30 PM IST (Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 10:30 PM mindset resets!\n\n#Shorts #AtomicHabits #DailyProgress #Consistency #Shortcuts #TheLoop #SelfImprovement #MotivationalTales #TheLoopVid #DisciplineVsMotivation #Obsession #MindsetShift #SelfImprovement #Consistency #Day1ToDay365",
+      "description": "\"Shortcuts lead to crashes. 1% daily progress builds an unbreakable ladder.\"\n\n🧱 THE SHORTCUT TRAP:\n- Shortcut Guy: Tries to jump to the summit in one giant leap, slips and crashes repeatedly.\n- 1% Builder: Lays one solid brick every single day, calmly walks up to the summit.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #AtomicHabits #DailyProgress #Consistency #Shortcuts #TheLoop #SelfImprovement #MotivationalTales #TheLoopVid #DisciplineVsMotivation #Obsession #MindsetShift #SelfImprovement #Consistency #Day1ToDay365",
       "tags": "shorts, atomic habits, daily progress, consistency, 1 percent better, shortcuts, the loop, theloopvid, self improvement",
       "pinned_comment": "👇 1% better every day beats 100% once a month. Agree? Drop a '💯'!\n\nSubscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
@@ -12356,7 +12921,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/mOfrrLaPrnw",
       "target_drop": "PUBLISHED ✅",
       "views": 69,
-      "view_count": 69
+      "view_count": 69,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 3,
@@ -12369,7 +12937,7 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_003_yesterdays_fall_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_003.jpg",
       "title": "Yesterday's Fall (The Runner's Reset) ⚡Motivation Tales - Ep 3 #Shorts",
-      "description": "\"Don't let yesterday's fall spoil today's race. Today is a fresh track.\"\n\n🏃 THE RUNNER'S RESET:\n- Yesterday: Stumbled on the hurdle, crashed hard on the track, felt defeated.\n- Today: Stepped back on the track, ignored past fear, cleared the hurdle cleanly and crossed the finish line!\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 10:30 PM IST (Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 10:30 PM mindset resets!\n\n#Shorts #Resilience #RunnersMindset #FreshStart #OvercomingFailure #TheLoop #Mindset",
+      "description": "\"Don't let yesterday's fall spoil today's race. Today is a fresh track.\"\n\n🏃 THE RUNNER'S RESET:\n- Yesterday: Stumbled on the hurdle, crashed hard on the track, felt defeated.\n- Today: Stepped back on the track, ignored past fear, cleared the hurdle cleanly and crossed the finish line!\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Resilience #RunnersMindset #FreshStart #OvercomingFailure #TheLoop #Mindset",
       "tags": "shorts, resilience, runner mindset, fresh start, overcoming failure, the loop, theloopvid, daily motivation, athletic mindset",
       "pinned_comment": "👇 Yesterday is dead. What hurdle are you clearing today? Tell us in the comments! ⚡👟\n\nSubscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
@@ -12379,7 +12947,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/1ViVXJqPYP8",
       "target_drop": "PUBLISHED ✅",
       "views": 97,
-      "view_count": 97
+      "view_count": 97,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 4,
@@ -12392,9 +12963,9 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_005_comparison_trap_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_005.jpg",
       "title": "The Comparison Trap (Stay in Your Lane) ⚡Motivation Tales - Ep 4 #Shorts",
-      "description": "\"Looking at their lane makes you lose your footing. Run your own race.\"\n\n👀 STAY IN YOUR LANE:\n- Comparison Runner: Constantly looking sideways at others, loses balance and tumbles.\n- Focused Runner: Laser eyes locked straight on the finish tape, crosses smoothly and wins.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 10:30 PM IST (Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 10:30 PM mindset resets!\n\n#Shorts #ComparisonTrap #Focus #StayInYourLane #SelfDiscipline #TheLoop #Mindset",
+      "description": "\"Looking at their lane makes you lose your footing. Run your own race.\"\n\n👀 STAY IN YOUR LANE:\n- Comparison Runner: Constantly looking sideways at others, loses balance and tumbles.\n- Focused Runner: Laser eyes locked straight on the finish tape, crosses smoothly and wins.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #ComparisonTrap #Focus #StayInYourLane #SelfDiscipline #TheLoop #Mindset",
       "tags": "shorts, comparison trap, focus, stay in your lane, self discipline, personal growth, the loop, theloopvid",
-      "pinned_comment": "👇 Comparison is the thief of joy. Keep your eyes on your own tape! 🏃‍♂️💨\n\nSubscribe to @theloopvid — Ep 6 drops tomorrow at 10:30 PM IST! 🚀",
+      "pinned_comment": "👇 Comparison is the thief of joy. Keep your eyes on your own tape! 🏃‍♂️💨\n\nSubscribe to @theloopvid — Ep 6 drops tomorrow at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
@@ -12402,7 +12973,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/mbUi5q7vE-w",
       "target_drop": "PUBLISHED ✅",
       "views": 86,
-      "view_count": 86
+      "view_count": 86,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 5,
@@ -12415,7 +12989,7 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_012_boss_vs_leader_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_012.jpg",
       "title": "Boss vs Leader (True Influence) ⚡ Motivation Tales - Ep 5 #Shorts",
-      "description": "\"A boss says 'GO'. A leader says 'LET'S GO'.\"\n\n⚡ THE BOULDER TEST:\n- The Boss sits on top, demands speed, team collapses.\n- The Leader grabs the rope in front, pulls first, team surges.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 10:30 PM IST (Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 10:30 PM mindset resets!\n\n#Shorts #Motivation #Leadership #BossVsLeader #Management #Culture #TheLoop #Inspiration",
+      "description": "\"A boss says 'GO'. A leader says 'LET'S GO'.\"\n\n⚡ THE BOULDER TEST:\n- The Boss sits on top, demands speed, team collapses.\n- The Leader grabs the rope in front, pulls first, team surges.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Motivation #Leadership #BossVsLeader #Management #Culture #TheLoop #Inspiration",
       "tags": "shorts, motivation, boss vs leader, leadership, management, team building, inspiring, workplace culture, the loop, theloopvid, daily motivation",
       "pinned_comment": "👇 Have you worked with a Boss or a Leader? Drop your experience below! 🪨💬",
       "status": "PUBLISHED",
@@ -12426,7 +13000,10 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "Sf5kdXR4lJw",
       "views": 440,
-      "view_count": 440
+      "view_count": 440,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 6,
@@ -12439,7 +13016,7 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_013_confidence_vs_ego_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_013.jpg",
       "title": "The Carrot Paradox (Ego vs Confidence) 🥕 Motivation Tales - Ep 6 #Shorts",
-      "description": "\"Ego shouts to prove it exists. Confidence is silent because it has depth.\"\n\n⚡ THE CARROT PARADOX:\n- Massive leaves on the surface hide a tiny, weak root.\n- Tiny humble leaves on the surface hide a massive, nourishing gold root underground.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 10:30 PM IST (Bedtime Mindset Reset)\n───────────────\n\n#Shorts #Motivation #Confidence #Ego #QuietStrength #Mindset #SelfImprovement #TheLoop",
+      "description": "\"Ego shouts to prove it exists. Confidence is silent because it has depth.\"\n\n⚡ THE CARROT PARADOX:\n- Massive leaves on the surface hide a tiny, weak root.\n- Tiny humble leaves on the surface hide a massive, nourishing gold root underground.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\n#Shorts #Motivation #Confidence #Ego #QuietStrength #Mindset #SelfImprovement #TheLoop",
       "tags": "shorts, motivation, ego, confidence, humility, the carrot paradox, stoicism, self discipline, the loop, theloopvid",
       "pinned_comment": "👇 True depth never needs a megaphone. Agree or disagree? 🥕💬",
       "status": "PUBLISHED",
@@ -12450,7 +13027,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "XHig8whUUWU",
       "youtube_url": "https://youtube.com/shorts/XHig8whUUWU",
       "views": 369,
-      "view_count": 369
+      "view_count": 369,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 7,
@@ -12463,7 +13043,7 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_014_perfectionist_vs_action_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_014.jpg",
       "title": "Perfectionist vs Action Taker (The Wall) 🧱  Motivation Tales - Ep 7 #Shorts",
-      "description": "\"Done is better than perfect. Perfectionism is just fear in disguise.\"\n\n⚡ THE BRICKLAYER TEST:\n- Person A measures, polishes, and overthinks a single brick for 10 years.\n- Person B lays a brick every morning — and builds a castle.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:30 PM IST (Bedtime Mindset Reset)\n───────────────\n\n#Shorts #Motivation #ActionTaker #Overthinking #Perfectionism #Productivity #TheLoop",
+      "description": "\"Done is better than perfect. Perfectionism is just fear in disguise.\"\n\n⚡ THE BRICKLAYER TEST:\n- Person A measures, polishes, and overthinks a single brick for 10 years.\n- Person B lays a brick every morning — and builds a castle.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\n#Shorts #Motivation #ActionTaker #Overthinking #Perfectionism #Productivity #TheLoop",
       "tags": "shorts, motivation, perfectionism, overthinking, action taker, execution, discipline, build daily, the loop, theloopvid",
       "pinned_comment": "👇 Stop measuring. Lay your first brick today. What are you starting? 🧱💬",
       "status": "PUBLISHED",
@@ -12474,7 +13054,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "HvPMWePUfBs",
       "youtube_url": "https://youtube.com/shorts/HvPMWePUfBs",
       "views": 58,
-      "view_count": 58
+      "view_count": 58,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 8,
@@ -12489,7 +13072,7 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_024_doer_vs_overthinker_stone_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_024.jpg",
       "title": "The Same Boulder: Doer vs Overthinker ⚡ Motivation Tales - Ep 8 #Shorts",
-      "description": "\"The overthinker planned the journey. The doer already arrived.\"\n\n⚡ THE CORE LESSON:\nDoer pushes stone daily (Day 78: stone rolls smoothly). Overthinker calculates slope and friction (stone moved 0 cm).\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:30 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:30 PM mindset resets!\n\n#Shorts #Motivation #Discipline #Obsession #Mindset #SelfImprovement #TheLoop",
+      "description": "\"The overthinker planned the journey. The doer already arrived.\"\n\n⚡ THE CORE LESSON:\nDoer pushes stone daily (Day 78: stone rolls smoothly). Overthinker calculates slope and friction (stone moved 0 cm).\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Motivation #Discipline #Obsession #Mindset #SelfImprovement #TheLoop",
       "tags": "shorts, overthinker vs doer, action taker, stop procrastinating, execution, daily habits, the loop",
       "pinned_comment": "👇 Comment below: What spoke to you the most in today's lesson? ⚡💬\n\nSubscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
@@ -12498,7 +13081,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "XdfbENkm5E0",
       "youtube_url": "https://youtube.com/shorts/XdfbENkm5E0",
       "views": 763,
-      "view_count": 763
+      "view_count": 763,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 9,
@@ -12513,16 +13099,19 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_021_365_day_pullup_arena_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_021.jpg",
       "title": "The 365-Day Pull-Up Arena ⚡Motivation Tales - Ep 9 #Shorts",
-      "description": "\"Pick your winner in 2 seconds. Motivation quits early. Obsession destroys human limits.\"\n\n⚡ THE CORE LESSON:\n4 neon figures on one bar: Motivation quits at rep 8, Talent at 25, Discipline hits 100, Obsession powers past 45,000 reps.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:30 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:30 PM mindset resets!\n\n#Shorts #Motivation #Discipline #Obsession #Mindset #SelfImprovement #TheLoop",
+      "description": "\"Pick your winner in 2 seconds. Motivation quits early. Obsession destroys human limits.\"\n\n⚡ THE CORE LESSON:\n4 neon figures on one bar: Motivation quits at rep 8, Talent at 25, Discipline hits 100, Obsession powers past 45,000 reps.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Motivation #Discipline #Obsession #Mindset #SelfImprovement #TheLoop",
       "tags": "shorts, pull up challenge, motivation vs discipline, obsession, 365 days, mindset, gym motivation, the loop",
-      "pinned_comment": "👇 Comment below: What spoke to you the most in today's lesson? ⚡💬\n\nSubscribe to @theloopvid — Next at 9:30 PM IST! 🚀",
+      "pinned_comment": "👇 Comment below: What spoke to you the most in today's lesson? ⚡💬\n\nSubscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "N7OCv7zCVko",
       "youtube_url": "https://youtube.com/shorts/N7OCv7zCVko",
       "views": 1000,
-      "view_count": 1000
+      "view_count": 1000,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 10,
@@ -12539,7 +13128,7 @@ window.PUBLISHING_CATALOG = {
       "title": "Seven Sins Stand In Your Way ⚡Motivation Tales - Ep 10 #Shorts #motivation",
       "description": "\"Conquer them, or they will conquer you.\"\n\n⚡ THE CORE LESSON:\nWhite stick figure walks into gauntlet: Pride, Sloth, Wrath, Greed, Envy, Gluttony, Lust. Walks straight through; they dissolve into dust.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Motivation #Discipline #Obsession #Mindset #SelfImprovement #TheLoop",
       "tags": "shorts, seven sins, conquer yourself, self mastery, stoic armor, mental warrior, the loop",
-      "pinned_comment": "👇 Comment below: What spoke to you the most in today's lesson? ⚡💬\n\nSubscribe to @theloopvid — Next at 9:30 PM IST! 🚀",
+      "pinned_comment": "👇 Comment below: What spoke to you the most in today's lesson? ⚡💬\n\nSubscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
@@ -12547,7 +13136,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "-cDPsLYZoEw",
       "youtube_url": "https://youtube.com/shorts/-cDPsLYZoEw",
       "views": 600,
-      "view_count": 600
+      "view_count": 600,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 11,
@@ -12562,9 +13154,9 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "motivation_tales_042_mountain_blizzard_master.mp4",
       "cover_url": "assets/motivations/cover_motivation_042.jpg",
       "title": "The Mountain Blizzard: Who Reaches The Peak? ⚡ Motivation Tales - Ep 10 #Shorts #Motivation",
-      "description": "\"Motivation starts in sunshine. Obsession survives the blizzard.\"\n\n⚡ THE BLIZZARD TEST:\n4 men faced the storm. One stayed in the tent. One froze early. One marched steady. One crawled through whiteout on sheer spite.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:30 PM mindset resets!\n\n#Shorts #Motivation #Storm #Persistence #Discipline #Mindset #TheLoop",
+      "description": "\"Motivation starts in sunshine. Obsession survives the blizzard.\"\n\n⚡ THE BLIZZARD TEST:\n4 men faced the storm. One stayed in the tent. One froze early. One marched steady. One crawled through whiteout on sheer spite.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Mon-Fri Bedtime Mindset Reset)\n───────────────\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM mindset resets!\n\n#Shorts #Motivation #Storm #Persistence #Discipline #Mindset #TheLoop",
       "tags": "shorts, mountain blizzard, perseverance, discipline, grit, unstoppable, the loop",
-      "pinned_comment": "When the storm hits your life, what moves you? 👇\n\n🔔 Subscribe to @theloopvid — Next at 9:30 PM IST! 🚀",
+      "pinned_comment": "When the storm hits your life, what moves you? 👇\n\n🔔 Subscribe to @theloopvid — Next at 9:00 PM IST! 🚀",
       "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
@@ -12572,7 +13164,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "yRoKKOiiCdo",
       "youtube_url": "https://youtube.com/shorts/yRoKKOiiCdo",
       "views": 362,
-      "view_count": 362
+      "view_count": 362,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 12,
@@ -12587,7 +13182,7 @@ window.PUBLISHING_CATALOG = {
       "title": "Work Hard vs Work Smart (The Leverage Trap) ⚡ Motivation Tales #Shorts #TheLoop",
       "description": "\"Effort without leverage is just exhaustion. Build systems, don't just sweat.\"\n\n⚡ SWEAT VS SYSTEM:\n- Person A: Throws spear 100 times, catches 1 fish, exhausted.\n- Person B: Sets up a woven net system, catches 24 fish while resting.\n\n───────────────\n⚡ SERIES: Motivation Tales (Minimalist Animated Life Lessons)\n🔁 CHANNEL: The Loop Vid (@theloopvid)\n🕒 DAILY DROP: 9:00 PM IST (Bedtime Mindset Reset)\n───────────────\n\nDaily micro-habits and profound life lessons animated in minimalist looping line-art.\n\n🔔 SUBSCRIBE to @theloopvid for daily 9:00 PM IST mindset resets!\n\n#Shorts #Motivation #WorkSmart #Leverage #Systems #Productivity #TheLoop #Mindset",
       "tags": "shorts, motivation, work smart, work hard, productivity, leverage, systems, business mindset, self improvement, the loop, theloopvid, daily motivation",
-      "pinned_comment": "👇 Are you throwing spears or building nets right now? ⚡💬\n\nSubscribe to @theloopvid for daily 10:30 PM lessons! 🚀",
+      "pinned_comment": "👇 Are you throwing spears or building nets right now? ⚡💬\n\nSubscribe to @theloopvid for daily 9:00 PM lessons! 🚀",
       "status": "PUBLISHED",
       "playlist_name": "Motivation Tales ⚡ (Minimalist Animated Life Lessons)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
@@ -12596,7 +13191,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "WdrtKbAg5D0",
       "youtube_url": "https://youtube.com/shorts/WdrtKbAg5D0",
       "views": 338,
-      "view_count": 338
+      "view_count": 338,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 13,
@@ -12704,7 +13302,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "UwWJqcyxwe0",
       "youtube_url": "https://youtube.com/shorts/UwWJqcyxwe0",
       "views": 101,
-      "view_count": 101
+      "view_count": 101,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 18,
@@ -13420,7 +14021,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
       "views": 227,
-      "view_count": 227
+      "view_count": 227,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 52,
@@ -13553,7 +14157,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/mXsckNTK34w",
       "target_drop": "PUBLISHED ✅",
       "views": 111,
-      "view_count": 111
+      "view_count": 111,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 1,
@@ -13579,7 +14186,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 3,
@@ -13605,7 +14212,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 4,
@@ -13631,7 +14238,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 5,
@@ -13657,7 +14264,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 6,
@@ -13683,7 +14290,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 7,
@@ -13714,7 +14321,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/FQL_GLcJmRM",
       "views": 161,
       "view_count": 161,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 8,
@@ -13745,7 +14355,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/GY4WF81IPrw",
       "views": 501,
       "view_count": 501,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 9,
@@ -13776,7 +14389,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/Q3hiWJmB0hs",
       "views": 112,
       "view_count": 112,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 10,
@@ -13836,7 +14452,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/X5nJsrCaQHY",
       "target_drop": "PUBLISHED ✅",
       "views": 43,
-      "view_count": 43
+      "view_count": 43,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 12,
@@ -13862,7 +14481,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 13,
@@ -13888,7 +14507,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 14,
@@ -13914,7 +14533,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 15,
@@ -13940,7 +14559,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 16,
@@ -13966,7 +14585,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 17,
@@ -13992,7 +14611,7 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY"
+      "status": "READY 🚀"
     },
     {
       "episode": 18,
@@ -14018,8 +14637,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 18 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 18 21:00 IST"
     },
     {
       "episode": 19,
@@ -14045,8 +14664,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 19 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 19 21:00 IST"
     },
     {
       "episode": 20,
@@ -14072,8 +14691,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 20 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 20 21:00 IST"
     },
     {
       "episode": 21,
@@ -14099,8 +14718,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 21 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 21 21:00 IST"
     },
     {
       "episode": 22,
@@ -14126,8 +14745,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 22 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 22 21:00 IST"
     },
     {
       "episode": 23,
@@ -14153,8 +14772,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 23 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 23 21:00 IST"
     },
     {
       "episode": 24,
@@ -14180,8 +14799,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 24 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 24 21:00 IST"
     },
     {
       "episode": 25,
@@ -14207,8 +14826,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 25 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 25 21:00 IST"
     },
     {
       "episode": 26,
@@ -14234,8 +14853,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 26 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 26 21:00 IST"
     },
     {
       "episode": 27,
@@ -14261,8 +14880,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 27 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 27 21:00 IST"
     },
     {
       "episode": 28,
@@ -14288,8 +14907,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 28 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 28 21:00 IST"
     },
     {
       "episode": 29,
@@ -14315,8 +14934,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 29 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 29 21:00 IST"
     },
     {
       "episode": 30,
@@ -14342,8 +14961,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 30 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 30 21:00 IST"
     },
     {
       "episode": 31,
@@ -14369,8 +14988,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 31 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 31 21:00 IST"
     },
     {
       "episode": 32,
@@ -14396,8 +15015,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 32 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 32 21:00 IST"
     },
     {
       "episode": 33,
@@ -14423,8 +15042,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 33 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 33 21:00 IST"
     },
     {
       "episode": 34,
@@ -14450,8 +15069,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 34 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 34 21:00 IST"
     },
     {
       "episode": 35,
@@ -14477,8 +15096,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 35 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 35 21:00 IST"
     },
     {
       "episode": 36,
@@ -14504,8 +15123,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 36 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 36 21:00 IST"
     },
     {
       "episode": 37,
@@ -14531,8 +15150,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 37 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 37 21:00 IST"
     },
     {
       "episode": 38,
@@ -14558,8 +15177,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 38 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 38 21:00 IST"
     },
     {
       "episode": 39,
@@ -14585,8 +15204,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 39 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 39 21:00 IST"
     },
     {
       "episode": 40,
@@ -14612,8 +15231,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 40 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 40 21:00 IST"
     },
     {
       "episode": 41,
@@ -14639,8 +15258,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 41 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 41 21:00 IST"
     },
     {
       "episode": 42,
@@ -14666,8 +15285,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 42 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 42 21:00 IST"
     },
     {
       "episode": 43,
@@ -14693,8 +15312,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 43 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 43 21:00 IST"
     },
     {
       "episode": 44,
@@ -14720,8 +15339,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 44 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 44 21:00 IST"
     },
     {
       "episode": 45,
@@ -14747,8 +15366,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 45 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 45 21:00 IST"
     },
     {
       "episode": 46,
@@ -14774,8 +15393,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 46 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 46 21:00 IST"
     },
     {
       "episode": 47,
@@ -14801,8 +15420,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 47 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 47 21:00 IST"
     },
     {
       "episode": 48,
@@ -14828,8 +15447,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 48 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 48 21:00 IST"
     },
     {
       "episode": 49,
@@ -14855,8 +15474,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 49 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 49 21:00 IST"
     },
     {
       "episode": 50,
@@ -14882,8 +15501,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY",
-      "target_drop": "Day 50 21:30 IST"
+      "status": "READY 🚀",
+      "target_drop": "Day 50 21:00 IST"
     }
   ],
   "studio_apps": [
@@ -15144,7 +15763,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 1,
       "day": "Ep 1",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Discipline vs Closure",
       "theme": "Unspoken Truths & Heartbreak",
       "emotion": "sad",
@@ -15181,12 +15800,15 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/E-hsoL3-A28",
       "views": 1200,
       "view_count": 1200,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 2,
       "day": "Ep 2",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Loyalty vs Self-Respect",
       "theme": "Betrayal & Growth",
       "emotion": "sad",
@@ -15218,12 +15840,15 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "BUVnOTBJ77o",
       "youtube_url": "https://youtube.com/shorts/BUVnOTBJ77o",
       "views": 1200,
-      "view_count": 1200
+      "view_count": 1200,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 3,
       "day": "Ep 3",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Overthinking vs Action",
       "theme": "Overthinking & Momentum",
       "emotion": "motivational",
@@ -15260,12 +15885,15 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "9ZnDW-VUaYw",
       "youtube_url": "https://youtube.com/shorts/9ZnDW-VUaYw",
       "views": 1000,
-      "view_count": 1000
+      "view_count": 1000,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 4,
       "day": "Ep 4",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Applause vs Silence",
       "theme": "Resilience & Silent Battles",
       "emotion": "empowering",
@@ -15302,12 +15930,15 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "-WOxbA1kmBM",
       "youtube_url": "https://youtube.com/shorts/-WOxbA1kmBM",
       "views": 1000,
-      "view_count": 1000
+      "view_count": 1000,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 5,
       "day": "Ep 5",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Priority vs Motivation",
       "theme": "Focus & Priority",
       "emotion": "clarity",
@@ -15348,7 +15979,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 6,
       "day": "Ep 6",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Darkness vs Spotlight",
       "theme": "Silent Discipline",
       "emotion": "resilience",
@@ -15389,7 +16020,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 7,
       "day": "Ep 7",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Waiting vs Walking",
       "theme": "Overcoming Confusion",
       "emotion": "clarity",
@@ -15425,7 +16056,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 8,
       "day": "Ep 8",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Falling vs Rising",
       "theme": "Rebounding",
       "emotion": "determination",
@@ -15466,7 +16097,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 9,
       "day": "Ep 9",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Noise vs Roots",
       "theme": "Inner Peace",
       "emotion": "calmness",
@@ -15502,7 +16133,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 10,
       "day": "Ep 10",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Flaws vs Mastery",
       "theme": "Self-Worth",
       "emotion": "hope",
@@ -15543,7 +16174,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 11,
       "day": "Ep 11",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Their Weight vs Yours",
       "theme": "Releasing Burdens",
       "emotion": "relief",
@@ -15563,8 +16194,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15572,7 +16203,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 12,
       "day": "Ep 12",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Doubt vs Fire",
       "theme": "Daily Grind",
       "emotion": "focus",
@@ -15592,8 +16223,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15601,7 +16232,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 13,
       "day": "Ep 13",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Habit vs Choice",
       "theme": "Pattern Interruption",
       "emotion": "courage",
@@ -15621,8 +16252,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15630,7 +16261,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 14,
       "day": "Ep 14",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Crowd vs Solitude",
       "theme": "Solitude in Purpose",
       "emotion": "endurance",
@@ -15650,8 +16281,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15659,7 +16290,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 15,
       "day": "Ep 15",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Cracks vs Gold",
       "theme": "Tenacity",
       "emotion": "strength",
@@ -15679,8 +16310,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15688,7 +16319,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 16,
       "day": "Ep 16",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Ruins vs One Brick",
       "theme": "Rebuilding",
       "emotion": "humility",
@@ -15708,8 +16339,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15717,7 +16348,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 17,
       "day": "Ep 17",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Fear vs Flight",
       "theme": "Overcoming Fear",
       "emotion": "vulnerability",
@@ -15737,8 +16368,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15746,7 +16377,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 18,
       "day": "Ep 18",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Speed vs Roots",
       "theme": "Patience",
       "emotion": "grounded",
@@ -15766,8 +16397,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15775,7 +16406,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 19,
       "day": "Ep 19",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Explaining vs Protecting",
       "theme": "Boundaries",
       "emotion": "self-protection",
@@ -15795,8 +16426,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15804,7 +16435,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 20,
       "day": "Ep 20",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Quitting vs Striding",
       "theme": "Mid-Journey Exhaustion",
       "emotion": "weariness",
@@ -15824,8 +16455,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15833,7 +16464,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 21,
       "day": "Ep 21",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Regret vs Reset",
       "theme": "Redemption",
       "emotion": "hope",
@@ -15853,8 +16484,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15862,7 +16493,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 22,
       "day": "Ep 22",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Reps vs Hype",
       "theme": "Consistency",
       "emotion": "discipline",
@@ -15882,8 +16513,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15891,7 +16522,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 23,
       "day": "Ep 23",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Doubt vs Focus",
       "theme": "Mental Fortitude",
       "emotion": "defiance",
@@ -15911,8 +16542,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15920,7 +16551,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 24,
       "day": "Ep 24",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Judgment vs Value",
       "theme": "Healing",
       "emotion": "wisdom",
@@ -15940,8 +16571,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15949,7 +16580,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 25,
       "day": "Ep 25",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Panic vs Breath",
       "theme": "Grounding",
       "emotion": "mindfulness",
@@ -15969,8 +16600,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -15978,7 +16609,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 26,
       "day": "Ep 26",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Shortcut vs Standard",
       "theme": "Excellence",
       "emotion": "ambition",
@@ -15998,8 +16629,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16007,7 +16638,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 27,
       "day": "Ep 27",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Bottled vs Released",
       "theme": "Emotional Strength",
       "emotion": "release",
@@ -16027,8 +16658,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16036,7 +16667,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 28,
       "day": "Ep 28",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Odds vs Obsession",
       "theme": "Underdog Spirit",
       "emotion": "fire",
@@ -16056,8 +16687,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16065,7 +16696,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 29,
       "day": "Ep 29",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Fast vs Deep",
       "theme": "Deliberate Action",
       "emotion": "patience",
@@ -16085,8 +16716,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16094,7 +16725,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 30,
       "day": "Ep 30",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Ashes vs Wings",
       "theme": "Transformation",
       "emotion": "renewal",
@@ -16114,8 +16745,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16123,7 +16754,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 31,
       "day": "Ep 31",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Image vs Integrity",
       "theme": "Integrity",
       "emotion": "conviction",
@@ -16143,8 +16774,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16152,7 +16783,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 32,
       "day": "Ep 32",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Harbor vs Horizon",
       "theme": "New Chapters",
       "emotion": "adventure",
@@ -16172,8 +16803,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16181,7 +16812,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 33,
       "day": "Ep 33",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Guilt vs Grace",
       "theme": "Self-Forgiveness",
       "emotion": "grace",
@@ -16201,8 +16832,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16210,7 +16841,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 34,
       "day": "Ep 34",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Excuses vs Truth",
       "theme": "Honesty",
       "emotion": "clarity",
@@ -16230,8 +16861,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16239,7 +16870,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 35,
       "day": "Ep 35",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Tally vs Kindness",
       "theme": "Karma & Kindness",
       "emotion": "warmth",
@@ -16259,8 +16890,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16268,7 +16899,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 36,
       "day": "Ep 36",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Arguing vs Executing",
       "theme": "Focus",
       "emotion": "grit",
@@ -16288,8 +16919,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16297,7 +16928,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 37,
       "day": "Ep 37",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Comfort vs Friction",
       "theme": "Pain as Growth",
       "emotion": "endurance",
@@ -16317,8 +16948,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16326,7 +16957,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 38,
       "day": "Ep 38",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Maybe vs All-In",
       "theme": "Decisiveness",
       "emotion": "resolve",
@@ -16346,8 +16977,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16355,7 +16986,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 39,
       "day": "Ep 39",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Fear vs Leadership",
       "theme": "Leadership",
       "emotion": "inspiration",
@@ -16375,8 +17006,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16384,7 +17015,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 40,
       "day": "Ep 40",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "More vs Enough",
       "theme": "Gratitude",
       "emotion": "serenity",
@@ -16404,8 +17035,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16413,7 +17044,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 41,
       "day": "Ep 41",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Critic vs Mercy",
       "theme": "Self-Compassion",
       "emotion": "mercy",
@@ -16433,8 +17064,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16442,7 +17073,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 42,
       "day": "Ep 42",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Zero vs One Rep",
       "theme": "Momentum",
       "emotion": "discipline",
@@ -16462,8 +17093,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16471,7 +17102,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 43,
       "day": "Ep 43",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Forcing vs Timing",
       "theme": "Faith & Surrender",
       "emotion": "hope",
@@ -16491,8 +17122,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16500,7 +17131,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 44,
       "day": "Ep 44",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Gale vs Roots",
       "theme": "Courage",
       "emotion": "defiance",
@@ -16520,8 +17151,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16529,7 +17160,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 45,
       "day": "Ep 45",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Clutter vs Focus",
       "theme": "Simplicity",
       "emotion": "focus",
@@ -16549,8 +17180,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16558,7 +17189,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 46,
       "day": "Ep 46",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Coasting vs Finishing",
       "theme": "Finishing Strong",
       "emotion": "endurance",
@@ -16578,8 +17209,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16587,7 +17218,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 47,
       "day": "Ep 47",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Distance vs Devotion",
       "theme": "Love & Devotion",
       "emotion": "affection",
@@ -16607,8 +17238,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16616,7 +17247,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 48,
       "day": "Ep 48",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Hiding vs Owning",
       "theme": "Authenticity",
       "emotion": "pride",
@@ -16636,8 +17267,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16645,7 +17276,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 49,
       "day": "Ep 49",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Climb vs Summit",
       "theme": "Quiet Triumph",
       "emotion": "gratitude",
@@ -16665,8 +17296,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null
@@ -16674,7 +17305,7 @@ window.PUBLISHING_CATALOG = {
     {
       "episode": 50,
       "day": "Ep 50",
-      "slot": "9:00 PM IST (@MindfulPalace)",
+      "slot": "21:00 IST (9:00 PM IST — @MindfulPalace)",
       "comparison_hook": "Ending vs Beginning",
       "theme": "The Endless Journey",
       "emotion": "transcendence",
@@ -16694,8 +17325,8 @@ window.PUBLISHING_CATALOG = {
       "video_filename": null,
       "cover_filename": null,
       "cover_url": "",
-      "status": "QUEUED ⏳",
-      "target_drop": "QUEUED ⏳",
+      "status": "TO BE CREATED 📝",
+      "target_drop": "TO BE CREATED 📝",
       "youtube_id": null,
       "youtube_url": null,
       "views": null

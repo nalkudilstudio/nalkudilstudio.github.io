@@ -1903,8 +1903,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 60 / 100: Responsible AI — (Day 60/100) The Framework Every Company Building AI Needs\n\nDive into today's bite-sized AI architecture breakdown! We unpack Responsible AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 60 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "IvvgtoymGrc",
       "youtube_url": "https://youtube.com/shorts/IvvgtoymGrc",
-      "views": 28,
-      "view_count": 28,
+      "views": 31,
+      "view_count": 31,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -1934,8 +1934,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 61 / 100: AI Copilots — (Day 61/100) Why Every App Is Getting an AI Sidekick\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Copilots with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 61 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "O_xItUvifmE",
       "youtube_url": "https://youtube.com/shorts/O_xItUvifmE",
-      "views": 23,
-      "view_count": 23,
+      "views": 25,
+      "view_count": 25,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -1961,8 +1961,13 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 While rapid for prototypes, no-code platforms obscure error tracing, limit custom token optimization, and create vendor lock-in for complex enterprise flows.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 63 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 62/100\n\nIn Day 62 on No Code AI, what is the architectural limitation of pure no-code AI builder tools?\n\nA) Limited state management, opaque latency tracing, and vendor tool lock-in\nB) Inability to connect to standard REST APIs or cloud database endpoints\nC) Mathematical incompatibility with transformer attention mechanisms\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 While rapid for prototypes, no-code platforms obscure error tracing, limit custom token optimization, and create vendor lock-in for complex enterprise flows.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 63 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "QUEUED",
-      "whatsapp_post": "Day 62 / 100: No Code AI — (Day 62/100) Build an AI App Without Writing Code\n\nDive into today's bite-sized AI architecture breakdown! We unpack No Code AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 62 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!"
+      "status": "PUBLISHED",
+      "whatsapp_post": "Day 62 / 100: No Code AI — (Day 62/100) Build an AI App Without Writing Code\n\nDive into today's bite-sized AI architecture breakdown! We unpack No Code AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 62 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
+      "youtube_id": "NGZPkt60CZs",
+      "youtube_url": "https://youtube.com/shorts/NGZPkt60CZs",
+      "views": 98,
+      "view_count": 98,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 63",
@@ -4438,8 +4443,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "9xdfIFzNRQM",
       "youtube_url": "https://youtube.com/shorts/9xdfIFzNRQM",
       "target_drop": "PUBLISHED ✅",
-      "views": 94,
-      "view_count": 94
+      "views": 95,
+      "view_count": 95
     },
     {
       "episode": 58,
@@ -4514,8 +4519,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "6rxP3hOiljQ",
       "youtube_url": "https://youtube.com/shorts/6rxP3hOiljQ",
       "target_drop": "PUBLISHED ✅",
-      "views": 658,
-      "view_count": 658
+      "views": 659,
+      "view_count": 659
     },
     {
       "episode": 61,
@@ -10832,9 +10837,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "eQXzI4zx2lg",
       "youtube_url": "https://youtube.com/shorts/eQXzI4zx2lg",
       "target_drop": "PUBLISHED ✅",
-      "views": 555,
+      "views": 556,
       "slug": "pavement_rider",
-      "view_count": 555
+      "view_count": 556
     },
     {
       "episode": 11,
@@ -10912,8 +10917,8 @@ window.PUBLISHING_CATALOG = {
       "slug": "signal_avathara_horn_guy",
       "youtube_id": "y0DYG2FgViM",
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
-      "views": 204,
-      "view_count": 204,
+      "views": 223,
+      "view_count": 223,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -11093,8 +11098,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/dMHjSk1qJ8w",
       "youtube_id": "dMHjSk1qJ8w",
-      "views": 212,
-      "view_count": 212
+      "views": 215,
+      "view_count": 215
     },
     {
       "episode": 13,
@@ -11145,8 +11150,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/_WHKmal6na0",
       "youtube_id": "_WHKmal6na0",
-      "views": 547,
-      "view_count": 547
+      "views": 550,
+      "view_count": 550
     },
     {
       "episode": 15,
@@ -11164,14 +11169,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_015.jpg",
       "cover_filename": "cover_comic_015.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 15,
-      "target_drop": "Sat, Dec 05 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/2C6jKPXRnPA",
       "youtube_id": "2C6jKPXRnPA",
-      "views": null
+      "views": 419,
+      "view_count": 419
     },
     {
       "episode": 16,
@@ -13410,8 +13416,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_url": "https://www.youtube.com/playlist?list=PLePHexsR8nF4",
       "youtube_id": "zbPJH-65xeQ",
       "youtube_url": "https://youtube.com/shorts/zbPJH-65xeQ",
-      "views": 226,
-      "view_count": 226
+      "views": 227,
+      "view_count": 227
     },
     {
       "episode": 52,
@@ -13765,8 +13771,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "Q3hiWJmB0hs",
       "youtube_url": "https://youtube.com/shorts/Q3hiWJmB0hs",
-      "views": 109,
-      "view_count": 109,
+      "views": 112,
+      "view_count": 112,
       "target_drop": "PUBLISHED ✅"
     },
     {
@@ -13819,10 +13825,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "youtube_id": "X5nJsrCaQHY",
       "youtube_url": "https://youtube.com/shorts/X5nJsrCaQHY",
-      "target_drop": "Sat, Dec 05 @ 9:00 PM IST"
+      "target_drop": "PUBLISHED ✅",
+      "views": 43,
+      "view_count": 43
     },
     {
       "episode": 12,
@@ -15283,11 +15291,12 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_004_applause_vs_silence_master.mp4",
       "cover_filename": "cover_mindful_palace_004.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_004.jpg",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Sat, Dec 05 @ 9:00 PM IST",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "-WOxbA1kmBM",
       "youtube_url": "https://youtube.com/shorts/-WOxbA1kmBM",
-      "views": null
+      "views": 1000,
+      "view_count": 1000
     },
     {
       "episode": 5,

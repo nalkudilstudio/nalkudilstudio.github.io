@@ -2041,9 +2041,10 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Differential privacy adds bounded mathematical noise during gradient descent, ensuring the inclusion of any individual record cannot be reverse-engineered.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 58 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 57/100\n\nIn Day 57 on AI Privacy, how does differential privacy protect individual records during training?\n\nA) Injects calibrated noise to prevent extraction of specific rows\nB) Deletes all punctuation marks and vowel characters from the training set\nC) Encrypts training data with private keys that the neural network decrypts\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Differential privacy adds bounded mathematical noise during gradient descent, ensuring the inclusion of any individual record cannot be reverse-engineered.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 58 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 57 / 100: AI Privacy — (Day 57/100) Is Your Data Training the Next AI Model?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Privacy with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 57 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
-      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 58",
@@ -2278,9 +2279,17 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Mission-critical architectures use confidence score thresholds, routing borderline or high-liability decisions to human specialists for verification.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 65 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 64/100\n\nIn Day 64 on AI Automation, how should automated workflows handle edge cases and high-risk decisions?\n\nA) Implement human-in-the-loop escalation based on model confidence\nB) Force the model to make its best guess regardless of certainty metrics\nC) Silently drop failed transactions without notifying systems administrators\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Mission-critical architectures use confidence score thresholds, routing borderline or high-liability decisions to human specialists for verification.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 65 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 64 / 100: AI Automation — (Day 64/100) AI Doing Your Repetitive Tasks While You Sleep\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Automation with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 64 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
-      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "youtube_id": "9D1DmlmasZg",
+      "youtube_url": "https://youtube.com/shorts/9D1DmlmasZg",
+      "views": 14,
+      "view_count": 14,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 65",
@@ -2305,9 +2314,15 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Support bots require deterministic knowledge grounding: answering strictly from verified policy documents and declining to speculate when answers are missing.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 66 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 65/100\n\nIn Day 65 on AI Customer Support, what prevents enterprise customer support bots from hallucinating terms?\n\nA) Strict retrieval grounding with constraints and citation verification\nB) Training the model to always answer yes to every incoming customer question\nC) Disabling tokenization and streaming raw text files directly to the user\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Support bots require deterministic knowledge grounding: answering strictly from verified policy documents and declining to speculate when answers are missing.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 66 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "SCHEDULED 📅",
       "whatsapp_post": "Day 65 / 100: AI Customer Support — (Day 65/100) Why That Chat Support Might Be AI, Not Human\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Customer Support with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 65 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
-      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)"
+      "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
+      "youtube_id": "RtqjDMg_hlk",
+      "youtube_url": "https://youtube.com/shorts/RtqjDMg_hlk",
+      "target_drop": "Dec 8, 2026 @ 21:00 IST",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 66",
@@ -5079,8 +5094,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": 74,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 64,
@@ -5096,12 +5111,18 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? ⚰️✦\nDid he hear her final confession before his last breath, or was she speaking to silence?",
       "cover_url": "assets/the_loop/cover_tale_064.jpg",
       "cover_filename": "cover_tale_064.jpg",
-      "status": "READY 🚀",
+      "status": "SCHEDULED 📅",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
-      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories"
+      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
+      "youtube_id": "3hupoL-dftk",
+      "youtube_url": "https://youtube.com/shorts/3hupoL-dftk",
+      "target_drop": "Dec 8, 2026 @ 12:30 IST",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 65,
@@ -11793,11 +11814,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/jkTI-wy68gE",
       "youtube_id": "jkTI-wy68gE",
-      "views": 136,
-      "view_count": 136,
+      "views": 165,
+      "view_count": 165,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 19,
@@ -11840,14 +11861,17 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_020.jpg",
       "cover_filename": "cover_comic_020.jpg",
-      "status": "READY 🚀",
+      "status": "SCHEDULED 📅",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 20,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
-      "views": null
+      "target_drop": "Dec 8, 2026 @ 21:00 IST",
+      "youtube_url": "https://youtube.com/shorts/Je1e0X3QIOg",
+      "youtube_id": "Je1e0X3QIOg",
+      "views": null,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 21,
@@ -14229,8 +14253,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": 167,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 3,
@@ -14256,7 +14280,13 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY 🚀"
+      "status": "SCHEDULED 📅",
+      "youtube_id": "yYkBIO9ROaU",
+      "youtube_url": "https://youtube.com/shorts/yYkBIO9ROaU",
+      "target_drop": "Dec 8, 2026 @ 21:00 IST",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 4,
@@ -15851,8 +15881,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": 1200,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 2,
@@ -15936,8 +15966,8 @@ window.PUBLISHING_CATALOG = {
       "views": 1200,
       "view_count": 1200,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 4,
@@ -16068,11 +16098,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "lF5N36ZNaVI",
       "youtube_url": "https://youtube.com/shorts/lF5N36ZNaVI",
-      "views": 120,
-      "view_count": 120,
+      "views": 121,
+      "view_count": 121,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 7,
@@ -16097,15 +16127,15 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_007_carrying_everyone_vs_peace_master.mp4",
       "cover_filename": "cover_mindful_palace_007.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_007.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED 📅",
+      "youtube_id": "EgOoTwZPceY",
+      "youtube_url": "https://youtube.com/shorts/EgOoTwZPceY",
       "views": 0,
       "view_count": 0,
-      "target_drop": "Ready to Schedule 🚀",
+      "target_drop": "Dec 8, 2026 @ 21:00 IST",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "none"
+      "comment_status": "missing"
     },
     {
       "episode": 8,

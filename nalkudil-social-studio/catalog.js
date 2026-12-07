@@ -16160,15 +16160,15 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_008_explaining_vs_boundaries_master.mp4",
       "cover_filename": "cover_mindful_palace_008.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_008.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
+      "status": "PUBLISHED",
+      "youtube_id": "mvT2JssM-hE",
+      "youtube_url": "https://youtube.com/shorts/mvT2JssM-hE",
       "views": 0,
       "view_count": 0,
-      "target_drop": "Ready to Schedule 🚀",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "none"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 9,

@@ -5077,7 +5077,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/oBI_SSFs4SE",
       "views": 74,
       "view_count": 74,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 64,
@@ -11790,8 +11793,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/jkTI-wy68gE",
       "youtube_id": "jkTI-wy68gE",
-      "views": 132,
-      "view_count": 132
+      "views": 136,
+      "view_count": 136,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 19,
@@ -14219,9 +14225,12 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "puG8IRproI4",
       "youtube_url": "https://youtube.com/shorts/puG8IRproI4",
-      "views": 163,
-      "view_count": 163,
-      "target_drop": "PUBLISHED ✅"
+      "views": 167,
+      "view_count": 167,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 3,
@@ -16213,8 +16222,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "lF5N36ZNaVI",
       "youtube_url": "https://youtube.com/shorts/lF5N36ZNaVI",
-      "views": 119,
-      "view_count": 119
+      "views": 120,
+      "view_count": 120,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 11,

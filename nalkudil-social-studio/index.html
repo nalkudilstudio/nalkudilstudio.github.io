@@ -1268,8 +1268,12 @@
           { id: 'c4', label: 'Cluster 4: Agents (31–40)' },
           { id: 'c5', label: 'Cluster 5: GenAI (41–50)' },
           { id: 'c6', label: 'Cluster 6: Ethics & Safety (51–60)' },
-          { id: 'upcoming', label: 'Upcoming (61–100)' },
+          { id: 'c7', label: 'Cluster 7: Enterprise AI (61–70)' },
+          { id: 'c8', label: 'Cluster 8: Architectures (71–80)' },
+          { id: 'c9', label: 'Cluster 9: AI Economics (81–90)' },
+          { id: 'c10', label: 'Cluster 10: Practical AI (91–100)' },
           { id: 'ready', label: '🚀 Ready' },
+          { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'to_be_created', label: '📝 To Be Created' },
           { id: 'published', label: '✅ Published' }
         );
@@ -1420,7 +1424,10 @@
           if (currentFilter === 'c4' && !(ep >= 31 && ep <= 40)) return false;
           if (currentFilter === 'c5' && !(ep >= 41 && ep <= 50)) return false;
           if (currentFilter === 'c6' && !(ep >= 51 && ep <= 60)) return false;
-          if (currentFilter === 'upcoming' && !(ep >= 61)) return false;
+          if (currentFilter === 'c7' && !(ep >= 61 && ep <= 70)) return false;
+          if (currentFilter === 'c8' && !(ep >= 71 && ep <= 80)) return false;
+          if (currentFilter === 'c9' && !(ep >= 81 && ep <= 90)) return false;
+          if (currentFilter === 'c10' && !(ep >= 91 && ep <= 100)) return false;
         } else if (currentSuite === 'sarav_playlists') {
           if (currentFilter === '100days' && item.category !== '100_days') return false;
           if (currentFilter === 'techradar' && item.category !== 'tech_radar') return false;

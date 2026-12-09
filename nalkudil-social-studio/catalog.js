@@ -346,12 +346,13 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/xnhOWpL_P0E",
       "whatsapp_post": "Day 10 / 100: AI Hallucination — (Day 10/100) Why AI Confidently Lies to You: Hallucinations\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Hallucination with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\nhttps://www.youtube.com/shorts/xnhOWpL_P0E\n\n🗳️ Test your knowledge (Day 10 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "video_url": "https://youtube.com/shorts/xnhOWpL_P0E",
-      "views": 63,
-      "view_count": 63,
+      "views": 64,
+      "view_count": 64,
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 11",
@@ -2213,8 +2214,8 @@ window.PUBLISHING_CATALOG = {
       "whatsapp_post": "Day 62 / 100: No Code AI — (Day 62/100) Build an AI App Without Writing Code\n\nDive into today's bite-sized AI architecture breakdown! We unpack No Code AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 62 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "youtube_id": "NGZPkt60CZs",
       "youtube_url": "https://youtube.com/shorts/NGZPkt60CZs",
-      "views": 269,
-      "view_count": 269,
+      "views": 268,
+      "view_count": 268,
       "target_drop": "PUBLISHED ✅",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
@@ -2249,8 +2250,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "youtube_id": "sgZZLYvH4i8",
       "youtube_url": "https://youtube.com/shorts/sgZZLYvH4i8",
-      "views": 55,
-      "view_count": 55,
+      "views": 56,
+      "view_count": 56,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
@@ -2284,8 +2285,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "youtube_id": "9D1DmlmasZg",
       "youtube_url": "https://youtube.com/shorts/9D1DmlmasZg",
-      "views": 54,
-      "view_count": 54,
+      "views": 58,
+      "view_count": 58,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
@@ -2323,8 +2324,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "commented",
-      "views": 31,
-      "view_count": 31
+      "views": 41,
+      "view_count": 41
     },
     {
       "day": "Day 66",
@@ -2349,13 +2350,15 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Abstract Syntax Trees (AST) allow code copilots to resolve exact variable types, function calls, and import chains across large multi-file repositories.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 67 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 66/100\n\nIn Day 66 on AI Code Assistants, why do modern code assistants index repository AST syntax trees?\n\nA) Understand class hierarchies, symbol references, and dependencies\nB) Compress the entire codebase into a single 16-bit integer token stream\nC) Permanently prevent developers from writing invalid syntax in their editors\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Abstract Syntax Trees (AST) allow code copilots to resolve exact variable types, function calls, and import chains across large multi-file repositories.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 67 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 66 / 100: AI Code Assistants — (Day 66/100) How AI Writes Half Your Code Now\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Code Assistants with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 66 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "target_drop": "Wed, Dec 09 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "w2Mq3eJMvIA",
       "youtube_url": "https://youtube.com/shorts/w2Mq3eJMvIA",
-      "video_filename": "SIGMA_BYTE_66_How_AI_Writes_Half_Your_C.mp4"
+      "video_filename": "SIGMA_BYTE_66_How_AI_Writes_Half_Your_C.mp4",
+      "views": 23,
+      "view_count": 23
     },
     {
       "day": "Day 67",
@@ -5099,8 +5102,8 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "youtube_id": "oBI_SSFs4SE",
       "youtube_url": "https://youtube.com/shorts/oBI_SSFs4SE",
-      "views": 87,
-      "view_count": 87,
+      "views": 88,
+      "view_count": 88,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
@@ -5132,8 +5135,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "commented",
-      "views": 71,
-      "view_count": 71
+      "views": 80,
+      "view_count": 80
     },
     {
       "episode": 65,
@@ -5170,15 +5173,17 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 📸✦\nWhy do the moments that leave no trace on paper burn the brightest in the soul?",
       "cover_url": "assets/the_loop/cover_tale_066.jpg",
       "cover_filename": "cover_tale_066.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
-      "target_drop": "Wed, Dec 09 @ 12:30 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "ApWedlgrinI",
-      "youtube_url": "https://youtube.com/shorts/ApWedlgrinI"
+      "youtube_url": "https://youtube.com/shorts/ApWedlgrinI",
+      "views": 92,
+      "view_count": 92
     },
     {
       "episode": 67,
@@ -6496,7 +6501,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🕰️✦\nWhat happened to the missing daylight when the clock struck thirteen?",
       "cover_url": "assets/the_loop/cover_tale_129.jpg",
       "cover_filename": "cover_tale_129.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -6505,7 +6510,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "youtube_id": "ltuvoJi5sro",
+      "youtube_url": "https://youtube.com/shorts/ltuvoJi5sro",
+      "views": 20,
+      "view_count": 20
     },
     {
       "episode": 130,
@@ -11470,8 +11479,8 @@ window.PUBLISHING_CATALOG = {
       "slug": "signal_avathara_horn_guy",
       "youtube_id": "y0DYG2FgViM",
       "youtube_url": "https://youtube.com/shorts/y0DYG2FgViM",
-      "views": 248,
-      "view_count": 248,
+      "views": 249,
+      "view_count": 249,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
@@ -11770,8 +11779,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/oOrrRYrwWJM",
       "youtube_id": "oOrrRYrwWJM",
-      "views": 603,
-      "view_count": 603,
+      "views": 609,
+      "view_count": 609,
       "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
@@ -11824,8 +11833,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/jkTI-wy68gE",
       "youtube_id": "jkTI-wy68gE",
-      "views": 295,
-      "view_count": 295,
+      "views": 299,
+      "view_count": 299,
       "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
@@ -11846,14 +11855,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_019.jpg",
       "cover_filename": "cover_comic_019.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 19,
-      "target_drop": "Wed, Dec 09 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/fyysTsJhZrw",
       "youtube_id": "fyysTsJhZrw",
-      "views": null
+      "views": 232,
+      "view_count": 232
     },
     {
       "episode": 20,
@@ -11878,11 +11888,11 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_url": "https://youtube.com/shorts/Je1e0X3QIOg",
       "youtube_id": "Je1e0X3QIOg",
-      "views": 44,
+      "views": 75,
       "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "commented",
-      "view_count": 44
+      "view_count": 75
     },
     {
       "episode": 21,
@@ -14260,8 +14270,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "puG8IRproI4",
       "youtube_url": "https://youtube.com/shorts/puG8IRproI4",
-      "views": 201,
-      "view_count": 201,
+      "views": 206,
+      "view_count": 206,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
@@ -14298,8 +14308,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "commented",
-      "views": 83,
-      "view_count": 83
+      "views": 91,
+      "view_count": 91
     },
     {
       "episode": 4,
@@ -14573,10 +14583,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
-      "target_drop": "Wed, Dec 09 @ 9:00 PM IST",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "youtube_id": "q_9QftLU6f4",
-      "youtube_url": "https://youtube.com/shorts/q_9QftLU6f4"
+      "youtube_url": "https://youtube.com/shorts/q_9QftLU6f4",
+      "views": 84,
+      "view_count": 84
     },
     {
       "episode": 13,
@@ -16069,8 +16081,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "95Q7gYhFDW0",
       "youtube_url": "https://youtube.com/shorts/95Q7gYhFDW0",
-      "views": 887,
-      "view_count": 887,
+      "views": 891,
+      "view_count": 891,
       "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
@@ -16114,8 +16126,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "lF5N36ZNaVI",
       "youtube_url": "https://youtube.com/shorts/lF5N36ZNaVI",
-      "views": 128,
-      "view_count": 128,
+      "views": 134,
+      "view_count": 134,
       "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned"
@@ -16158,8 +16170,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "youtube_id": "EgOoTwZPceY",
       "youtube_url": "https://youtube.com/shorts/EgOoTwZPceY",
-      "views": 209,
-      "view_count": 209,
+      "views": 218,
+      "view_count": 218,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": false,
@@ -16245,12 +16257,12 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_009_judgment_vs_own_value_master.mp4",
       "cover_filename": "cover_mindful_palace_009.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_009.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "youtube_id": "qOzBq4TXznE",
       "youtube_url": "https://youtube.com/shorts/qOzBq4TXznE",
-      "views": 0,
-      "view_count": 0,
-      "target_drop": "Wed, Dec 09 @ 9:00 PM IST",
+      "views": 172,
+      "view_count": 172,
+      "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "none"

@@ -173,7 +173,7 @@ builder_func = """
               <span class="ep-badge gold" style="background: linear-gradient(135deg, #E6C875, #B89230); color: #070B11; font-weight: 800;">EP #${String(ep).padStart(2, '0')}</span>
               <span class="cat-badge" style="background: rgba(230, 200, 117, 0.12); color: var(--gold-bright); border: 1px solid rgba(230, 200, 117, 0.3);">${escapeHtml(item.category)}</span>
               <span class="cat-badge">🏛️ Melogam Justice</span>
-              <span class="slot-badge">🕒 13:30 IST Lunchtime Drop</span>
+              <span class="slot-badge">🕒 21:00 IST Nightly Drop</span>
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
               <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('comic_tales', ${ep})">

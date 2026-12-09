@@ -62,11 +62,11 @@ titles_tamil_short = {
 }
 
 pinned_comments = {
-    1: "உங்க ஏரியாவுலயும் இப்படி ஹை-பீம் போட்டு கண்ணை குருடாக்குற ஆட்கள் இருக்காங்களா? 😂👇 கமெண்ட்ல சொல்லுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 1:30 PM IST! 🚀",
-    2: "நீங்களும் வண்டில போகும்போது இப்படி ஒரு பக்கமா சாஞ்சு போன் பேசுறவங்கள பாத்திருக்கீங்களா? 😂👇 கமெண்ட் பண்ணுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 1:30 PM IST! 🚀",
-    3: "சிக்னல் விழும் முன்னாடியே காது கிழிய ஹார்ன் அடிக்கிறவங்களுக்கு உங்க ரியாக்ஷன் என்ன? 😂👇 சொல்லுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 1:30 PM IST! 🚀",
-    4: "டிராபிக் சிக்னல்ல நின்னுகிட்டு ரீல்ஸ் பாக்குற ஆட்களை நீங்க பாத்திருக்கீங்களா? 😂👇 Tag that friend!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 1:30 PM IST! 🚀",
-    5: "ஒன்-வே பாலத்துல எதிர் திசையில புகுந்து வர்றவங்களுக்கு மேலோக தண்டனை கரெக்டா? 😂👇 கமெண்ட்ல சொல்லுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 1:30 PM IST! 🚀"
+    1: "உங்க ஏரியாவுலயும் இப்படி ஹை-பீம் போட்டு கண்ணை குருடாக்குற ஆட்கள் இருக்காங்களா? 😂👇 கமெண்ட்ல சொல்லுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 9:00 PM IST! 🚀",
+    2: "நீங்களும் வண்டில போகும்போது இப்படி ஒரு பக்கமா சாஞ்சு போன் பேசுறவங்கள பாத்திருக்கீங்களா? 😂👇 கமெண்ட் பண்ணுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 9:00 PM IST! 🚀",
+    3: "சிக்னல் விழும் முன்னாடியே காது கிழிய ஹார்ன் அடிக்கிறவங்களுக்கு உங்க ரியாக்ஷன் என்ன? 😂👇 சொல்லுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 9:00 PM IST! 🚀",
+    4: "டிராபிக் சிக்னல்ல நின்னுகிட்டு ரீல்ஸ் பாக்குற ஆட்களை நீங்க பாத்திருக்கீங்களா? 😂👇 Tag that friend!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 9:00 PM IST! 🚀",
+    5: "ஒன்-வே பாலத்துல எதிர் திசையில புகுந்து வர்றவங்களுக்கு மேலோக தண்டனை கரெக்டா? 😂👇 கமெண்ட்ல சொல்லுங்க!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 9:00 PM IST! 🚀"
 }
 
 def generate_comic_catalog():
@@ -97,7 +97,7 @@ def generate_comic_catalog():
             f"⚖️ SERIES: Karma Strikes (Poetic Divine Justice in Melogam)\n"
             f"🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n"
             f"🔁 CHANNEL: The Loop Vid (@theloopvid)\n"
-            f"🕒 DAILY DROP: 1:30 PM IST (Lunchtime Comedy)\n"
+            f"🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n"
             f"───────────────\n\n"
             f"Relatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n"
             f"🔔 SUBSCRIBE to @theloopvid for daily micro-shorts & cosmic justice!\n"
@@ -109,7 +109,7 @@ def generate_comic_catalog():
         
         pinned = pinned_comments.get(
             ep_id,
-            f"உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 1:30 PM IST! 🚀"
+            f"உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @theloopvid for daily Karma Strikes at 9:00 PM IST! 🚀"
         )
         
         is_ready = (ep_id <= 5)
@@ -119,7 +119,7 @@ def generate_comic_catalog():
         item = {
             "episode": ep_id,
             "day": f"Episode {ep_id}",
-            "slot": "13:30 IST (Lunchtime Comedy)",
+            "slot": "21:00 IST (Nightly Comedy)",
             "title_en": title_en,
             "category": cat,
             "situation": s["situation_description"],

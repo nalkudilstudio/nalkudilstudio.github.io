@@ -1351,7 +1351,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "poll_url": "https://youtube.com/post/UgkxrGTbz5YmKFA1dHd3JkfxGLIfdCnpcaP1"
     },
     {
       "day": "Day 38",
@@ -1691,7 +1692,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "missing",
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "poll_url": "https://youtube.com/post/Ugkxq2go9WmxWLK5YByfAyfxzTBhfr3O2d9R"
     },
     {
       "day": "Day 47",
@@ -1727,7 +1729,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "poll_url": "https://youtube.com/post/UgkxeGyex0MItUcmeP7vy49z-gBHBJwNOIpd"
     },
     {
       "day": "Day 48",
@@ -1763,7 +1766,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/Ugkxoxpluk_1JUuWXsYao0ybetyeZIteJf6q"
     },
     {
       "day": "Day 49",
@@ -1799,7 +1803,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/UgkxgoCfgOLXBaerOBXATATJbcmmCk7LbDdh"
     },
     {
       "day": "Day 50",
@@ -1835,7 +1840,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "missing",
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "poll_url": "https://youtube.com/post/UgkxcMl4Gur05W-ITxgrwcCM2GuFccSX4KZR"
     },
     {
       "day": "Day 51",
@@ -1871,7 +1877,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "poll_url": "https://youtube.com/post/UgkxNZN0kcrd9uAWT2c8fugiFRE5pNKhDGiz"
     },
     {
       "day": "Day 52",
@@ -1907,7 +1914,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "missing",
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "poll_url": "https://youtube.com/post/Ugkx4eEUQIRFFUkrgfjw_TlAMpgfJbByEM0Z"
     },
     {
       "day": "Day 53",
@@ -1943,7 +1951,8 @@ window.PUBLISHING_CATALOG = {
       "comment_posted": true,
       "comment_pinned": true,
       "comment_status": "pinned",
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "poll_url": "https://youtube.com/post/UgkxmysIJgZo9lg4KvhM225BlRqMoQYX-pEX"
     },
     {
       "day": "Day 54",
@@ -1979,7 +1988,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/UgkxRf5SRB8-fwLvKy3_T22PiktLNyoP0lh7"
     },
     {
       "day": "Day 55",
@@ -2015,7 +2025,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/UgkxAWhlg-Mz-UF1U2HO0G2WXoNE_kiAvU4A"
     },
     {
       "day": "Day 56",
@@ -2042,8 +2053,8 @@ window.PUBLISHING_CATALOG = {
       },
       "status": "PUBLISHED",
       "whatsapp_post": "Day 56 / 100: Explainable AI — (Day 56/100) Why 'AI Said So' Isn't Good Enough Anymore\n\nDive into today's bite-sized AI architecture breakdown! We unpack Explainable AI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 56 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
-      "youtube_id": "6EbXVVwYRo0",
-      "youtube_url": "https://youtube.com/shorts/6EbXVVwYRo0",
+      "youtube_id": "-dekewnjzL8",
+      "youtube_url": "https://www.youtube.com/shorts/-dekewnjzL8",
       "video_url": "https://youtube.com/shorts/6EbXVVwYRo0",
       "views": null,
       "view_count": null,
@@ -2051,7 +2062,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/UgkxkFlxy_z5J0yAPTE-eu9YXUUcMRyuu2oH"
     },
     {
       "day": "Day 57",
@@ -2079,7 +2091,10 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "whatsapp_post": "Day 57 / 100: AI Privacy — (Day 57/100) Is Your Data Training the Next AI Model?\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Privacy with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 57 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "youtube_id": "6EbXVVwYRo0",
+      "youtube_url": "https://www.youtube.com/shorts/6EbXVVwYRo0",
+      "poll_url": "https://youtube.com/post/UgkxnBdkiA2JoPBbJ3ErK_TK6GW1U1b-hnuD"
     },
     {
       "day": "Day 58",
@@ -2114,7 +2129,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/Ugkx3qaOdgj0BaUItxs2u1drAQrZuna83ttd"
     },
     {
       "day": "Day 59",
@@ -2149,7 +2165,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/Ugkxo0bBUVDSiW89_Gwf1A-1OtIRGY33khzq"
     },
     {
       "day": "Day 60",
@@ -2184,7 +2201,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/Ugkx-UbZo6wACXGzRm8NFci7EP8VTQVpXjXv"
     },
     {
       "day": "Day 61",
@@ -2219,7 +2237,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/UgkxIN46XNg9pI55vrXhpZfP2x-wg9Hmvur_"
     },
     {
       "day": "Day 62",
@@ -2254,7 +2273,8 @@ window.PUBLISHING_CATALOG = {
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/Ugkx6RoAAhPgnd3qpRPSg-DCut7YuEKrUPCj"
     },
     {
       "day": "Day 63",
@@ -2289,7 +2309,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/Ugkx-251eVGJuhbW6MF1IBe4ALVbaLTL_wO8"
     },
     {
       "day": "Day 64",
@@ -2324,7 +2345,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
       "comment_pinned": true,
-      "comment_status": "pinned"
+      "comment_status": "pinned",
+      "poll_url": "https://youtube.com/post/UgkxP0QNtT_c5Tc7zmTSxSwNucjSnbVJVQ1N"
     },
     {
       "day": "Day 65",
@@ -11294,9 +11316,10 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "poll_url": "https://youtube.com/post/Ugkxu09pyd_80EhZfK3CrSnvVCKz5QKCujBP"
     },
     {
       "day": "Trend 3",
@@ -11316,9 +11339,10 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "slot": "21:00 IST (9:00 PM IST — Tech Radar)",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_status": "missing",
+      "poll_url": "https://youtube.com/post/UgkxZIYUZoZcaAVKgvKHKt7UtgK4I2MF05XC"
     },
     {
       "day": "Trend 4",
@@ -13032,7 +13056,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "missing"
     },
@@ -13110,7 +13134,7 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "missing"
     },
@@ -13137,7 +13161,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "Sf5kdXR4lJw",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "missing"
     },
@@ -13164,7 +13188,7 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/XHig8whUUWU",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
       "comment_status": "missing"
     },

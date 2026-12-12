@@ -2381,8 +2381,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/RtqjDMg_hlk",
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented",
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "views": null,
       "view_count": null
     },
@@ -2419,8 +2419,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 67",
@@ -2445,11 +2445,15 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Enterprise governance requires end-to-end auditability: tracking model versions, data provenance, red-team benchmarks, and user data privacy enforcement.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 68 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 67/100\n\nIn Day 67 on AI Governance, what constitutes a robust enterprise AI governance framework?\n\nA) Model registries, automated eval gates, telemetry, and compliance\nB) A single legal document signed by developers promising not to misuse models\nC) Blocking corporate internet access to external cloud providers\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Enterprise governance requires end-to-end auditability: tracking model versions, data provenance, red-team benchmarks, and user data privacy enforcement.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 68 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 67 / 100: AI Governance — (Day 67/100) The Rulebook Companies Need Before Using AI\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Governance with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 67 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "target_drop": "Ready to Schedule 🚀",
-      "video_filename": "SIGMA_BYTE_67_The_Rulebook_Companies_Ne.mp4"
+      "target_drop": "PUBLISHED ✅",
+      "video_filename": "SIGMA_BYTE_67_The_Rulebook_Companies_Ne.mp4",
+      "youtube_id": "K74L8eWmGYo",
+      "youtube_url": "https://youtube.com/shorts/K74L8eWmGYo",
+      "views": null,
+      "view_count": null
     },
     {
       "day": "Day 68",
@@ -5207,8 +5211,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/3hupoL-dftk",
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented",
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "views": null,
       "view_count": null
     },
@@ -5264,8 +5268,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 67,
@@ -11620,9 +11624,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "slug": "wrong_side_shortcuts",
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 6,
@@ -11889,14 +11893,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_017.jpg",
       "cover_filename": "cover_comic_017.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 17,
-      "target_drop": "READY 🚀",
-      "youtube_url": null,
-      "youtube_id": null,
-      "views": null
+      "target_drop": "PUBLISHED ✅",
+      "youtube_url": "https://youtube.com/shorts/pDHebRkUOYg",
+      "youtube_id": "pDHebRkUOYg",
+      "views": null,
+      "view_count": null
     },
     {
       "episode": 18,
@@ -11953,8 +11958,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 20,
@@ -11981,8 +11986,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "Je1e0X3QIOg",
       "views": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented",
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "view_count": null
     },
     {
@@ -14397,8 +14402,8 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/yYkBIO9ROaU",
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented",
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "views": null,
       "view_count": null
     },
@@ -14452,7 +14457,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY 🚀"
+      "status": "PUBLISHED",
+      "youtube_id": "jQjT0KRc2aA",
+      "youtube_url": "https://youtube.com/shorts/jQjT0KRc2aA",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 6,
@@ -14681,8 +14691,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 13,
@@ -16268,8 +16278,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 8,
@@ -16358,8 +16368,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 10,
@@ -16402,9 +16412,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 11,
@@ -16654,12 +16664,12 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_016_100_applications_0_replies_4lane_master.mp4",
       "cover_filename": null,
       "cover_url": "assets/mindful_palace/cover_mindful_palace_016.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
-      "views": 0,
-      "view_count": 0,
-      "target_drop": "Ready in Buffer 🚀 (9:00 PM IST)",
+      "status": "PUBLISHED",
+      "youtube_id": "eihgCqbYrsY",
+      "youtube_url": "https://youtube.com/shorts/eihgCqbYrsY",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "none"

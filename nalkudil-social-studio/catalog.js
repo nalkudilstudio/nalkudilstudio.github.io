@@ -2094,7 +2094,10 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "youtube_id": "6EbXVVwYRo0",
       "youtube_url": "https://www.youtube.com/shorts/6EbXVVwYRo0",
-      "poll_url": "https://youtube.com/post/UgkxnBdkiA2JoPBbJ3ErK_TK6GW1U1b-hnuD"
+      "poll_url": "https://youtube.com/post/UgkxnBdkiA2JoPBbJ3ErK_TK6GW1U1b-hnuD",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 58",
@@ -5223,12 +5226,17 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🦅✦\nWhen life brings a storm, do you seek ground shelter or fly above the clouds?",
       "cover_url": "assets/the_loop/cover_tale_065.jpg",
       "cover_filename": "cover_tale_065.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
-      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories"
+      "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
+      "youtube_id": "sjl2UBx51nU",
+      "youtube_url": "https://youtube.com/shorts/sjl2UBx51nU",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "episode": 66,
@@ -11601,16 +11609,20 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "டிராபிக்கைத் தவிர்க்க ராங்-சைடுல வந்து மத்தவங்களை பயமுறுத்துறவங்களுக்கு இந்த தண்டனை சரியா? ⚠️⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nநீங்களும் இந்த ராங்-சைடு தொல்லையை அனுபவிச்சிருக்கீங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_005.jpg",
       "cover_filename": "cover_comic_005.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "note": "Master V6 Definitive Release delivered to Telegram @SaravMPBot",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHuZo_k1eGx4",
       "case_number": 5,
-      "youtube_id": null,
-      "youtube_url": null,
-      "target_drop": "To Be Uploaded on @நம்மஊருடிராமா ⏳",
+      "youtube_id": "TdfqizAx0bQ",
+      "youtube_url": "https://youtube.com/shorts/TdfqizAx0bQ",
+      "target_drop": "PUBLISHED ✅",
       "views": null,
-      "slug": "wrong_side_shortcuts"
+      "slug": "wrong_side_shortcuts",
+      "view_count": null,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 6,
@@ -16384,15 +16396,15 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_010_regret_vs_todays_reset_master.mp4",
       "cover_filename": "cover_mindful_palace_010.jpg",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_010.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
-      "views": 0,
-      "view_count": 0,
-      "target_drop": "Ready to Schedule 🚀",
+      "status": "PUBLISHED",
+      "youtube_id": "Iao695kLWvM",
+      "youtube_url": "https://youtube.com/shorts/Iao695kLWvM",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "none"
+      "comment_status": "missing"
     },
     {
       "episode": 11,

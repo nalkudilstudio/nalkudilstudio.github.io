@@ -2762,7 +2762,8 @@ window.PUBLISHING_CATALOG = {
       "cluster_playlist_name": "Cluster 7: Enterprise AI & Copilots (Ep 61–70)",
       "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0",
       "views": null,
-      "view_count": null
+      "view_count": null,
+      "comment_pinned": true
     },
     {
       "day": "Day 69",
@@ -5808,7 +5809,7 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": false,
-      "comment_pinned": false,
+      "comment_pinned": true,
       "comment_status": "missing",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
       "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
@@ -12710,7 +12711,8 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": null,
       "slug": "muddy_water_splasher",
-      "view_count": null
+      "view_count": null,
+      "comment_pinned": true
     },
     {
       "episode": 12,
@@ -15735,7 +15737,8 @@ window.PUBLISHING_CATALOG = {
       "playlist_name": "Heal By Words ✨",
       "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
       "views": null,
-      "view_count": null
+      "view_count": null,
+      "comment_pinned": true
     },
     {
       "episode": 14,
@@ -17967,7 +17970,7 @@ window.PUBLISHING_CATALOG = {
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
-      "comment_pinned": false,
+      "comment_pinned": true,
       "comment_status": "none",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"

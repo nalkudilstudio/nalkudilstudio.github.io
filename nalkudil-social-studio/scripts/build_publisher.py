@@ -10,8 +10,8 @@ from bs4 import BeautifulSoup
 BASE_DIR = r"D:\Websites\nalkudilstudio.github.io\nalkudil-social-studio"
 ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 
-SARAV_XLSX = r"D:\YouTube\Sarav AI\YouTube_Shorts_Schedule_Ep01_to_100_Copy.xlsx"
-SARAV_COVERS_DIR = r"D:\YouTube\Sarav AI\saravxai6-100\covers"
+SARAV_XLSX = r"D:\YouTube\Sarav AI\data\YouTube_Shorts_Schedule_Ep01_to_100_Copy.xlsx"
+SARAV_COVERS_DIR = r"D:\YouTube\Sarav AI\100_days_of_ai\covers"
 SARAV_SHORTS_JSON = r"D:\Websites\SaravsWorld\public\ai\shorts_data.json"
 
 LOOP_XLSX = r"D:\sdrv\inklingtales\TheLoop_Shorts_Schedule_Ep01_to_300.xlsx"

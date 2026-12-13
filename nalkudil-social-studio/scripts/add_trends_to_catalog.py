@@ -2,7 +2,7 @@ import json
 import os
 
 catalog_path = r'D:\Websites\nalkudilstudio.github.io\nalkudil-social-studio\catalog.js'
-manifest_path = r'D:\YouTube\Sarav AI\sarav-xai-trends\trends_master_manifest.json'
+manifest_path = r'D:\YouTube\Sarav AI\trends\manifests\trends_master_manifest.json'
 
 with open(manifest_path, 'r', encoding='utf-8') as f:
     master = json.load(f)

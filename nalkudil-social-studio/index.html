@@ -926,9 +926,9 @@
           <span class="stat-num" id="stat-buffer-count" style="color: #34D399;">0 Ready</span>
           <span class="stat-lbl" id="stat-buffer-label">Buffer</span>
         </div>
-        <div class="stat-badge" id="stat-comments-badge" style="border-color: rgba(56, 189, 248, 0.35); display: none;">
+        <div class="stat-badge" id="stat-comments-badge" style="border-color: rgba(56, 189, 248, 0.35);">
           <span class="stat-num" id="stat-comments-count" style="color: #38BDF8; font-size: 14px;">💬 0 • 📌 0</span>
-          <span class="stat-lbl" id="stat-comments-label">Comments &amp; Pins</span>
+          <span class="stat-lbl" id="stat-comments-label">Commented and Pinned</span>
         </div>
       </div>
     </div>
@@ -951,11 +951,15 @@
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('mindful_palace', this)">
         <span>🏛️ Mindful Palace</span>
-        <span class="tab-count" id="count-mindful-palace">50</span>
+        <span class="tab-count" id="count-mindful-palace">55</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('comic_tales', this)">
         <span>⚖️ Karma Court</span>
         <span class="tab-count" id="count-comic">50</span>
+      </button>
+      <button class="nav-tab-btn" onclick="switchSuite('nxtgen_school', this)">
+        <span>🎓 NxtGen School</span>
+        <span class="tab-count" id="count-nxtgen-school">1</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('sarav_trends', this)">
         <span>⚡ Tech Radar Trends</span>
@@ -1040,7 +1044,7 @@
     const catalog = window.PUBLISHING_CATALOG || { sarav_ai: [], the_loop: [], sid_isha: [], inkling_ig: [] };
 
     // Published Checklists (persisted in localStorage with version migration)
-    const CATALOG_VERSION = '2026-12-06-v1';
+    const CATALOG_VERSION = '2026-12-13-v1';
     const storageKeys = {
       sarav_ai: 'nss_published_sarav_ai',
       the_loop: 'nss_published_the_loop',
@@ -1051,6 +1055,7 @@
       comic_tales: 'nss_published_comic_tales',
       motivation_tales: 'nss_published_motivation_tales',
       mindful_palace: 'nss_published_mindful_palace',
+      nxtgen_school: 'nss_published_nxtgen_school',
       studio_apps: 'nss_published_studio_apps'
     };
 
@@ -1179,17 +1184,17 @@
       if (bufCountEl) bufCountEl.textContent = `${readyCount} Ready`;
       if (bufLabelEl) bufLabelEl.textContent = schedCount > 0 ? `Buffer · ${schedCount} Sched` : 'Buffer';
 
-      const trackedComments = items.filter(x => x.status === 'PUBLISHED' && x.comment_status);
+      const pubItems = items.filter(x => x.status === 'PUBLISHED');
       if (comBadge) {
-        if (trackedComments.length > 0) {
-          const commentedCount = trackedComments.filter(x => x.comment_status === 'commented' || x.comment_status === 'pinned').length;
-          const pinnedCount = trackedComments.filter(x => x.comment_status === 'pinned').length;
-          const missingCount = trackedComments.filter(x => x.comment_status === 'missing').length;
+        if (currentSuite === 'sid_isha' || currentSuite === 'inkling_ig') {
+          comBadge.style.display = 'none';
+        } else {
+          const commentedCount = pubItems.filter(x => x.comment_status === 'commented' || x.comment_status === 'pinned').length;
+          const pinnedCount = pubItems.filter(x => x.comment_status === 'pinned').length;
+          const missingCount = pubItems.filter(x => !x.comment_status || x.comment_status === 'missing').length;
           comBadge.style.display = 'flex';
           if (comCountEl) comCountEl.textContent = `💬 ${commentedCount} · 📌 ${pinnedCount}`;
-          if (comLabelEl) comLabelEl.textContent = missingCount > 0 ? `${missingCount} No Comment` : 'All Commented';
-        } else {
-          comBadge.style.display = 'none';
+          if (comLabelEl) comLabelEl.textContent = missingCount > 0 ? `Commented & Pinned (${missingCount} missing)` : 'Commented and Pinned';
         }
       }
     }
@@ -1336,10 +1341,22 @@
         const mpCount = (catalog.mindful_palace || []).length;
         chips.push(
           { id: 'all', label: `All (${mpCount})` },
+          { id: 'longform', label: '🎬 Long-Form' },
+          { id: 'shorts', label: '📱 Shorts' },
           { id: 'ready', label: '🚀 Ready' },
           { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'unlisted', label: '🔗 Unlisted' },
           { id: 'to_be_created', label: '📝 To Be Created' },
+          { id: 'published', label: '✅ Published' }
+        );
+      } else if (currentSuite === 'nxtgen_school') {
+        const ngCount = (catalog.nxtgen_school || []).length;
+        chips.push(
+          { id: 'all', label: `All (${ngCount})` },
+          { id: 'longform', label: '🎬 Long-Form' },
+          { id: 'shorts', label: '📱 Shorts' },
+          { id: 'ready', label: '🚀 Ready' },
+          { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'published', label: '✅ Published' }
         );
       } else if (currentSuite === 'two_seconds') {
@@ -1470,10 +1487,17 @@
           if (currentFilter === 'cat_mindset' && !cat.includes('mindset')) return false;
           if (currentFilter === 'cat_systems' && !(cat.includes('system') || cat.includes('leverage'))) return false;
         } else if (currentSuite === 'mindful_palace') {
+          if (currentFilter === 'longform' && item.format !== 'longform') return false;
+          if (currentFilter === 'shorts' && item.format === 'longform') return false;
           if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
           if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
           if (currentFilter === 'unlisted' && !(item.status && item.status.includes('UNLISTED'))) return false;
           if (currentFilter === 'queued' && !(item.status && item.status.includes('QUEUED'))) return false;
+        } else if (currentSuite === 'nxtgen_school') {
+          if (currentFilter === 'longform' && item.format !== 'longform') return false;
+          if (currentFilter === 'shorts' && item.format === 'longform') return false;
+          if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
+          if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
         } else if (currentSuite === 'comic_tales') {
           const cat = item.category || '';
           if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
@@ -1559,6 +1583,8 @@
           cardHtml = buildMotivationTalesCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'mindful_palace') {
           cardHtml = buildMindfulPalaceCard(item, pubSet.has(item.episode));
+        } else if (currentSuite === 'nxtgen_school') {
+          cardHtml = buildNxtGenSchoolCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'comic_tales') {
           cardHtml = buildComicTalesCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'two_seconds') {
@@ -1586,6 +1612,8 @@
               <span class="cat-badge">⚡ ${escapeHtml(item.day)}</span>
               <span class="cat-badge">${escapeHtml(item.category || 'Tech Radar')}</span>
               <span class="slot-badge">🕒 9:00 PM IST Daily</span>
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none;">▶️ Live Short</a>` : ''}
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(56, 189, 248, 0.12); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); text-decoration: none;">📂 ${escapeHtml(item.playlist_name)}</a>` : ''}
               ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
@@ -1662,8 +1690,9 @@
               <span class="ep-badge">EP #${String(ep).padStart(3, '0')}</span>
               <span class="cat-badge">${escapeHtml(item.day)}</span>
               <span class="cat-badge">${escapeHtml(item.category)}</span>
-              <span class="slot-badge">🕒 9:00 PM IST Daily</span>
-              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none;">▶️ Live Short</a>` : ''}
+              <span class="slot-badge">🕒 ${escapeHtml(item.target_drop && item.status && item.status.includes('SCHEDULED') ? item.target_drop : (item.slot || '9:00 PM IST Daily'))}</span>
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: ${item.status && item.status.includes('SCHEDULED') ? 'rgba(245, 158, 11, 0.2)' : 'rgba(239, 68, 68, 0.2)'}; color: ${item.status && item.status.includes('SCHEDULED') ? '#F59E0B' : '#EF4444'}; border: 1px solid ${item.status && item.status.includes('SCHEDULED') ? 'rgba(245, 158, 11, 0.4)' : 'rgba(239, 68, 68, 0.4)'}; text-decoration: none;">${item.status && item.status.includes('SCHEDULED') ? '⏳ Scheduled Short' : '▶️ Live Short'}</a>` : ''}
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(56, 189, 248, 0.12); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); text-decoration: none;">📂 ${escapeHtml(item.cluster_playlist_name || item.playlist_name)}</a>` : ''}
               ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
@@ -1980,6 +2009,7 @@
               <span class="cat-badge">⏱️ 2.0s Kinetic Loop</span>
               <span class="cat-badge" style="background: rgba(0, 245, 212, 0.12); color: #00F5D4; border: 1px solid rgba(0, 245, 212, 0.3);">❤️ ${escapeHtml(item.animation_type || '')}</span>
               <span class="slot-badge">🕒 9:00 PM IST Daily Mood</span>
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(56, 189, 248, 0.12); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); text-decoration: none;">📂 ${escapeHtml(item.playlist_name)}</a>` : ''}
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: ${isUnlisted ? 'rgba(245, 158, 11, 0.2)' : 'rgba(239, 68, 68, 0.2)'}; color: ${isUnlisted ? '#F59E0B' : '#EF4444'}; border: 1px solid ${isUnlisted ? 'rgba(245, 158, 11, 0.4)' : 'rgba(239, 68, 68, 0.4)'}; text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isUnlisted ? '🔗 Unlisted Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short'))}</a>` : ''}
               ${renderCommentPinBadge(item)}
             </div>
@@ -2050,6 +2080,7 @@
               <span class="cat-badge">🏛️ Melogam Justice</span>
               <span class="cat-badge" style="background: rgba(255, 184, 0, 0.15); color: #FFB800; border: 1px solid rgba(255, 184, 0, 0.3); font-weight: 700;">🎭 @நம்மஊருடிராமா</span>
               <span class="slot-badge">🕒 9:00 PM IST Daily</span>
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(56, 189, 248, 0.12); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); text-decoration: none;">📂 ${escapeHtml(item.playlist_name)}</a>` : ''}
               ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);'} text-decoration: none; font-weight: 700;">${isPublished ? '▶️ Live Short' : (isScheduled ? '⏳ Scheduled Short' : '▶️ Preview Short')}</a>` : ''}
               ${renderCommentPinBadge(item)}
             </div>
@@ -2244,6 +2275,8 @@ ${item.description}`;
     // Builder: Mindful Palace (@mindfulpalace)
     function buildMindfulPalaceCard(item, isPublished) {
       const ep = item.episode;
+      const isLongForm = item.format === 'longform';
+      const epLabel = item.display_ep || `EPISODE #${String(ep).padStart(2, '0')}`;
       const coverUrl = item.cover_url || '';
       const downloadName = item.cover_filename || `cover_mindful_palace_${String(ep).padStart(3, '0')}.jpg`;
       const isReady = item.status && item.status.includes('READY');
@@ -2256,11 +2289,13 @@ ${item.description}`;
         <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-mindful_palace-${ep}">
           <div class="card-top">
             <div class="card-meta-left">
-              <span class="ep-badge gold" style="background: linear-gradient(135deg, #FFB800, #EC4899); color: #070B11; font-weight: 800;">EPISODE #${String(ep).padStart(2, '0')}</span>
+              <span class="ep-badge gold" style="background: linear-gradient(135deg, ${isLongForm ? '#38BDF8, #818CF8' : '#FFB800, #EC4899'}); color: #070B11; font-weight: 800;">${escapeHtml(epLabel)}</span>
+              ${isLongForm ? '<span class="cat-badge" style="background: rgba(56, 189, 248, 0.18); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.4); font-weight: 700;">🎬 16:9 Long-Form</span>' : ''}
               <span class="cat-badge" style="background: rgba(255, 215, 0, 0.12); color: #FFD700; border: 1px solid rgba(255, 215, 0, 0.3);">🏛️ ${escapeHtml(item.comparison_hook || '')}</span>
               <span class="cat-badge">${escapeHtml(item.theme || '')}</span>
-              <span class="slot-badge">⏱️ ${escapeHtml(String(item.duration_sec || 12))}s • 9:00 PM IST</span>
-              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : (isUnlisted ? 'background: rgba(56, 189, 248, 0.18); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);')} text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled Short' : (isUnlisted ? '🔗 Unlisted Short' : (isPublished ? '▶️ Live Short' : '▶️ Watch Short'))}</a>` : ''}
+              <span class="slot-badge">${escapeHtml(item.slot || `⏱️ ${item.duration_sec || 12}s • 9:00 PM IST`)}</span>
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(56, 189, 248, 0.12); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); text-decoration: none;">📂 ${escapeHtml(item.playlist_name)}</a>` : ''}
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="${isScheduled ? 'background: rgba(245, 158, 11, 0.18); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.4);' : (isUnlisted ? 'background: rgba(56, 189, 248, 0.18); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.4);' : 'background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4);')} text-decoration: none; font-weight: 700;">${isScheduled ? '⏳ Scheduled' : (isUnlisted ? '🔗 Unlisted' : (isPublished ? (isLongForm ? '▶️ Live Video' : '▶️ Live Short') : '▶️ Watch'))}</a>` : ''}
               ${renderCommentPinBadge(item)}
             </div>
             <label class="status-check-label ${isPublished ? 'checked' : ''}">
@@ -2296,6 +2331,14 @@ ${item.description}`;
               <button class="btn-master-packet" onclick="copyCardField('mindful_palace', ${ep}, 'mindful_full_packet', this)" style="margin-top: 10px;">
                 🏛️ 1-Click Copy Mindful Palace Packet (Title + Desc + Tags + Comment)
               </button>
+
+              <details class="field-drawer" style="margin-top: 8px;">
+                <summary>
+                  <span>View Description, Tags &amp; Pinned Comment</span>
+                  <span>▾</span>
+                </summary>
+                <div class="field-drawer-body"><b>Description:</b><br>${escapeHtml(item.description)}<br><br><b>Tags:</b><br>${escapeHtml(item.tags)}<br><br><b>Pinned Comment:</b><br>${escapeHtml(item.pinned_comment)}</div>
+              </details>
 
               ${cp ? (() => {
                 const cpOpts = cp.poll_options || [];
@@ -2340,6 +2383,74 @@ ${item.description}`;
                   </div>` : ''}
                 </div>`;
               })() : ''}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    // Builder: NxtGen School (@NxtGenSchool)
+    function buildNxtGenSchoolCard(item, isPublished) {
+      const ep = item.episode;
+      const coverUrl = item.cover_url || '';
+      const downloadName = item.cover_filename || `cover_nxtgen_school_ep${String(ep).padStart(2, '0')}.jpg`;
+      const isReady = item.status && item.status.includes('READY');
+      const isScheduled = item.status && item.status.includes('SCHEDULED');
+
+      return `
+        <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-nxtgen_school-${ep}">
+          <div class="card-top">
+            <div class="card-meta-left">
+              <span class="ep-badge" style="background: linear-gradient(135deg, #4F008C, #FF375E); color: #FFF; font-weight: 800;">${escapeHtml(item.display_ep || `EP #${String(ep).padStart(2, '0')}`)}</span>
+              <span class="cat-badge" style="background: rgba(255, 55, 94, 0.16); color: #FF6B8A; border: 1px solid rgba(255, 55, 94, 0.4); font-weight: 700;">🎵 ${escapeHtml(item.category || 'RHYME & SONG')}</span>
+              <span class="cat-badge" style="background: rgba(0, 210, 255, 0.14); color: #00D2FF; border: 1px solid rgba(0, 210, 255, 0.35);">🎓 ${escapeHtml(item.age_group || 'Pre-K • KG • Grade 1–2')}</span>
+              <span class="slot-badge">🎬 ${escapeHtml(item.slot || '16:9 Classroom')}</span>
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(56, 189, 248, 0.12); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); text-decoration: none;">📂 ${escapeHtml(item.playlist_name)}</a>` : ''}
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none;">${isScheduled ? '⏳ Scheduled' : '▶️ Live Video'}</a>` : ''}
+              ${renderCommentPinBadge(item)}
+            </div>
+            <label class="status-check-label ${isPublished ? 'checked' : ''}">
+              <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('nxtgen_school', ${ep})">
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
+            </label>
+          </div>
+
+          <div class="card-grid">
+            <div class="media-box">
+              <div class="preview-thumb-wrap">
+                ${coverUrl ? `<img src="${coverUrl}" alt="NxtGen School Ep ${ep} Cover" loading="lazy">` : `<div class="thumb-placeholder"><span>🎓</span><span>NxtGen Ep ${ep}</span></div>`}
+              </div>
+              ${coverUrl ? `<a href="${coverUrl}" download="${downloadName}" class="btn-download-direct">⬇️ Download Thumbnail</a>` : ''}
+              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isReady ? 'var(--green)' : 'var(--amber)'}; font-weight: 700;">${isReady ? '✅ 16:9 Classroom Master Ready' : '⏳ In Production'}</div>
+            </div>
+
+            <div class="content-box">
+              ${item.actions ? `
+              <div style="background: rgba(79, 0, 140, 0.18); border: 1px solid rgba(255, 209, 102, 0.3); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;">
+                <div style="font-size: 12px; color: #FFD166; font-weight: 700; margin-bottom: 4px;">🌟 CLASSROOM ACTIONS:</div>
+                <div style="font-size: 13px; color: #F1F5F9; line-height: 1.4;">${escapeHtml(item.actions)}</div>
+              </div>` : ''}
+
+              <h2 class="card-title-text">${escapeHtml(item.title)}</h2>
+
+              <div class="actions-grid">
+                <button class="btn-copy gold" onclick="copyCardField('nxtgen_school', ${ep}, 'title', this)">📋 Copy Title</button>
+                <button class="btn-copy cyan" onclick="copyCardField('nxtgen_school', ${ep}, 'description', this)">📝 Copy Description</button>
+                <button class="btn-copy" onclick="copyCardField('nxtgen_school', ${ep}, 'tags', this)">🏷️ Copy Tags</button>
+                <button class="btn-copy magenta" onclick="copyCardField('nxtgen_school', ${ep}, 'pinned_comment', this)">💬 Copy Pinned Comment</button>
+              </div>
+
+              <button class="btn-master-packet" style="background: linear-gradient(135deg, rgba(79, 0, 140, 0.45), rgba(255, 55, 94, 0.35)); border-color: #FF375E; margin-top: 10px;" onclick="copyCardField('nxtgen_school', ${ep}, 'nxtgen_full_packet', this)">
+                🎓 1-Click Copy NxtGen School Packet (Title + Desc + Tags + Comment)
+              </button>
+
+              <details class="field-drawer" style="margin-top: 8px;">
+                <summary>
+                  <span>View Description, Tags &amp; Pinned Comment</span>
+                  <span>▾</span>
+                </summary>
+                <div class="field-drawer-body"><b>Description:</b><br>${escapeHtml(item.description)}<br><br><b>Tags:</b><br>${escapeHtml(item.tags)}<br><br><b>Pinned Comment:</b><br>${escapeHtml(item.pinned_comment)}</div>
+              </details>
             </div>
           </div>
         </article>
@@ -2452,6 +2563,10 @@ ${item.description}`;
         case 'mindful_full_packet':
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
           label = 'Full Mindful Palace Packet';
+          break;
+        case 'nxtgen_full_packet':
+          text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
+          label = 'Full NxtGen School Packet';
           break;
         case 'community_post': {
           const cp = item.community_post || {};
@@ -2738,6 +2853,7 @@ ${item.description}`;
       if (document.getElementById('count-motivation')) document.getElementById('count-motivation').textContent = (catalog.motivation_tales || []).length;
       if (document.getElementById('count-mindful-palace')) document.getElementById('count-mindful-palace').textContent = (catalog.mindful_palace || []).length;
       if (document.getElementById('count-comic')) document.getElementById('count-comic').textContent = (catalog.comic_tales || []).length;
+      if (document.getElementById('count-nxtgen-school')) document.getElementById('count-nxtgen-school').textContent = (catalog.nxtgen_school || []).length;
       if (document.getElementById('count-two-seconds')) document.getElementById('count-two-seconds').textContent = (catalog.two_seconds || []).length;
       if (document.getElementById('count-sidisha')) document.getElementById('count-sidisha').textContent = (catalog.sid_isha || []).length;
       if (document.getElementById('count-inkling')) document.getElementById('count-inkling').textContent = (catalog.inkling_ig || []).length;
@@ -2745,7 +2861,7 @@ ${item.description}`;
 
       // Hash Routing for Direct Links (e.g., #two_seconds, #motivation_tales, #mindful_palace, #comic_tales)
       const hash = (window.location.hash || '').replace('#', '').trim().toLowerCase();
-      const validSuites = ['sarav_ai', 'sarav_trends', 'the_loop', 'motivation_tales', 'mindful_palace', 'two_seconds', 'comic_tales', 'sid_isha', 'inkling_ig', 'sarav_playlists', 'studio_apps'];
+      const validSuites = ['sarav_ai', 'sarav_trends', 'the_loop', 'motivation_tales', 'mindful_palace', 'nxtgen_school', 'two_seconds', 'comic_tales', 'sid_isha', 'inkling_ig', 'sarav_playlists', 'studio_apps'];
       if (hash && validSuites.includes(hash)) {
         currentSuite = hash;
         document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));

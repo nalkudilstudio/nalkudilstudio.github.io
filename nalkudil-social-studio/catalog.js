@@ -5851,14 +5851,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🌊✦\nWhat hard stone in your life is your patience slowly reshaping right now?",
       "cover_url": "assets/the_loop/cover_tale_070.jpg",
       "cover_filename": "cover_tale_070.jpg",
-      "status": "READY 🚀",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_070_river_carves_hard_stone_master.mp4"
     },
     {
       "episode": 71,
@@ -5874,14 +5875,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🏴‍☠️✦\nWas the buried treasure a trap, or a reminder of what greed does to freedom?",
       "cover_url": "assets/the_loop/cover_tale_071.jpg",
       "cover_filename": "cover_tale_071.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_071_we_found_buried_treasure_master.mp4"
     },
     {
       "episode": 72,
@@ -5897,14 +5899,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🎂✦\nWhat wish was made by the wind on that lonely birthday cake?",
       "cover_url": "assets/the_loop/cover_tale_072.jpg",
       "cover_filename": "cover_tale_072.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLGod06q62ML0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Heartbreaking 8-Word Stories | Loss & Nostalgia",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_072_birthday_cake_had_candles_master.mp4"
     },
     {
       "episode": 73,
@@ -5920,14 +5923,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 🪙✦\nHave you ever tried to let go of a dream, only for destiny to follow you anyway?",
       "cover_url": "assets/the_loop/cover_tale_073.jpg",
       "cover_filename": "cover_tale_073.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_073_i_threw_coin_away_master.mp4"
     },
     {
       "episode": 74,
@@ -5943,14 +5947,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🌅✦\nWhy does the darkest hour always arrive right before the light breaks through?",
       "cover_url": "assets/the_loop/cover_tale_074.jpg",
       "cover_filename": "cover_tale_074.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_074_the_night_grew_darker_master.mp4"
     },
     {
       "episode": 75,
@@ -5966,14 +5971,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the loop reset on the first watch? 🛗✦\nIf the building had no basement, where was the elevator taking them?",
       "cover_url": "assets/the_loop/cover_tale_075.jpg",
       "cover_filename": "cover_tale_075.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_075_the_elevator_went_down_master.mp4"
     },
     {
       "episode": 76,
@@ -5989,14 +5995,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the twist before the loop snapped back? 🕰️✦\nCan a single smile truly decide the next fifty years of your life?",
       "cover_url": "assets/the_loop/cover_tale_076.jpg",
       "cover_filename": "cover_tale_076.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Love & Silent Goodbyes | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLR9g7dI8ZMx0",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Love & Silent Goodbyes | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_076_one_smile_across_room_master.mp4"
     },
     {
       "episode": 77,
@@ -6012,14 +6019,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🐺✦\nWho drew the map you are following... and do they truly have your safety in mind?",
       "cover_url": "assets/the_loop/cover_tale_077.jpg",
       "cover_filename": "cover_tale_077.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_077_the_map_promised_safety_master.mp4"
     },
     {
       "episode": 78,
@@ -6035,14 +6043,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you spot where the story reset into the loop? 🚉✦\nDo we spend so much time rushing for the next train that we miss the life on the platform?",
       "cover_url": "assets/the_loop/cover_tale_078.jpg",
       "cover_filename": "cover_tale_078.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Hope, Courage & Rebirth | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLFHCY47lRvH4",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Hope, Courage & Rebirth | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_078_we_ran_for_trains_master.mp4"
     },
     {
       "episode": 79,
@@ -6058,14 +6067,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact frame the loop reset? 💾✦\nIf human consciousness is uploaded to code, what happens when the power shuts off?",
       "cover_url": "assets/the_loop/cover_tale_079.jpg",
       "cover_filename": "cover_tale_079.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLWoVZdxSkuGw",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Mind-Bending Sci-Fi & Paradoxes | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_079_he_uploaded_his_mind_master.mp4"
     },
     {
       "episode": 80,
@@ -6081,14 +6091,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact second the story looped? 🛣️✦\nWhen your road keeps going but the car stops, what drives you forward?",
       "cover_url": "assets/the_loop/cover_tale_080.jpg",
       "cover_filename": "cover_tale_080.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "READY TO PUBLISH 🚀",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
       "mood_playlist_url": "https://www.youtube.com/playlist?list=PLU4K-iVBBNoQ",
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
+      "video_path": "inkling_tales/shorts/inkling_tale_080_the_car_stopped_here_master.mp4"
     },
     {
       "episode": 81,

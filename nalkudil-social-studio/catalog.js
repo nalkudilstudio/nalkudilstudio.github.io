@@ -2839,9 +2839,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 71",
@@ -5920,9 +5920,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 72,
@@ -12632,9 +12632,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 5,
@@ -15877,8 +15877,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 16,
@@ -19243,9 +19243,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
       "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"

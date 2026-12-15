@@ -2763,9 +2763,9 @@ window.PUBLISHING_CATALOG = {
       "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0",
       "views": null,
       "view_count": null,
-      "comment_pinned": false,
-      "comment_posted": false,
-      "comment_status": "missing"
+      "comment_pinned": true,
+      "comment_posted": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 69",
@@ -2798,7 +2798,10 @@ window.PUBLISHING_CATALOG = {
       "cluster_playlist_name": "Cluster 7: Enterprise AI & Copilots (Ep 61–70)",
       "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0",
       "youtube_id": "bgFk3vTMVVo",
-      "youtube_url": "https://youtube.com/shorts/bgFk3vTMVVo"
+      "youtube_url": "https://youtube.com/shorts/bgFk3vTMVVo",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 70",
@@ -2823,7 +2826,7 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Model abstraction gateways standardize API interfaces, allowing seamless routing and failover across OpenAI, Anthropic, Google, and open-source models.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 71 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 70/100\n\nIn Day 70 on Vendor Lock-in, how can organizations protect against proprietary model vendor lock-in?\n\nA) Abstract model calls behind standardized gateways (LiteLLM, MCP)\nB) Rewrite every internal software application from scratch every six months\nC) Never use any artificial intelligence tools or cloud computing services\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Model abstraction gateways standardize API interfaces, allowing seamless routing and failover across OpenAI, Anthropic, Google, and open-source models.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 71 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "SCHEDULED 📅",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 70 / 100: Vendor Lock-in — (Day 70/100) The Hidden Cost of Betting on One AI Provider\n\nDive into today's bite-sized AI architecture breakdown! We unpack Vendor Lock-in with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 70 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
@@ -2832,7 +2835,13 @@ window.PUBLISHING_CATALOG = {
       "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0",
       "youtube_id": "KKyo2KZPVgo",
       "youtube_url": "https://youtube.com/shorts/KKyo2KZPVgo",
-      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 71",
@@ -5853,10 +5862,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/lr-s82OjgJk",
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
+      "comment_pinned": true,
       "views": null,
       "view_count": null,
-      "comment_status": "commented"
+      "comment_status": "pinned"
     },
     {
       "episode": 70,
@@ -5896,7 +5905,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🏴‍☠️✦\nWas the buried treasure a trap, or a reminder of what greed does to freedom?",
       "cover_url": "assets/the_loop/cover_tale_071.jpg",
       "cover_filename": "cover_tale_071.jpg",
-      "status": "SCHEDULED 📅",
+      "status": "PUBLISHED",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5907,7 +5916,13 @@ window.PUBLISHING_CATALOG = {
       "video_path": "inkling_tales/shorts/inkling_tale_071_we_found_buried_treasure_master.mp4",
       "youtube_id": "Clznhzvyq70",
       "youtube_url": "https://youtube.com/shorts/Clznhzvyq70",
-      "scheduled_date": "Dec 15, 2026 (12:30 PM IST)"
+      "scheduled_date": "Dec 15, 2026 (12:30 PM IST)",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 72,
@@ -12605,7 +12620,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "டிராபிக்ல வண்டி ஓட்டும்போது ரீல்ஸ் ஸ்க்ரோல் பண்றவங்களுக்கு இந்த தண்டனை சரியா? 📱⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nஉங்க ஏரியாவுலயும் இந்த மாதிரி ஆட்கள் இருக்காங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_004.jpg",
       "cover_filename": "cover_comic_004.jpg",
-      "status": "SCHEDULED 📅",
+      "status": "PUBLISHED",
       "note": "Master V6 Definitive Release delivered to Telegram @SaravMPBot",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
@@ -12613,7 +12628,13 @@ window.PUBLISHING_CATALOG = {
       "slug": "traffic_reels_addict",
       "youtube_id": "o27aDOhg-Fw",
       "youtube_url": "https://youtube.com/shorts/o27aDOhg-Fw",
-      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 5,
@@ -12724,9 +12745,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "slug": "double_parking_gate_blocker",
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 10,
@@ -15816,11 +15837,11 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ZK86X4qMjeI",
       "youtube_url": "https://youtube.com/shorts/ZK86X4qMjeI",
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
+      "comment_posted": true,
+      "comment_pinned": true,
       "views": null,
       "view_count": null,
-      "comment_status": "missing"
+      "comment_status": "pinned"
     },
     {
       "episode": 15,
@@ -15846,12 +15867,18 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED 📅",
+      "status": "PUBLISHED",
       "playlist_name": "Heal By Words ✨",
       "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
       "youtube_id": "E2CwsE-VM24",
       "youtube_url": "https://youtube.com/shorts/E2CwsE-VM24",
-      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 16,
@@ -18061,9 +18088,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"
     },
@@ -19210,15 +19237,15 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_051_motivation_discipline_obsession_day_30_master.mp4",
       "cover_filename": null,
       "cover_url": "assets/mindful_palace/cover_mindful_palace_051.jpg",
-      "status": "SCHEDULED 📅",
+      "status": "PUBLISHED",
       "youtube_id": "n5aVcLJg-bQ",
       "youtube_url": "https://youtube.com/shorts/n5aVcLJg-bQ",
-      "views": 0,
-      "view_count": 0,
-      "target_drop": "Priority Outlier 🚀 (9:00 PM IST)",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "none",
+      "comment_status": "missing",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
       "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"

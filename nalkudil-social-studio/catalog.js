@@ -2754,8 +2754,8 @@ window.PUBLISHING_CATALOG = {
       "status": "PUBLISHED",
       "whatsapp_post": "Day 68 / 100: AI ROI — (Day 68/100) How Companies Know If AI Is Actually Worth It\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI ROI with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 68 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
-      "youtube_id": "bgFk3vTMVVo",
-      "youtube_url": "https://youtube.com/shorts/bgFk3vTMVVo",
+      "youtube_id": "rYo30xcqTtU",
+      "youtube_url": "https://youtube.com/shorts/rYo30xcqTtU",
       "target_drop": "PUBLISHED ✅",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
       "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
@@ -2790,13 +2790,15 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Technology is rarely the sole blocker; successful transformation requires reskilling employees, transparent communication, and redesigning roles around AI leverage.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 70 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 69/100\n\nIn Day 69 on AI Change Management, what is the primary cultural barrier to organizational AI adoption?\n\nA) Employee fear of obsolescence and lack of continuous workflow training\nB) Hardware limitations preventing modern laptops from accessing web browsers\nC) Enterprise databases being fundamentally unable to store textual records\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Technology is rarely the sole blocker; successful transformation requires reskilling employees, transparent communication, and redesigning roles around AI leverage.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 70 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 69 / 100: AI Change Management — (Day 69/100) Why AI Rollouts Fail Even With Great Tech\n\nDive into today's bite-sized AI architecture breakdown! We unpack AI Change Management with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 69 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
       "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
       "cluster_playlist_name": "Cluster 7: Enterprise AI & Copilots (Ep 61–70)",
-      "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0"
+      "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0",
+      "youtube_id": "bgFk3vTMVVo",
+      "youtube_url": "https://youtube.com/shorts/bgFk3vTMVVo"
     },
     {
       "day": "Day 70",
@@ -2821,13 +2823,16 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Model abstraction gateways standardize API interfaces, allowing seamless routing and failover across OpenAI, Anthropic, Google, and open-source models.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 71 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 70/100\n\nIn Day 70 on Vendor Lock-in, how can organizations protect against proprietary model vendor lock-in?\n\nA) Abstract model calls behind standardized gateways (LiteLLM, MCP)\nB) Rewrite every internal software application from scratch every six months\nC) Never use any artificial intelligence tools or cloud computing services\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Model abstraction gateways standardize API interfaces, allowing seamless routing and failover across OpenAI, Anthropic, Google, and open-source models.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 71 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "SCHEDULED 📅",
       "whatsapp_post": "Day 70 / 100: Vendor Lock-in — (Day 70/100) The Hidden Cost of Betting on One AI Provider\n\nDive into today's bite-sized AI architecture breakdown! We unpack Vendor Lock-in with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 70 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
       "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
       "cluster_playlist_name": "Cluster 7: Enterprise AI & Copilots (Ep 61–70)",
-      "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0"
+      "cluster_playlist_url": "https://www.youtube.com/playlist?list=PLTKtOafnU0u0",
+      "youtube_id": "KKyo2KZPVgo",
+      "youtube_url": "https://youtube.com/shorts/KKyo2KZPVgo",
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
     },
     {
       "day": "Day 71",
@@ -5891,7 +5896,7 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "Did you catch the exact moment the story looped? 🏴‍☠️✦\nWas the buried treasure a trap, or a reminder of what greed does to freedom?",
       "cover_url": "assets/the_loop/cover_tale_071.jpg",
       "cover_filename": "cover_tale_071.jpg",
-      "status": "READY TO PUBLISH 🚀",
+      "status": "SCHEDULED 📅",
       "master_playlist": "Inkling Tales: 8-Word Stories | Complete Series",
       "master_playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
       "mood_playlist": "Dark Twists & Mysteries | 8-Word Stories",
@@ -5899,7 +5904,10 @@ window.PUBLISHING_CATALOG = {
       "playlists_to_select": "1. Inkling Tales: 8-Word Stories | Complete Series\n2. Dark Twists & Mysteries | 8-Word Stories",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
       "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY",
-      "video_path": "inkling_tales/shorts/inkling_tale_071_we_found_buried_treasure_master.mp4"
+      "video_path": "inkling_tales/shorts/inkling_tale_071_we_found_buried_treasure_master.mp4",
+      "youtube_id": "Clznhzvyq70",
+      "youtube_url": "https://youtube.com/shorts/Clznhzvyq70",
+      "scheduled_date": "Dec 15, 2026 (12:30 PM IST)"
     },
     {
       "episode": 72,
@@ -12597,12 +12605,15 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "டிராபிக்ல வண்டி ஓட்டும்போது ரீல்ஸ் ஸ்க்ரோல் பண்றவங்களுக்கு இந்த தண்டனை சரியா? 📱⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nஉங்க ஏரியாவுலயும் இந்த மாதிரி ஆட்கள் இருக்காங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_004.jpg",
       "cover_filename": "cover_comic_004.jpg",
-      "status": "READY 🚀",
+      "status": "SCHEDULED 📅",
       "note": "Master V6 Definitive Release delivered to Telegram @SaravMPBot",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
       "case_number": 4,
-      "slug": "traffic_reels_addict"
+      "slug": "traffic_reels_addict",
+      "youtube_id": "o27aDOhg-Fw",
+      "youtube_url": "https://youtube.com/shorts/o27aDOhg-Fw",
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
     },
     {
       "episode": 5,
@@ -15835,9 +15846,12 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY 🚀",
+      "status": "SCHEDULED 📅",
       "playlist_name": "Heal By Words ✨",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
+      "youtube_id": "E2CwsE-VM24",
+      "youtube_url": "https://youtube.com/shorts/E2CwsE-VM24",
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
     },
     {
       "episode": 16,
@@ -19196,9 +19210,9 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_051_motivation_discipline_obsession_day_30_master.mp4",
       "cover_filename": null,
       "cover_url": "assets/mindful_palace/cover_mindful_palace_051.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED 📅",
+      "youtube_id": "n5aVcLJg-bQ",
+      "youtube_url": "https://youtube.com/shorts/n5aVcLJg-bQ",
       "views": 0,
       "view_count": 0,
       "target_drop": "Priority Outlier 🚀 (9:00 PM IST)",
@@ -19206,7 +19220,8 @@ window.PUBLISHING_CATALOG = {
       "comment_pinned": false,
       "comment_status": "none",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
+      "scheduled_date": "Dec 15, 2026 (9:00 PM IST)"
     },
     {
       "episode": 52,

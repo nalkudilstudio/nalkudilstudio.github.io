@@ -2866,11 +2866,16 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 RAG is ideal for dynamic knowledge retrieval. Fine-tuning is used to instill specialized formatting, dialect, domain jargon, or classification patterns.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 72 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 71/100\n\nIn Day 71 on Fine-tuning, when should you choose fine-tuning over Retrieval-Augmented Generation?\n\nA) To adapt model style, specialized syntax, or domain tone rather than facts\nB) Whenever you need to add dynamic, frequently changing product catalogs\nC) To reduce initial engineering setup time from weeks down to a few minutes\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 RAG is ideal for dynamic knowledge retrieval. Fine-tuning is used to instill specialized formatting, dialect, domain jargon, or classification patterns.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 72 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 71 / 100: Fine-tuning — (Day 71/100) Teaching AI YOUR Specific Knowledge & Tone\n\nDive into today's bite-sized AI architecture breakdown! We unpack Fine-tuning with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 71 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
+      "youtube_id": "zJQk6tO843Q",
+      "youtube_url": "https://youtube.com/shorts/zJQk6tO843Q",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 72",

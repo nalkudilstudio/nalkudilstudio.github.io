@@ -2875,7 +2875,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/zJQk6tO843Q",
       "views": null,
       "view_count": null,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 72",

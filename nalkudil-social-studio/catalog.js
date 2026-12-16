@@ -5951,7 +5951,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/oP2pAZ1tCB0",
       "views": null,
       "view_count": null,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 73,
@@ -12723,7 +12726,10 @@ window.PUBLISHING_CATALOG = {
       "target_drop": "PUBLISHED ✅",
       "views": null,
       "slug": "triple_riding_speedster",
-      "view_count": null
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 9,
@@ -15917,7 +15923,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/pPjkoQuaOvU",
       "views": null,
       "view_count": null,
-      "target_drop": "PUBLISHED ✅"
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 17,
@@ -19290,9 +19299,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "none",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"
     },

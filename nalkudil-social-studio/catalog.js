@@ -2903,7 +2903,7 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 LoRA decomposes weight updates into two small low-rank matrices (A and B), updating less than 1% of parameters while preserving the pre-trained foundation.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 73 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 72/100\n\nIn Day 72 on LoRA, why is Low-Rank Adaptation (LoRA) dramatically cheaper than full fine-tuning?\n\nA) Freezes base weights and trains small low-rank adapter matrices\nB) Deletes 90% of model layers to run training on low-power smartphone chips\nC) Replaces neural backpropagation with simple linear regression calculations\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 LoRA decomposes weight updates into two small low-rank matrices (A and B), updating less than 1% of parameters while preserving the pre-trained foundation.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 73 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 72 / 100: LoRA — (Day 72/100) Train AI on a Laptop With 1% of the Weights: LoRA\n\nDive into today's bite-sized AI architecture breakdown! We unpack LoRA with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 72 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
@@ -2911,7 +2911,12 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "ancO-Hz1eAs",
       "youtube_url": "https://youtube.com/shorts/ancO-Hz1eAs",
       "video_filename": "SIGMA_BYTE_72_How_to_Fine_Tune_AI_Witho.mp4",
-      "target_drop": "Thu, Dec 17 @ 9:00 PM IST"
+      "target_drop": "PUBLISHED ✅",
+      "views": null,
+      "view_count": null,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "day": "Day 73",
@@ -12709,15 +12714,19 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "ஃப்ரீ லெஃப்ட் திரும்புற வழியில காரை குறுக்க நிறுத்துறவங்களுக்கு இந்த தண்டனை சரியா? 🛑⚖️👇\n👍 100% சரிதான், இதுதான் சரியான பாடம்!\n🔥 இதைவிட கடுமையான தண்டனை வேணும்!\n\nநீங்களும் இந்த மாதிரி வழியில மாட்டி நின்னிருக்கீங்களா? கமெண்ட்ல சொல்லுங்க! 💬\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_006.jpg",
       "cover_filename": "cover_comic_006.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
       "case_number": 6,
       "youtube_id": "WtuvUKPUJYk",
       "youtube_url": "https://youtube.com/shorts/WtuvUKPUJYk",
-      "target_drop": "Thu, Dec 17 @ 9:00 PM IST",
+      "target_drop": "PUBLISHED ✅",
       "views": null,
-      "slug": "blocking_free_left"
+      "slug": "blocking_free_left",
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": false,
+      "comment_status": "commented"
     },
     {
       "episode": 7,
@@ -15970,12 +15979,17 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "playlist_name": "Heal By Words ✨",
       "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
       "youtube_id": "RhJJN6Uvq-c",
       "youtube_url": "https://youtube.com/shorts/RhJJN6Uvq-c",
-      "target_drop": "Thu, Dec 17 @ 9:00 PM IST"
+      "target_drop": "PUBLISHED ✅",
+      "views": null,
+      "view_count": null,
+      "comment_posted": false,
+      "comment_pinned": false,
+      "comment_status": "missing"
     },
     {
       "episode": 18,
@@ -19349,15 +19363,15 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_053_waiting_for_perfect_vs_starting_messy_master.mp4",
       "cover_filename": null,
       "cover_url": "assets/mindful_palace/cover_mindful_palace_053.jpg",
-      "status": "SCHEDULED ⏳",
+      "status": "PUBLISHED",
       "youtube_id": "td8EYOhrn3A",
       "youtube_url": "https://youtube.com/shorts/td8EYOhrn3A",
-      "views": 0,
-      "view_count": 0,
-      "target_drop": "Thu, Dec 17 @ 9:00 PM IST",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
       "comment_pinned": false,
-      "comment_status": "none",
+      "comment_status": "missing",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"
     }

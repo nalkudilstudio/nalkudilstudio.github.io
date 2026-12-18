@@ -2941,11 +2941,16 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 Quantization compresses weights from 16-bit floats to 4-bit integers, cutting VRAM requirements by 70%+ so large models fit on consumer GPUs with negligible quality loss.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 74 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 73/100\n\nIn Day 73 on Quantization, what is the trade-off when quantizing a model from FP16 to 4-bit INT4?\n\nA) Dramatically reduced VRAM and faster inference with minimal loss\nB) Increased memory consumption but higher numerical floating-point precision\nC) Complete elimination of all attention mechanisms in favor of lookup tables\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 Quantization compresses weights from 16-bit floats to 4-bit integers, cutting VRAM requirements by 70%+ so large models fit on consumer GPUs with negligible quality loss.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 74 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 73 / 100: Quantization — (Day 73/100) How to Shrink Giant AI Models to Phone Size: Quantization\n\nDive into today's bite-sized AI architecture breakdown! We unpack Quantization with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 73 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
+      "youtube_id": "7mW2b1sinyY",
+      "youtube_url": "https://youtube.com/shorts/7mW2b1sinyY",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅"
     },
     {
       "day": "Day 74",
@@ -16015,10 +16020,14 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY 🚀",
-      "target_drop": "Day 18 21:00 IST",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "playlist_name": "Heal By Words ✨",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
+      "youtube_id": "UX42-2B_fy8",
+      "youtube_url": "https://youtube.com/shorts/UX42-2B_fy8",
+      "views": null,
+      "view_count": null
     },
     {
       "episode": 19,
@@ -18172,12 +18181,12 @@ window.PUBLISHING_CATALOG = {
       "video_filename": "mindful_palace_019_1130_pm_phone_vs_pillow_4lane_master.mp4",
       "cover_filename": null,
       "cover_url": "assets/mindful_palace/cover_mindful_palace_019.jpg",
-      "status": "READY 🚀",
-      "youtube_id": null,
-      "youtube_url": null,
-      "views": 0,
-      "view_count": 0,
-      "target_drop": "Ready in Buffer 🚀 (9:00 PM IST)",
+      "status": "PUBLISHED",
+      "youtube_id": "_9MDKxNXwyg",
+      "youtube_url": "https://youtube.com/shorts/_9MDKxNXwyg",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "none",
@@ -19370,8 +19379,8 @@ window.PUBLISHING_CATALOG = {
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented",
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"
     }

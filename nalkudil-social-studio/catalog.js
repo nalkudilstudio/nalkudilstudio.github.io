@@ -13103,14 +13103,18 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_karma_court_case_021_wrong_indicator_rider.jpg",
       "cover_filename": "cover_karma_court_case_021_wrong_indicator_rider.jpg",
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
       "case_number": 21,
-      "target_drop": "TO BE CREATED 📝",
-      "youtube_url": null,
-      "youtube_id": null,
-      "views": null
+      "target_drop": "PUBLISHED ✅",
+      "youtube_url": "https://youtube.com/shorts/c3VdM6Pw_xo",
+      "youtube_id": "c3VdM6Pw_xo",
+      "views": null,
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 22,

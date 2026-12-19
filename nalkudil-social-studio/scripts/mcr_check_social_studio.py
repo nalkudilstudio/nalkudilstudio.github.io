@@ -181,7 +181,7 @@ try {
     vm.runInContext(appJs, sandbox);
 
     const catalog = sandbox.window.PUBLISHING_CATALOG;
-    const suites = ['sarav_ai', 'sarav_trends', 'the_loop', 'sid_isha', 'inkling_ig', 'comic_tales', 'motivation_tales', 'two_seconds', 'mindful_palace', 'nxtgen_school', 'studio_apps'];
+    const suites = ['sarav_ai', 'sarav_trends', 'the_loop', 'sid_isha', 'inkling_ig', 'comic_tales', 'motivation_tales', 'two_seconds', 'mindful_palace', 'nxtgen_school', 'factu_blastu', 'studio_apps'];
 
     let totalCards = 0;
     let totalCopyButtons = 0;
@@ -202,6 +202,7 @@ try {
             else if (suite === 'two_seconds') cardHtml = sandbox.buildTwoSecondsCard(item, false);
             else if (suite === 'mindful_palace') cardHtml = sandbox.buildMindfulPalaceCard(item, false);
             else if (suite === 'nxtgen_school') cardHtml = sandbox.buildNxtGenSchoolCard(item, false);
+            else if (suite === 'factu_blastu') cardHtml = sandbox.buildFactuBlastuCard(item, false);
             else if (suite === 'studio_apps') cardHtml = sandbox.buildStudioAppCard(item, false);
 
             // Extract all onclick attributes

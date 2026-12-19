@@ -961,6 +961,10 @@
         <span>🎓 NxtGen School</span>
         <span class="tab-count" id="count-nxtgen-school">1</span>
       </button>
+      <button class="nav-tab-btn" onclick="switchSuite('factu_blastu', this)">
+        <span>🤯 Factu Blastu</span>
+        <span class="tab-count" id="count-factu-blastu">16</span>
+      </button>
       <button class="nav-tab-btn" onclick="switchSuite('sarav_trends', this)">
         <span>⚡ Tech Radar Trends</span>
         <span class="tab-count" id="count-trends">6</span>
@@ -1044,7 +1048,7 @@
     const catalog = window.PUBLISHING_CATALOG || { sarav_ai: [], the_loop: [], sid_isha: [], inkling_ig: [] };
 
     // Published Checklists (persisted in localStorage with version migration)
-    const CATALOG_VERSION = '2026-12-13-v1';
+    const CATALOG_VERSION = '2026-12-19-v1';
     const storageKeys = {
       sarav_ai: 'nss_published_sarav_ai',
       the_loop: 'nss_published_the_loop',
@@ -1056,6 +1060,7 @@
       motivation_tales: 'nss_published_motivation_tales',
       mindful_palace: 'nss_published_mindful_palace',
       nxtgen_school: 'nss_published_nxtgen_school',
+      factu_blastu: 'nss_published_factu_blastu',
       studio_apps: 'nss_published_studio_apps'
     };
 
@@ -1186,7 +1191,7 @@
 
       const pubItems = items.filter(x => x.status === 'PUBLISHED');
       if (comBadge) {
-        if (currentSuite === 'sid_isha' || currentSuite === 'inkling_ig') {
+        if (currentSuite === 'sid_isha' || currentSuite === 'inkling_ig' || currentSuite === 'factu_blastu') {
           comBadge.style.display = 'none';
         } else {
           const commentedCount = pubItems.filter(x => x.comment_status === 'commented' || x.comment_status === 'pinned').length;
@@ -1359,6 +1364,18 @@
           { id: 'scheduled', label: '⏳ Scheduled' },
           { id: 'published', label: '✅ Published' }
         );
+      } else if (currentSuite === 'factu_blastu') {
+        const fbCount = (catalog.factu_blastu || []).length;
+        chips.push(
+          { id: 'all', label: `All (${fbCount})` },
+          { id: 'ready', label: '🚀 Ready' },
+          { id: 'to_be_created', label: '📝 To Be Created' },
+          { id: 'published', label: '✅ Published' },
+          { id: 'cat_history', label: '⏳ History' },
+          { id: 'cat_science', label: '🚀 Science & Space' },
+          { id: 'cat_culture', label: '🛕 Culture' },
+          { id: 'cat_tech', label: '🤖 Tech & AI' }
+        );
       } else if (currentSuite === 'two_seconds') {
         const tsCount = (catalog.two_seconds || []).length;
         chips.push(
@@ -1498,6 +1515,14 @@
           if (currentFilter === 'shorts' && item.format === 'longform') return false;
           if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
           if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
+        } else if (currentSuite === 'factu_blastu') {
+          const cat = (item.category || '').toUpperCase();
+          if (currentFilter === 'ready' && !(item.status && item.status.includes('READY'))) return false;
+          if (currentFilter === 'to_be_created' && !(item.status && item.status.includes('TO BE CREATED'))) return false;
+          if (currentFilter === 'cat_history' && !cat.includes('HISTORY')) return false;
+          if (currentFilter === 'cat_science' && !cat.includes('SCIENCE')) return false;
+          if (currentFilter === 'cat_culture' && !cat.includes('CULTURE')) return false;
+          if (currentFilter === 'cat_tech' && !cat.includes('TECH')) return false;
         } else if (currentSuite === 'comic_tales') {
           const cat = item.category || '';
           if (currentFilter === 'scheduled' && !(item.status && item.status.includes('SCHEDULED'))) return false;
@@ -1585,6 +1610,8 @@
           cardHtml = buildMindfulPalaceCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'nxtgen_school') {
           cardHtml = buildNxtGenSchoolCard(item, pubSet.has(item.episode));
+        } else if (currentSuite === 'factu_blastu') {
+          cardHtml = buildFactuBlastuCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'comic_tales') {
           cardHtml = buildComicTalesCard(item, pubSet.has(item.episode));
         } else if (currentSuite === 'two_seconds') {
@@ -2457,6 +2484,75 @@ ${item.description}`;
       `;
     }
 
+    // Builder: Factu Blastu (@factublastu)
+    function buildFactuBlastuCard(item, isPublished) {
+      const ep = item.episode;
+      const coverUrl = item.cover_url || '';
+      const downloadName = item.cover_filename || `cover_factublastu_ep${String(ep).padStart(2, '0')}.jpg`;
+      const isReady = item.status && item.status.includes('READY');
+      const isScheduled = item.status && item.status.includes('SCHEDULED');
+
+      return `
+        <article class="pub-card ${isPublished ? 'is-published' : ''}" id="card-factu_blastu-${ep}">
+          <div class="card-top">
+            <div class="card-meta-left">
+              <span class="ep-badge" style="background: linear-gradient(135deg, #5514B4, #7B2CBF); color: #FFE600; font-weight: 800; border: 1px solid rgba(255, 230, 0, 0.4);">${escapeHtml(item.display_ep || `EP #${String(ep).padStart(2, '0')}`)}</span>
+              <span class="cat-badge" style="background: rgba(85, 20, 180, 0.25); color: #FFE600; border: 1px solid rgba(255, 230, 0, 0.45); font-weight: 800;">⚡ ${escapeHtml(item.pill || '')}</span>
+              <span class="cat-badge" style="background: rgba(0, 229, 255, 0.14); color: #00E5FF; border: 1px solid rgba(0, 229, 255, 0.35);">${escapeHtml(item.category || 'FACTU BLASTU')}</span>
+              <span class="slot-badge">📱 ${escapeHtml(item.slot || '9:16 Reels')}</span>
+              ${item.version ? `<span class="cat-badge" style="background: rgba(46, 196, 182, 0.14); color: #2EC4B6; border: 1px solid rgba(46, 196, 182, 0.35);">${escapeHtml(item.version)}</span>` : ''}
+              ${item.playlist_name ? `<a href="${item.playlist_url || '#'}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(255, 55, 94, 0.12); color: #FF6B8A; border: 1px solid rgba(255, 55, 94, 0.35); text-decoration: none;">📂 ${escapeHtml(item.playlist_name)}</a>` : ''}
+              ${item.youtube_url ? `<a href="${item.youtube_url}" target="_blank" rel="noopener" class="cat-badge" style="background: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.4); text-decoration: none;">${isScheduled ? '⏳ Scheduled' : '▶️ Live Video'}</a>` : ''}
+              ${renderCommentPinBadge(item)}
+            </div>
+            <label class="status-check-label ${isPublished ? 'checked' : ''}">
+              <input type="checkbox" ${isPublished ? 'checked' : ''} onchange="togglePublishStatus('factu_blastu', ${ep})">
+              <span class="status-text">${formatItemStatusText(item, isPublished)}</span>
+            </label>
+          </div>
+
+          <div class="card-grid">
+            <div class="media-box">
+              <div class="preview-thumb-wrap">
+                ${coverUrl ? `<img src="${coverUrl}" alt="Factu Blastu Ep ${ep} Cover" loading="lazy">` : `<div class="thumb-placeholder"><span>🤯</span><span>Factu Ep ${ep}</span></div>`}
+              </div>
+              ${coverUrl ? `<a href="${coverUrl}" download="${downloadName}" class="btn-download-direct">⬇️ Download Cover</a>` : ''}
+              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isReady ? 'var(--green)' : 'var(--amber)'}; font-weight: 700;">${isReady ? `✅ ${escapeHtml(item.video_filename || '9:16 Master Ready')}` : '⏳ Pending Voiceover'}</div>
+            </div>
+
+            <div class="content-box">
+              ${item.hook ? `
+              <div style="background: rgba(85, 20, 180, 0.22); border: 1px solid rgba(255, 230, 0, 0.3); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;">
+                <div style="font-size: 11.5px; color: #FFE600; font-weight: 800; margin-bottom: 4px;">🔥 TANGLISH HOOK:</div>
+                <div style="font-size: 13px; color: #F1F5F9; line-height: 1.4;">${escapeHtml(item.hook)}</div>
+              </div>` : ''}
+
+              <h2 class="card-title-text">${escapeHtml(item.title)}</h2>
+
+              <div class="actions-grid">
+                <button class="btn-copy gold" onclick="copyCardField('factu_blastu', ${ep}, 'title', this)">📋 Copy Title</button>
+                <button class="btn-copy cyan" onclick="copyCardField('factu_blastu', ${ep}, 'description', this)">📝 Copy Caption / Desc</button>
+                <button class="btn-copy" onclick="copyCardField('factu_blastu', ${ep}, 'tags', this)">🏷️ Copy Tags</button>
+                <button class="btn-copy magenta" onclick="copyCardField('factu_blastu', ${ep}, 'pinned_comment', this)">💬 Copy Pinned Comment</button>
+              </div>
+
+              <button class="btn-master-packet" style="background: linear-gradient(135deg, rgba(85, 20, 180, 0.72), rgba(255, 55, 94, 0.45)); border-color: #FFE600; margin-top: 10px;" onclick="copyCardField('factu_blastu', ${ep}, 'factu_full_packet', this)">
+                🤯 1-Click Copy Factu Blastu Packet (Title + Caption + Tags + Comment)
+              </button>
+
+              <details class="field-drawer" style="margin-top: 8px;">
+                <summary>
+                  <span>View Caption / Desc, Tags &amp; Pinned Comment</span>
+                  <span>▾</span>
+                </summary>
+                <div class="field-drawer-body"><b>Caption / Description:</b><br>${escapeHtml(item.description)}<br><br><b>Tags:</b><br>${escapeHtml(item.tags)}<br><br><b>Pinned Comment:</b><br>${escapeHtml(item.pinned_comment)}</div>
+              </details>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
     // Builder: Studio Apps Portfolio
     function buildStudioAppCard(item, isPublished) {
       const id = item.id;
@@ -2567,6 +2663,10 @@ ${item.description}`;
         case 'nxtgen_full_packet':
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
           label = 'Full NxtGen School Packet';
+          break;
+        case 'factu_full_packet':
+          text = `TITLE:\n${item.title || ''}\n\nCAPTION / DESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
+          label = 'Full Factu Blastu Packet';
           break;
         case 'community_post': {
           const cp = item.community_post || {};
@@ -2854,6 +2954,7 @@ ${item.description}`;
       if (document.getElementById('count-mindful-palace')) document.getElementById('count-mindful-palace').textContent = (catalog.mindful_palace || []).length;
       if (document.getElementById('count-comic')) document.getElementById('count-comic').textContent = (catalog.comic_tales || []).length;
       if (document.getElementById('count-nxtgen-school')) document.getElementById('count-nxtgen-school').textContent = (catalog.nxtgen_school || []).length;
+      if (document.getElementById('count-factu-blastu')) document.getElementById('count-factu-blastu').textContent = (catalog.factu_blastu || []).length;
       if (document.getElementById('count-two-seconds')) document.getElementById('count-two-seconds').textContent = (catalog.two_seconds || []).length;
       if (document.getElementById('count-sidisha')) document.getElementById('count-sidisha').textContent = (catalog.sid_isha || []).length;
       if (document.getElementById('count-inkling')) document.getElementById('count-inkling').textContent = (catalog.inkling_ig || []).length;
@@ -2861,7 +2962,7 @@ ${item.description}`;
 
       // Hash Routing for Direct Links (e.g., #two_seconds, #motivation_tales, #mindful_palace, #comic_tales)
       const hash = (window.location.hash || '').replace('#', '').trim().toLowerCase();
-      const validSuites = ['sarav_ai', 'sarav_trends', 'the_loop', 'motivation_tales', 'mindful_palace', 'nxtgen_school', 'two_seconds', 'comic_tales', 'sid_isha', 'inkling_ig', 'sarav_playlists', 'studio_apps'];
+      const validSuites = ['sarav_ai', 'sarav_trends', 'the_loop', 'motivation_tales', 'mindful_palace', 'nxtgen_school', 'factu_blastu', 'two_seconds', 'comic_tales', 'sid_isha', 'inkling_ig', 'sarav_playlists', 'studio_apps'];
       if (hash && validSuites.includes(hash)) {
         currentSuite = hash;
         document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));

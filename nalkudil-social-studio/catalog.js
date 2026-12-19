@@ -13196,9 +13196,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "VJt7T51xB1g",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 25,
@@ -16080,9 +16080,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/8YnaRSMZolw",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 20,
@@ -18248,9 +18248,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k"
     },

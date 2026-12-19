@@ -2978,11 +2978,19 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 MoE architectures (like Mixtral or Grok) route each token to top-K experts, giving the model massive parameter capacity while computing only a fraction per forward pass.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 75 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 74/100\n\nIn Day 74 on Mixture of Experts, how does a Mixture of Experts (MoE) model achieve high capacity with low compute?\n\nA) A router dynamically activates a subset of specialist experts per token\nB) Every expert processes every single token simultaneously in parallel\nC) Model merges all expert layers into a single small dense checkpoint\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 MoE architectures (like Mixtral or Grok) route each token to top-K experts, giving the model massive parameter capacity while computing only a fraction per forward pass.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 75 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 74 / 100: Mixture of Experts — (Day 74/100) Why Modern AI Uses Multiple Mini-Brains: MoE\n\nDive into today's bite-sized AI architecture breakdown! We unpack Mixture of Experts with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 74 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
+      "youtube_id": "6bcUMG1ezuA",
+      "youtube_url": "https://youtube.com/shorts/6bcUMG1ezuA",
+      "views": null,
+      "view_count": null,
+      "target_drop": "PUBLISHED ✅",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 75",
@@ -13188,11 +13196,18 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_comic_001.jpg",
       "cover_filename": "cover_comic_024.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
       "case_number": 24,
-      "target_drop": "TO BE CREATED 📝"
+      "target_drop": "PUBLISHED ✅",
+      "youtube_id": "VJt7T51xB1g",
+      "youtube_url": "https://youtube.com/shorts/VJt7T51xB1g",
+      "views": null,
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 25,
@@ -17261,8 +17276,8 @@ window.PUBLISHING_CATALOG = {
       "views": 62,
       "view_count": 62,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 102,
@@ -17291,9 +17306,9 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "🛡️ Have you ever lost people the moment you started setting boundaries? Share below 👇\nSubscribe to @mindfulpalace for more.",
       "views": 3,
       "view_count": 3,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 103,

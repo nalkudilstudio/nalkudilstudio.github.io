@@ -959,7 +959,7 @@
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('nxtgen_school', this)">
         <span>🎓 NxtGen School</span>
-        <span class="tab-count" id="count-nxtgen-school">1</span>
+        <span class="tab-count" id="count-nxtgen-school">6</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('factu_blastu', this)">
         <span>🤯 Factu Blastu</span>
@@ -2448,7 +2448,7 @@ ${item.description}`;
                 ${coverUrl ? `<img src="${coverUrl}" alt="NxtGen School Ep ${ep} Cover" loading="lazy">` : `<div class="thumb-placeholder"><span>🎓</span><span>NxtGen Ep ${ep}</span></div>`}
               </div>
               ${coverUrl ? `<a href="${coverUrl}" download="${downloadName}" class="btn-download-direct">⬇️ Download Thumbnail</a>` : ''}
-              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isReady ? 'var(--green)' : 'var(--amber)'}; font-weight: 700;">${isReady ? '✅ 16:9 Classroom Master Ready' : '⏳ In Production'}</div>
+              <div style="margin-top: 6px; text-align: center; font-size: 11px; color: ${isReady ? 'var(--green)' : 'var(--amber)'}; font-weight: 700;">${isReady ? (item.format === 'shorts' ? '✅ 9:16 Shorts Master Ready' : '✅ 16:9 Classroom Master Ready') : '⏳ In Production'}</div>
             </div>
 
             <div class="content-box">
@@ -2465,6 +2465,7 @@ ${item.description}`;
                 <button class="btn-copy cyan" onclick="copyCardField('nxtgen_school', ${ep}, 'description', this)">📝 Copy Description</button>
                 <button class="btn-copy" onclick="copyCardField('nxtgen_school', ${ep}, 'tags', this)">🏷️ Copy Tags</button>
                 <button class="btn-copy magenta" onclick="copyCardField('nxtgen_school', ${ep}, 'pinned_comment', this)">💬 Copy Pinned Comment</button>
+                ${item.education_problems ? `<button class="btn-copy" style="border-color: #10B981; color: #34D399;" onclick="copyCardField('nxtgen_school', ${ep}, 'education_problems', this)">📚 Copy Education Problems</button>` : ''}
               </div>
 
               <button class="btn-master-packet" style="background: linear-gradient(135deg, rgba(79, 0, 140, 0.45), rgba(255, 55, 94, 0.35)); border-color: #FF375E; margin-top: 10px;" onclick="copyCardField('nxtgen_school', ${ep}, 'nxtgen_full_packet', this)">
@@ -2476,7 +2477,7 @@ ${item.description}`;
                   <span>View Description, Tags &amp; Pinned Comment</span>
                   <span>▾</span>
                 </summary>
-                <div class="field-drawer-body"><b>Description:</b><br>${escapeHtml(item.description)}<br><br><b>Tags:</b><br>${escapeHtml(item.tags)}<br><br><b>Pinned Comment:</b><br>${escapeHtml(item.pinned_comment)}</div>
+                <div class="field-drawer-body"><b>Description:</b><br>${escapeHtml(item.description)}<br><br><b>Tags:</b><br>${escapeHtml(item.tags)}<br><br><b>Pinned Comment:</b><br>${escapeHtml(item.pinned_comment)}${item.education_problems ? `<br><br><b>Education → Problems (YouTube Studio):</b><br>${escapeHtml(item.education_problems)}` : ''}</div>
               </details>
             </div>
           </div>
@@ -2660,8 +2661,12 @@ ${item.description}`;
           text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
           label = 'Full Mindful Palace Packet';
           break;
+        case 'education_problems':
+          text = item.education_problems || '';
+          label = 'Education Problems';
+          break;
         case 'nxtgen_full_packet':
-          text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}`;
+          text = `TITLE:\n${item.title || ''}\n\nDESCRIPTION:\n${item.description || ''}\n\nTAGS:\n${item.tags || ''}\n\nPINNED COMMENT:\n${item.pinned_comment || ''}${item.education_problems ? `\n\nEDUCATION PROBLEMS:\n${item.education_problems}` : ''}`;
           label = 'Full NxtGen School Packet';
           break;
         case 'factu_full_packet':

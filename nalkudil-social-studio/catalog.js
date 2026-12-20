@@ -4394,8 +4394,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented",
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Inkling Tales: 8-Word Stories | Complete Series",
       "playlist_url": "https://www.youtube.com/playlist?list=PLcHWWWwKKWjY"
     },

@@ -955,7 +955,7 @@
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('comic_tales', this)">
         <span>⚖️ Karma Court</span>
-        <span class="tab-count" id="count-comic">50</span>
+        <span class="tab-count" id="count-comic">101</span>
       </button>
       <button class="nav-tab-btn" onclick="switchSuite('nxtgen_school', this)">
         <span>🎓 NxtGen School</span>
@@ -1038,7 +1038,7 @@
   <button class="btn-scroll-top" id="btn-scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top">↑</button>
 
   <!-- Load Data -->
-  <script src="catalog.js?v=2026-12-20-v1"></script>
+  <script src="catalog.js?v=2026-12-20-v2"></script>
 
   <script>
     // State
@@ -1048,7 +1048,7 @@
     const catalog = window.PUBLISHING_CATALOG || { sarav_ai: [], the_loop: [], sid_isha: [], inkling_ig: [] };
 
     // Published Checklists (persisted in localStorage with version migration)
-    const CATALOG_VERSION = '2026-12-20-v1';
+    const CATALOG_VERSION = '2026-12-20-v2';
     const storageKeys = {
       sarav_ai: 'nss_published_sarav_ai',
       the_loop: 'nss_published_the_loop',

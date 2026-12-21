@@ -1,24 +1,24 @@
 {
   "status": "success",
-  "as_of_market_date": "17/12/2026",
-  "last_updated_utc": "2026-12-18T17:28:29.151624+00:00",
-  "formatted_ist": "18 Dec 2026, 10:58 PM IST",
+  "as_of_market_date": "18/12/2026",
+  "last_updated_utc": "2026-12-21T16:53:16.187646+00:00",
+  "formatted_ist": "21 Dec 2026, 10:23 PM IST",
   "source": "IBJA Benchmark (India Bullion and Jewellers Association)",
   "currency": "INR",
   "gold": {
-    "24k_per_gram": 12554.8,
-    "22k_per_gram": 11500.2,
-    "18k_per_gram": 9416.1,
-    "14k_per_gram": 7344.6,
-    "sovereign_8g_22k": 92001.6
+    "24k_per_gram": 12497.4,
+    "22k_per_gram": 11447.6,
+    "18k_per_gram": 9373.1,
+    "14k_per_gram": 7311.0,
+    "sovereign_8g_22k": 91580.8
   },
   "silver": {
-    "fine_999_per_gram": 149.27,
-    "fine_999_per_kg": 149272.0,
-    "sterling_925_per_gram": 138.07
+    "fine_999_per_gram": 147.33,
+    "fine_999_per_kg": 147330.0,
+    "sterling_925_per_gram": 136.28
   },
   "platinum": {
-    "950_per_gram": 4486.66
+    "950_per_gram": 4604.46
   },
   "diamond_benchmark": {
     "vvs_ef_per_carat": 125000.0,

@@ -3025,9 +3025,9 @@ window.PUBLISHING_CATALOG = {
       "youtube_url": "https://youtube.com/shorts/K9MQIstDP3g",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 76",
@@ -3061,7 +3061,10 @@ window.PUBLISHING_CATALOG = {
       "youtube_id": "2-oSQAPA4Oc",
       "youtube_url": "https://youtube.com/shorts/2-oSQAPA4Oc",
       "views": null,
-      "view_count": null
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "day": "Day 77",
@@ -13216,9 +13219,9 @@ window.PUBLISHING_CATALOG = {
       "video_file": "namma_ooru_drama/karma_court/shorts/karma_court_case_023_friday_459_meeting_master_v9.mp4",
       "cover_file": "assets/comic_tales/cover_karma_court_case_023_friday_459_meeting.jpg",
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 24,
@@ -17544,10 +17547,17 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY 🚀",
-      "target_drop": "Day 21 21:00 IST",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "playlist_name": "Heal By Words ✨",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
+      "youtube_id": "lHU8x-iH2m4",
+      "youtube_url": "https://youtube.com/shorts/lHU8x-iH2m4",
+      "views": null,
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 22,
@@ -19145,9 +19155,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
       "display_ep": "Ep 21 (V2 Feel)",
@@ -20289,9 +20299,9 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "1 = Still waiting for closure, 2 = Discipline mode on",
       "views": null,
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "none",
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned",
       "day": "Ep 1 (V2 Feel)",
       "audio_track": "track_03_blackout_dark_phonk.mp3",
       "community_post": null

@@ -3052,12 +3052,16 @@ window.PUBLISHING_CATALOG = {
         "explanation": "Spot on if you picked Option 1! 🎯 DeepMind's Chinchilla demonstrated that for compute-optimal training, parameter count and training token volume should double equally, proving earlier models were undertrained.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 77 drops tomorrow at 6 PM! 🚀",
         "full_text": "🗳️ COMMUNITY POLL • Day 76/100\n\nIn Day 76 on Scaling Laws, what do Chinchilla scaling laws state regarding optimal compute allocation?\n\nA) Model parameter count and token volume must scale in equal proportion\nB) Model parameter size should always scale 10x faster than tokens\nC) Compute should be allocated entirely to increasing attention layer count\n\n👉 Drop your explanation in the comments below!\n\n💡 EXPLANATION:\nSpot on if you picked Option 1! 🎯 DeepMind's Chinchilla demonstrated that for compute-optimal training, parameter count and training token volume should double equally, proving earlier models were undertrained.\n\n📌 Bookmark the '100 Days of Learning AI' playlist & subscribe to @iamsaravofficial — Day 77 drops tomorrow at 6 PM! 🚀"
       },
-      "status": "READY 🚀",
+      "status": "PUBLISHED",
       "whatsapp_post": "Day 76 / 100: Scaling Laws — (Day 76/100) The Secret Equation That Predicts How Smart AI Gets\n\nDive into today's bite-sized AI architecture breakdown! We unpack Scaling Laws with clear intuition and zero fluff.\n\n🎬 Watch the visual breakdown:\n[PASTE_YOUTUBE_SHORT_LINK_HERE]\n\n🗳️ Test your knowledge (Day 76 Quiz):\n[PASTE_COMMUNITY_POST_LINK_HERE]\n\n🔔 Subscribe to @iamsaravofficial for daily zero-cost enterprise AI architectures at 6 PM IST!",
       "slot": "21:00 IST (9:00 PM IST — Daily Sarav × AI)",
       "playlist_name": "100 Days of Learning AI | Sigma Byte",
       "playlist_url": "https://www.youtube.com/playlist?list=PLet1KBv_sfbY",
-      "target_drop": "READY 🚀"
+      "target_drop": "PUBLISHED ✅",
+      "youtube_id": "2-oSQAPA4Oc",
+      "youtube_url": "https://youtube.com/shorts/2-oSQAPA4Oc",
+      "views": null,
+      "view_count": null
     },
     {
       "day": "Day 77",
@@ -17513,8 +17517,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 21,
@@ -20266,10 +20270,10 @@ window.PUBLISHING_CATALOG = {
       "mood_palette": "guilt_wound",
       "duration_sec": 15,
       "slot": "9:16 Split-Mood • 15s • V2 Feel",
-      "status": "READY 🚀",
-      "target_drop": "READY 🚀 (V2 Feel Master)",
-      "youtube_id": "",
-      "youtube_url": "",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
+      "youtube_id": "n4pt_w2aH1U",
+      "youtube_url": "https://youtube.com/shorts/n4pt_w2aH1U",
       "cover_url": "assets/mindful_palace/cover_mindful_palace_001.jpg",
       "cover_filename": "cover_mindful_palace_001.jpg",
       "video_filename": "mindful_palace_001_v2_feel_closure_vs_discipline_are_you_still_waitin_master.mp4",
@@ -20283,8 +20287,8 @@ window.PUBLISHING_CATALOG = {
       "description": "Closure will NOT rebuild you. Discipline will.\n\nWaiting on answers keeps you chained. Discipline locks the door and builds.\n\n1 = Still waiting for closure, 2 = Discipline mode on\nSubscribe to @mindfulpalace for daily mindset resets.\n\n#Shorts #MindfulPalace #Mindset #Discipline #SelfGrowth",
       "tags": "mindful palace, @mindfulpalace, mindset, discipline, self growth, mental strength, closure vs discipline, waiting for closure, shorts, daily mindset reset",
       "pinned_comment": "1 = Still waiting for closure, 2 = Discipline mode on",
-      "views": 0,
-      "view_count": 0,
+      "views": null,
+      "view_count": null,
       "comment_posted": false,
       "comment_pinned": false,
       "comment_status": "none",

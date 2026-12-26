@@ -1,5 +1,1357 @@
 // Nalkudil Social Studio — Master Publishing Catalog (Synced Dec 06, 2026)
 window.PUBLISHING_CATALOG = {
+  "simple_mindset": [
+    {
+      "episode": 1,
+      "display_ep": "EP #01",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "DON'T FOLLOW THE CROWD",
+      "title": "1 Million Blindfolded vs 1 Awake: Would You Turn Around? #Shorts",
+      "description": "1 Million Blindfolded vs 1 Awake: Would You Turn Around?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: DON'T FOLLOW THE CROWD\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (DON'T FOLLOW THE CROWD)",
+      "lines": [
+        "A million people walking blindfolded into the dark—just because everyone else is.",
+        "Until one stops. Takes off the blindfold. And realizes the cliff is straight ahead.",
+        "He doesn't argue. He just turns around, taps a few shoulders, and starts running toward the light.",
+        "Because the crowd isn't always right. Sometimes it takes just one person..."
+      ],
+      "visual_beats": [
+        "0-3s: Wide dark desert, endless grey blindfolded figures marching right toward shadow pit",
+        "3-7s: Milo stops, pulls off amber blindfold, sees cliff edge",
+        "7-12s: Milo taps two figures; all three turn bright white and sprint left toward light",
+        "12-15s: Camera pulls back to wide desert valley loop"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_001.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 2,
+      "display_ep": "EP #02",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "WHEN LIFE BRINGS AN ARMY",
+      "title": "Facing a Giant Army vs Choosing Peace: Who Wins Life? #Shorts",
+      "description": "Facing a Giant Army vs Choosing Peace: Who Wins Life?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: WHEN LIFE BRINGS AN ARMY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (WHEN LIFE BRINGS AN ARMY)",
+      "lines": [
+        "Life puts a giant army in front of you—waiting for you to panic and fight.",
+        "Most people swing back and burn out before the battle even begins.",
+        "The peaceful mind smiles, says Hakuna Matata, and walks straight into the opposite direction—where life actually is.",
+        "You don't have to fight every battle. Not every army deserves your energy..."
+      ],
+      "visual_beats": [
+        "0-3s: White figure faces towering army labeled STRESS, DRAMA, FEAR, DOUBT",
+        "3-7s: Ghost silhouette punches army, bounces back exhausted (BURNOUT)",
+        "7-12s: Amber bubble HAKUNA MATATA; figure turns 180° onto glowing path PEACE",
+        "12-15s: Smooth horizontal pan back to army"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_002.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 3,
+      "display_ep": "EP #03",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "MONEY vs HARD WORK | PICK IN 2 SEC",
+      "title": "Money vs Hard Work: Who Clears All 4 Obstacles? #Shorts",
+      "description": "Money vs Hard Work: Who Clears All 4 Obstacles?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: MONEY vs HARD WORK | PICK IN 2 SEC\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (MONEY vs HARD WORK | PICK IN 2 SEC)",
+      "lines": [
+        "Money vs Hard Work—four obstacles. Who actually reaches the finish line?",
+        "Money rockets up the stairs—runs out of fuel. Pays three guys to smash the boulder. Wears a steel suit across the fire.",
+        "Then stacks cash to jump the final wall—and runs dry. Hard Work climbs, breaks, crosses, and vaults it alone.",
+        "Shortcuts expire. Character doesn't. That's why in the end, it's always..."
+      ],
+      "visual_beats": [
+        "0-3s: Split gauntlet: top MONEY with suitcase, bottom HARD WORK empty-handed",
+        "3-7s: MONEY rockets out of fuel, hires 3 figures, wears steel suit; HARD WORK climbs, breaks, leaps",
+        "7-12s: MONEY stacks cash at wall and fails ($0); HARD WORK vaults wall to amber spotlight",
+        "12-15s: Zoom out back to gauntlet start line"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_003.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 4,
+      "display_ep": "EP #04",
+      "format": "obstacle_journey",
+      "duration_sec": 15,
+      "hook_text": "DISCIPLINE vs DISTRACTION",
+      "title": "Discipline vs Distraction: Who Wins On Graduation Day? #Shorts",
+      "description": "Discipline vs Distraction: Who Wins On Graduation Day?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: DISCIPLINE vs DISTRACTION\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (DISCIPLINE vs DISTRACTION)",
+      "lines": [
+        "Every morning on the road to your dream, Distraction tries to pull you off track.",
+        "Endless videos. Loud gossip. Cheap highs. Quick money. Everything whispers, just five minutes.",
+        "Discipline doesn't look left. Doesn't look right. Just keeps walking until the campus gates turn into a gold medal.",
+        "The temptations are loud—but the finish line is yours. Remember..."
+      ],
+      "visual_beats": [
+        "0-3s: Road leading to glowing COLLEGE arch; white figure walks straight",
+        "3-7s: Glowing icons reach out: VIDEOS, TALKS, ALCOHOL, QUICK MONEY",
+        "7-12s: Road turns into convocation stage; figure receives amber GOLD MEDAL",
+        "12-15s: Gold medal expands into circular wipe back to college road"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_004.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 5,
+      "display_ep": "EP #05",
+      "format": "x_vs_y_reveal",
+      "duration_sec": 15,
+      "hook_text": "HARD vs SMART",
+      "title": "Hard Work vs Smart Work: What Looks Like Luck? #Shorts",
+      "description": "Hard Work vs Smart Work: What Looks Like Luck?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: HARD vs SMART\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (HARD vs SMART)",
+      "lines": [
+        "One sweats all day stabbing the water with a single arrow. The other sets multiple lines and nets.",
+        "From a distance, Hard Work looks up at the winner on the podium and thinks, must be nice to be lucky.",
+        "Pan left—and you see the thousand quiet steps nobody clapped for.",
+        "Start today. Next month. Next year. Because your future self is waiting on..."
+      ],
+      "visual_beats": [
+        "0-3s: Split pond: left stabbing with arrow (CATCH: 1), right multiple rods/net (CATCH: 24)",
+        "3-7s: Hard work sees winner on podium, thought bubble LUCKY...",
+        "7-12s: Camera pans left showing 1,000 hidden glowing steps: TODAY, NEXT MONTH, NEXT YEAR",
+        "12-15s: Zoom down final step back into pond edge"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_005.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 6,
+      "display_ep": "EP #06",
+      "format": "rewind_reveal",
+      "duration_sec": 15,
+      "hook_text": "LUCKY vs DISCIPLINED",
+      "title": "They Called Him 'Lucky' Until You See His 4 AM #Shorts",
+      "description": "They Called Him 'Lucky' Until You See His 4 AM\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: LUCKY vs DISCIPLINED\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (LUCKY vs DISCIPLINED)",
+      "lines": [
+        "Dad and son watch a billionaire step off a private jet. He was just born lucky, the dad sighs.",
+        "Rewind the clock. 4 AM paper routes on a bicycle. Studying past midnight. State first. Engineering. Management.",
+        "Today he's CEO of the world's number one company—flying home with his physical AI robot, Milo.",
+        "People only see the jet. They never count the 4 AMs. Next time you think someone's lucky..."
+      ],
+      "visual_beats": [
+        "0-3s: Dad & son watch billionaire exit private jet on TV (BORN LUCKY)",
+        "3-8s: Rewind: 4 AM paper cycle, studying, STATE 1ST, engineering, management",
+        "8-12s: CEO leaves #1 company skyscraper, boards jet with physical AI robot MILO",
+        "12-15s: Zoom back into TV screen"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_006.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 7,
+      "display_ep": "EP #07",
+      "format": "x_vs_y_arena",
+      "duration_sec": 28,
+      "hook_text": "DAY 1 vs DAY 365 | 1/MONTH vs DAILY 7 PM",
+      "title": "Day 1 vs Day 365: 1 Video/Month vs Daily at 7 PM #Shorts",
+      "description": "Day 1 vs Day 365: 1 Video/Month vs Daily at 7 PM\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: DAY 1 vs DAY 365 | 1/MONTH vs DAILY 7 PM\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (DAY 1 vs DAY 365 | 1/MONTH vs DAILY 7 PM)",
+      "lines": [
+        "Day one. Two creators start a new channel, both facing hurdles.",
+        "One waits for perfection—one video a month. The other posts daily at 7 PM. Ten subs in Jan, a hundred in Feb, ten thousand in March, a hundred thousand by April.",
+        "By December, perfection leaves five subscribers. Hard work, self-trust, and consistency reach a hundred million across three hundred sixty-five videos.",
+        "Because every hundred-million-subscriber journey begins on..."
+      ],
+      "visual_beats": [
+        "0-4.45s: Day 1 (Jan 1, 2027): Two creators launch new YouTube channels facing hurdles; Left chases perfection, Right starts small",
+        "4.45-15.45s: Left posts 1 video/month; Right posts daily at 7:00 PM: JAN 10 -> FEB 100 -> MAR 10,000 -> APR 1,00,000 subs",
+        "15.45-25.15s: Day 365 (Dec 2027): Left stays at 5 SUBS; Right stands atop glowing amber summit with 365 VIDEOS | 100M SUBS",
+        "25.15-27.00s: Glowing 7 PM upload portal fades cleanly back into Jan 1, 2027 Day 1 starting line"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_007.jpg",
+      "status": "READY ✅",
+      "slot": "⏱️ 28s • Jan 1, 2027 Debut"
+    },
+    {
+      "episode": 8,
+      "display_ep": "EP #08",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "BOSS vs LEADER",
+      "title": "Boss vs Leader: Who Actually Moves The Team? #Shorts",
+      "description": "Boss vs Leader: Who Actually Moves The Team?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: BOSS vs LEADER\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (BOSS vs LEADER)",
+      "lines": [
+        "Same giant boulder. Same hill. Two completely different ways to lead.",
+        "The boss sits on top cracking a whip—and the team drags slower every step.",
+        "The leader jumps off, puts a shoulder on the rope up front—and the whole team climbs faster than ever.",
+        "Titles command fear. Action commands respect. Look closely at the difference between..."
+      ],
+      "visual_beats": [
+        "0-3s: Split hill with heavy boulder and 3 workers pulling ropes",
+        "3-8s: Top: BOSS sits on boulder barking orders, progress 12%",
+        "8-12s: Bottom: LEADER pulls front rope with team in amber glow, reaches 100%",
+        "12-15s: Pan back down slope to start"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_008.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 9,
+      "display_ep": "EP #09",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "ACTION vs PERFECTION",
+      "title": "Action Taker vs Perfectionist: Who Actually Flies? #Shorts",
+      "description": "Action Taker vs Perfectionist: Who Actually Flies?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: ACTION vs PERFECTION\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (ACTION vs PERFECTION)",
+      "lines": [
+        "Two builders want to touch the sky. One sketches the blueprint. The other grabs a wrench.",
+        "The action taker builds part by part—crashes, fixes a wing, crashes again, and learns every single time.",
+        "The perfectionist is still tweaking prototype one. Meanwhile, the action taker breaks through the clouds.",
+        "Done and airborne beats perfect on paper. Every flight begins when you choose..."
+      ],
+      "visual_beats": [
+        "0-3s: Split hangar: left drawing blueprint, right hammering boxy plane",
+        "3-8s: Right crashes Trial 1 & 2, rebuilds; left stuck at PROTOTYPE 0.1",
+        "8-12s: Right launches into amber sunrise clouds (AIRBORNE)",
+        "12-15s: Cloud wipe back to blank hangar blueprint"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_009.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 10,
+      "display_ep": "EP #10",
+      "format": "awakening_story",
+      "duration_sec": 15,
+      "hook_text": "99% OF PEOPLE QUIT HERE",
+      "title": "Don't Quit At 99%: You Are Closer Than You Think #Shorts",
+      "description": "Don't Quit At 99%: You Are Closer Than You Think\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: 99% OF PEOPLE QUIT HERE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (99% OF PEOPLE QUIT HERE)",
+      "lines": [
+        "He climbed almost to the top of Mount Kailash—then dropped his bags and sat down exhausted.",
+        "He trained for 99 straight days—and quit one morning before the breakthrough hit.",
+        "Then a quiet spark wakes up inside his chest. He stands, takes one more step—and crests the summit.",
+        "The peak was always ten steps away. Don't stop now—you're..."
+      ],
+      "visual_beats": [
+        "0-3s: Mount Kailash slope, figure drops bags just 1% below ridge",
+        "3-7s: Flash cut: DAY 99 calendar, workout figure stops 1 rep short",
+        "7-12s: Amber spark wakes in chest; figure takes 3 steps to golden summit (DAY 100: WIN)",
+        "12-15s: Sunrise contracts into tiny white dot at mountain base"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_010.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 11,
+      "display_ep": "EP #11",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "INTENSITY vs CONSISTENCY | PICK IN 2 SEC",
+      "title": "Intensity vs Consistency: Who Survives Winter? #Shorts",
+      "description": "Intensity vs Consistency: Who Survives Winter?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: INTENSITY vs CONSISTENCY | PICK IN 2 SEC\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (INTENSITY vs CONSISTENCY | PICK IN 2 SEC)",
+      "lines": [
+        "Two campfires in a freezing night. One burns everything at once. One feeds the flame slowly.",
+        "Intensity looks impressive in hour one—then burns out before midnight.",
+        "Consistency keeps the fire alive until the sun comes up.",
+        "Small daily sparks beat one giant burnout. That's the quiet war between..."
+      ],
+      "visual_beats": [
+        "0-3s: Dark snowy night. Left dumps gasoline on fire (HUGE BLAZE); right places one steady log",
+        "3-8s: Left fire spikes to 100% then crashes to black ash; right glows steady amber",
+        "8-12s: Morning sunrise hits; left is frozen grey, right stands warm with glowing flame",
+        "12-15s: Ember shrinks into a tiny spark, resetting to 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_011.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 12,
+      "display_ep": "EP #12",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "MULTITASKING vs FOCUS",
+      "title": "Multitasking vs Focus: Who Crosses The Bridge? #Shorts",
+      "description": "Multitasking vs Focus: Who Crosses The Bridge?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: MULTITASKING vs FOCUS\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (MULTITASKING vs FOCUS)",
+      "lines": [
+        "Same finish line. One tries to juggle everything. One locks onto a single path.",
+        "Multitasking splits your power into four weak pieces—until you drop the one that matters.",
+        "Focus builds a solid bridge straight across the noise.",
+        "Doing less with full power always wins. Watch the difference between..."
+      ],
+      "visual_beats": [
+        "0-3s: Split chasm. Top juggles 4 glowing balls on broken stepping stones; bottom walks straight line",
+        "3-8s: Top drops phone, laptop, coin balls and wobbles backward; bottom steps steadily in amber",
+        "8-12s: Top falls through cracked gap; bottom crosses solid glowing bridge to trophy",
+        "12-15s: Camera slides left back to bridge edge"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_012.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 13,
+      "display_ep": "EP #13",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "MOTIVATION vs DISCIPLINE",
+      "title": "Motivation vs Discipline: Who Shows Up On Rainy Days? #Shorts",
+      "description": "Motivation vs Discipline: Who Shows Up On Rainy Days?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: MOTIVATION vs DISCIPLINE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (MOTIVATION vs DISCIPLINE)",
+      "lines": [
+        "Everyone loves running in the sunshine. Watch what happens when the storm hits.",
+        "Motivation waits to feel ready. Discipline doesn't ask how it feels.",
+        "By day 100, the storm is gone—and only one of them changed their life.",
+        "Feelings fade with the weather. Standards stay. Remember..."
+      ],
+      "visual_beats": [
+        "0-3s: Split road: bright sun turns into heavy rainstorm. Both figures hold running shoes",
+        "3-8s: MOTIVATION hits snooze under bedsheet when rain starts (0 STEPS); DISCIPLINE laces shoes",
+        "8-12s: Rain clears; DISCIPLINE stands on hilltop (+100 DAYS), MOTIVATION still indoors",
+        "12-15s: Raindrop wipe returns to sunny starting road"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_013.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 14,
+      "display_ep": "EP #14",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "OVERTHINKING vs ACTION | PICK IN 2 SEC",
+      "title": "Overthinking vs Action: Who Climbs Higher? #Shorts",
+      "description": "Overthinking vs Action: Who Climbs Higher?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: OVERTHINKING vs ACTION | PICK IN 2 SEC\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (OVERTHINKING vs ACTION | PICK IN 2 SEC)",
+      "lines": [
+        "Who climbs higher on a hard day—Overthinking or Action? Pick in two seconds.",
+        "Overthinking waits for the perfect plan and trips before it starts. Action falls too—just gets back up.",
+        "Clarity never comes from staring at the stairs. It comes from taking the step.",
+        "Because every hard day comes down to..."
+      ],
+      "visual_beats": [
+        "0-3s: Two figures at base of steep staircase. Counters: 0 vs 0",
+        "3-8s: OVERTHINKING spins beneath swirling question marks (STEP: 2); ACTION trips, stands, climbs",
+        "8-12s: OVERTHINKING fades grey (QUIT); ACTION hits summit step 100 in amber glow",
+        "12-15s: Zoom out back to base of new staircase"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_014.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 15,
+      "display_ep": "EP #15",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "COMFORT vs GROWTH",
+      "title": "Comfort Zone vs Growth Zone: The Safe Cage #Shorts",
+      "description": "Comfort Zone vs Growth Zone: The Safe Cage\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: COMFORT vs GROWTH\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (COMFORT vs GROWTH)",
+      "lines": [
+        "The comfort zone feels warm—until you realize the door locks from the inside.",
+        "Stepping outside feels uncomfortable at first. Your knees shake. The wind pushes back.",
+        "Until one morning you look back—and realize you outgrew the cage forever.",
+        "Stay safe and stay small, or step out and grow. Because..."
+      ],
+      "visual_beats": [
+        "0-3s: Glowing cozy couch inside a dark wire cage labeled COMFORT",
+        "3-8s: Outside figure walks through thorns and wind toward amber light (GROWTH)",
+        "8-12s: Outside figure grows wings/halo on mountain crest; cage figure shrinks slowly",
+        "12-15s: Cage outline zooms back in to 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_015.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 16,
+      "display_ep": "EP #16",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "CHEAP DOPAMINE vs REAL JOY",
+      "title": "Dopamine Trap vs Real Joy: Fast vs Lasting #Shorts",
+      "description": "Dopamine Trap vs Real Joy: Fast vs Lasting\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: CHEAP DOPAMINE vs REAL JOY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (CHEAP DOPAMINE vs REAL JOY)",
+      "lines": [
+        "One chases quick sparks from a glowing screen. One builds something real with two hands.",
+        "Every cheap hit buys ten seconds of numbness—and steals an hour of your future.",
+        "Real joy starts slow—and stays long after the screen goes dark.",
+        "Don't trade your peak for a scroll. Choose between..."
+      ],
+      "visual_beats": [
+        "0-3s: Split graph path: Left chases floating phone sparks; Right builds brick steps",
+        "3-8s: Left spikes high briefly then crashes deeper each scroll (-10, -20, -50)",
+        "8-12s: Right steps smoothly upward into steady golden horizon (+100)",
+        "12-15s: Screen frame shrinks back to starting graph line"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_016.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 17,
+      "display_ep": "EP #17",
+      "format": "reveal_story",
+      "duration_sec": 15,
+      "hook_text": "1% EVERY DAY = 37X",
+      "title": "1% Better Every Day: The Power of Quiet Compounding #Shorts",
+      "description": "1% Better Every Day: The Power of Quiet Compounding\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: 1% EVERY DAY = 37X\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (1% EVERY DAY = 37X)",
+      "lines": [
+        "Day one looks identical. Nobody notices a one-percent upgrade.",
+        "Day thirty looks invisible. That's where most people shrug and stop.",
+        "Wait until day 365—the tiny curve shoots straight through the ceiling.",
+        "Tiny habits don't look loud—until they explode. Just aim for..."
+      ],
+      "visual_beats": [
+        "0-3s: Two parallel lines starting at zero: 1.00 vs 1.01",
+        "3-8s: Calendar flips DAY 30 → DAY 90; lines barely separate",
+        "8-12s: DAY 365 hits; amber curve rockets vertically to 37.78x while grey stays flat",
+        "12-15s: Rocket trail curves smoothly back to Day 1"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_017.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 18,
+      "display_ep": "EP #18",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "EXCUSES vs RESULTS",
+      "title": "Excuses vs Results: Which One Are You Building? #Shorts",
+      "description": "Excuses vs Results: Which One Are You Building?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: EXCUSES vs RESULTS\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (EXCUSES vs RESULTS)",
+      "lines": [
+        "Same pile of problems. Two completely different ways to stack them.",
+        "One stacks every obstacle into a wall of excuses—until he can't see over it.",
+        "The other uses the exact same bricks as steps—and climbs right past them.",
+        "Your problems don't stop you—how you stack them does. Choose..."
+      ],
+      "visual_beats": [
+        "0-3s: Split yard with pile of heavy bricks. Left stacks bricks into a wall; Right builds a bridge",
+        "3-8s: Left labels bricks 'NO TIME', 'TIRED', 'TOO LATE' and traps himself behind wall",
+        "8-12s: Right turns the exact same bricks into stairs and steps over the cliff",
+        "12-15s: Brick drops down into empty yard at 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_018.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 19,
+      "display_ep": "EP #19",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "SILENCE vs REACTING",
+      "title": "Silence vs Noise: Who Wins When Insulted? #Shorts",
+      "description": "Silence vs Noise: Who Wins When Insulted?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: SILENCE vs REACTING\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (SILENCE vs REACTING)",
+      "lines": [
+        "Someone throws anger at your feet, waiting for you to pick it up.",
+        "If you react, you hand them the remote control to your peace.",
+        "Silence doesn't mean you're weak. It means you refuse to wrestle in the mud.",
+        "Keep your peace intact. Next time someone tests you, remember..."
+      ],
+      "visual_beats": [
+        "0-3s: Red stick figure shouts jagged sparks at calm white stick figure",
+        "3-8s: Split outcome: Reactive figure yells back and both burn out in red static",
+        "8-12s: Calm figure holds soft amber shield of silence; red sparks bounce off harmlessly",
+        "12-15s: Calm ripple resets to facing figures"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_019.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 20,
+      "display_ep": "EP #20",
+      "format": "obstacle_journey",
+      "duration_sec": 15,
+      "hook_text": "YOUR LANE vs THEIR LANE",
+      "title": "Comparison Is The Thief: Run Your Own Lane #Shorts",
+      "description": "Comparison Is The Thief: Run Your Own Lane\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: YOUR LANE vs THEIR LANE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (YOUR LANE vs THEIR LANE)",
+      "lines": [
+        "The fastest way to lose your own race is to stare at someone else's clock.",
+        "Every second you measure their mile, you miss the hurdle right under your feet.",
+        "Eyes forward. Your pace. Your season. Your finish line.",
+        "You're only racing who you were yesterday. Stop comparing and stay in..."
+      ],
+      "visual_beats": [
+        "0-3s: Two running tracks. White figure keeps turning head sideways to stare at neighbor lane",
+        "3-8s: Looking sideways makes white figure trip over a tiny hurdle (STUMBLED)",
+        "8-12s: Figure puts blinders on in amber glow, eyes dead ahead, sprints smoothly across finish tape",
+        "12-15s: Finish tape wipes back to starting blocks"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_020.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 21,
+      "display_ep": "EP #21",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "VICTIM vs GROWTH",
+      "title": "Victim Mindset vs Growth Mindset: After A Failure #Shorts",
+      "description": "Victim Mindset vs Growth Mindset: After A Failure\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: VICTIM vs GROWTH\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (VICTIM vs GROWTH)",
+      "lines": [
+        "Life drops the same heavy block on both of them. Watch who stands back up.",
+        "The victim stays on the floor asking, why did this happen to me?",
+        "Growth asks, what can this teach me—and stands right on top of the fall.",
+        "Same failure. Opposite futures. Every setback asks..."
+      ],
+      "visual_beats": [
+        "0-3s: Both figures get knocked flat by a giant block labeled FAILURE",
+        "3-8s: VICTIM lies under block pointing fingers at clouds ('UNFAIR'); grey tint spreads",
+        "8-12s: GROWTH pushes block upright, climbs on top, waves amber flag ('LESSON')",
+        "12-15s: Block tips smoothly back into starting drop"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_021.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 22,
+      "display_ep": "EP #22",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "PAIN OF DISCIPLINE vs REGRET",
+      "title": "Short-Term Pain vs Long-Term Regret: Pick One #Shorts",
+      "description": "Short-Term Pain vs Long-Term Regret: Pick One\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: PAIN OF DISCIPLINE vs REGRET\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (PAIN OF DISCIPLINE vs REGRET)",
+      "lines": [
+        "We all pay a price in life. You just get to pick the weight.",
+        "The pain of discipline feels heavy today—but weighs almost nothing tomorrow.",
+        "The pain of regret feels light today—until it crushes you later.",
+        "Both hurt. One sets you free. Every morning you choose..."
+      ],
+      "visual_beats": [
+        "0-3s: Scale balance holding two weights: tiny amber weight (5 KG) vs massive grey boulder (500 KG)",
+        "3-8s: Top lifts small daily discipline weight; muscles glow stronger each day",
+        "8-12s: Bottom avoids work today; shadow boulder grows massive and crushes future self",
+        "12-15s: Scale tilts smoothly back to neutral"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_022.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 23,
+      "display_ep": "EP #23",
+      "format": "awakening_story",
+      "duration_sec": 15,
+      "hook_text": "THE 2-MINUTE RULE",
+      "title": "Procrastination Monster: Shrink The First Step #Shorts",
+      "description": "Procrastination Monster: Shrink The First Step\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: THE 2-MINUTE RULE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (THE 2-MINUTE RULE)",
+      "lines": [
+        "You don't procrastinate because you're lazy. You freeze because the mountain looks too big.",
+        "Shrink it down to two minutes. Open the page. Lace one shoe. Write one sentence.",
+        "Starting kills the monster faster than motivation ever will.",
+        "Don't climb the whole peak today. Just shrink it and conquer..."
+      ],
+      "visual_beats": [
+        "0-3s: Tiny stick figure stares up at towering giant mountain labeled BIG GOAL",
+        "3-8s: Amber magnifying glass zooms in until mountain disappears—only 1 tiny step visible ('2 MIN')",
+        "8-12s: Momentum wheel spins fast; giant mountain crumbles into easy flat stairs",
+        "12-15s: Camera zooms back out to giant mountain outline"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_023.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 24,
+      "display_ep": "EP #24",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "BOOKS vs SCROLLING",
+      "title": "Reading Books vs Scrolling Feeds: 1 Year Later #Shorts",
+      "description": "Reading Books vs Scrolling Feeds: 1 Year Later\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: BOOKS vs SCROLLING\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (BOOKS vs SCROLLING)",
+      "lines": [
+        "30 minutes every night before sleep. Watch the brain difference one year later.",
+        "Scrolling fills your head with noise you forget by breakfast. Reading builds a map you keep forever.",
+        "One rents your attention. The other compounds your wisdom.",
+        "Thirty minutes tonight changes next year. Choose between..."
+      ],
+      "visual_beats": [
+        "0-3s: Split dark room: Left brain glows small static phone; Right brain glows amber book pages",
+        "3-8s: Left head fills with fading fog/noise; Right head builds connected glowing neural constellation",
+        "8-12s: Right figure holds amber key unlocking door; Left hits snooze again",
+        "12-15s: Clock rewinds smoothly back to 10:00 PM night stand"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_024.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 25,
+      "display_ep": "EP #25",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "OUTGROWING PEOPLE",
+      "title": "Losing Friends When You Level Up: The Staircase Test #Shorts",
+      "description": "Losing Friends When You Level Up: The Staircase Test\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: OUTGROWING PEOPLE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (OUTGROWING PEOPLE)",
+      "lines": [
+        "Start working on yourself—and watch how quiet your circle suddenly becomes.",
+        "Not everyone who started at the bottom wants to climb with you.",
+        "Keep climbing anyway. The right people are already waiting on the floor you're heading toward.",
+        "Don't shrink to stay invited. Keep climbing until you understand..."
+      ],
+      "visual_beats": [
+        "0-3s: Group of 4 white stick figures laughing at ground level",
+        "3-8s: One figure steps up glowing stairs; 2 stay seated shouting back, 1 waves goodbye",
+        "8-12s: On upper floor, new glowing figures extend hands in welcome (YOUR TRIBE)",
+        "12-15s: Pan smoothly down stairs to ground circle"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_025.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 26,
+      "display_ep": "EP #26",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "BUSY vs PRODUCTIVE",
+      "title": "Fake Busy vs Real Progress: The Hamster Wheel #Shorts",
+      "description": "Fake Busy vs Real Progress: The Hamster Wheel\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: BUSY vs PRODUCTIVE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (BUSY vs PRODUCTIVE)",
+      "lines": [
+        "Sweating all day doesn't mean you're moving forward.",
+        "Being busy spins the wheel. Being focused moves the needle.",
+        "Stop mistaking motion for progress.",
+        "Before you run faster tomorrow, ask yourself if you're..."
+      ],
+      "visual_beats": [
+        "0-3s: Split frame: Top runs frantically inside giant wheel; Bottom walks steadily forward on road",
+        "3-8s: Top checks emails/pings constantly (DISTANCE: 0 KM); Bottom crosses milestone markers (1 KM, 5 KM)",
+        "8-12s: Top collapses dizzy inside wheel; Bottom arrives calmly at amber summit",
+        "12-15s: Wheel spins cleanly back into 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_026.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 27,
+      "display_ep": "EP #27",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "BOUNDARIES vs PLEASING",
+      "title": "Saying No vs People Pleasing: Protect Your Battery #Shorts",
+      "description": "Saying No vs People Pleasing: Protect Your Battery\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: BOUNDARIES vs PLEASING\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (BOUNDARIES vs PLEASING)",
+      "lines": [
+        "Every yes to someone else's demand is a silent no to your own peace.",
+        "The people pleaser empties their battery trying to keep everyone else charged.",
+        "Saying no isn't selfish. It's how you stay charged enough to matter.",
+        "Protect your energy before you run dry. Remember..."
+      ],
+      "visual_beats": [
+        "0-3s: Two figures start at 100% glowing amber battery icon above head",
+        "3-8s: Pleaser hands out green energy bolts to 5 demanding figures; battery drops 100% → 40% → 5%",
+        "8-12s: Boundary figure holds polite hand up ('NO'), stays at 90% and powers own dream project",
+        "12-15s: Battery icon refills smoothly to 100%"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_027.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 28,
+      "display_ep": "EP #28",
+      "format": "reveal_story",
+      "duration_sec": 15,
+      "hook_text": "NOBODY IS WATCHING",
+      "title": "Fear of Judgement vs Living Free: The Spotlight Lie #Shorts",
+      "description": "Fear of Judgement vs Living Free: The Spotlight Lie\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: NOBODY IS WATCHING\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (NOBODY IS WATCHING)",
+      "lines": [
+        "You hold yourself back thinking the whole room is staring at your mistakes.",
+        "Zoom out. Everyone is too busy worrying about their own spotlight to judge yours.",
+        "The prison door was never locked. Live your life out loud.",
+        "Stop editing yourself for strangers—because honestly..."
+      ],
+      "visual_beats": [
+        "0-3s: Stick figure stands trembling under giant spotlight surrounded by shadowy crowd",
+        "3-8s: Camera zooms out: every single person in the crowd is trapped inside their OWN tiny spotlight worrying about themselves",
+        "8-12s: Figure shrugs off chains, steps out of shadow smiling into wide amber open field",
+        "12-15s: Open light contracts softly back to spotlight beam"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_028.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 29,
+      "display_ep": "EP #29",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "PATIENCE vs ANGER",
+      "title": "Anger vs Patience: The Shaken Bottle #Shorts",
+      "description": "Anger vs Patience: The Shaken Bottle\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: PATIENCE vs ANGER\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (PATIENCE vs ANGER)",
+      "lines": [
+        "When life shakes you hard, watch what spills out first.",
+        "Pop the lid in anger and you blow up the room you worked years to build.",
+        "Give it ten quiet minutes. The mud settles—and you finally see clearly.",
+        "Never make permanent decisions during temporary storms. Choose..."
+      ],
+      "visual_beats": [
+        "0-3s: Two glass bottles labeled with stick figures inside; dark storm shakes both violently",
+        "3-8s: Angry bottle pops cork immediately—red chaos explodes everywhere",
+        "8-12s: Patient bottle sits still; storm particles slowly settle to bottom revealing clear amber glow",
+        "12-15s: Clear bottle fills with gentle shake returning to 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_029.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 30,
+      "display_ep": "EP #30",
+      "format": "x_vs_y_reveal",
+      "duration_sec": 15,
+      "hook_text": "RICH vs WEALTHY",
+      "title": "Wealth vs Showing Off: Silent Roots #Shorts",
+      "description": "Wealth vs Showing Off: Silent Roots\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: RICH vs WEALTHY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (RICH vs WEALTHY)",
+      "lines": [
+        "Looking rich and being wealthy are two completely different games.",
+        "One spends every dollar to impress strangers. One builds quietly underground.",
+        "Real wealth is what you can't see—freedom, peace, and roots that never break.",
+        "Build roots, not applause. That's the difference between..."
+      ],
+      "visual_beats": [
+        "0-3s: Split tree ground. Left hangs shiny gold tags on thin branches; Right looks modest above ground",
+        "3-8s: Strong wind gusts; left tree with shallow roots snaps flat; right barely bends",
+        "8-12s: Camera cuts beneath soil showing right tree's massive glowing amber root system",
+        "12-15s: Camera rises cleanly back above ground line"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_030.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 31,
+      "display_ep": "EP #31",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "CHANGE YOUR SOIL",
+      "title": "Toxic Environment vs Right Circle: The Plant Test #Shorts",
+      "description": "Toxic Environment vs Right Circle: The Plant Test\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: CHANGE YOUR SOIL\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (CHANGE YOUR SOIL)",
+      "lines": [
+        "If a flower isn't blooming, you don't blame the flower—you check the soil.",
+        "Sometimes you aren't broken. You're just planted in the wrong room.",
+        "Change your environment, and watch how fast your energy returns.",
+        "You deserve room to grow. If you feel stuck, maybe it's time to..."
+      ],
+      "visual_beats": [
+        "0-3s: Small white plant wilts inside dark cramped grey pot labeled TOXIC",
+        "3-8s: Hand carefully lifts plant out and moves it into wide sunny amber garden",
+        "8-12s: Plant immediately stretches tall and blooms bright golden leaves",
+        "12-15s: Zoom out back to grey pot beside open garden"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_031.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 32,
+      "display_ep": "EP #32",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "FIRST HOUR OF YOUR DAY",
+      "title": "Morning Habits: Win The First Hour #Shorts",
+      "description": "Morning Habits: Win The First Hour\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: FIRST HOUR OF YOUR DAY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (FIRST HOUR OF YOUR DAY)",
+      "lines": [
+        "The first sixty minutes silently decide the next sixteen hours.",
+        "Wake up scrolling and you wake up reacting. Wake up moving and you wake up leading.",
+        "Win the morning—and the rest of the day plays on easy mode.",
+        "Tomorrow starts the moment your eyes open. Guard the..."
+      ],
+      "visual_beats": [
+        "0-3s: Split bedroom at 6:00 AM. Top grabs glowing phone immediately; Bottom drinks water & stretches",
+        "3-8s: Top spirals into red notification waves all day; Bottom climbs smooth amber momentum path",
+        "8-12s: End of day scoreboard: Top exhausted (0% DONE); Bottom calm & proud (100% DONE)",
+        "12-15s: Alarm clock ticks back to 6:00 AM"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_032.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 33,
+      "display_ep": "EP #33",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "TALENT vs EFFORT",
+      "title": "Talent vs Hard Work: Who Survives Round 10? #Shorts",
+      "description": "Talent vs Hard Work: Who Survives Round 10?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: TALENT vs EFFORT\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (TALENT vs EFFORT)",
+      "lines": [
+        "Talent gets a head start in round one. Watch who's still standing in round ten.",
+        "Talent stops sweating when things come easy. Effort never stops learning.",
+        "Hard work beats talent whenever talent decides it doesn't have to work hard.",
+        "Gifts open doors. Grit keeps them open. Never forget..."
+      ],
+      "visual_beats": [
+        "0-3s: Two track runners. TALENT rockets ahead smiling; EFFORT starts slow steadily",
+        "3-8s: TALENT coasts without training, loses breath at uphill mark; EFFORT trains quietly every lap",
+        "8-12s: EFFORT glides smoothly past gasping TALENT across the final amber line",
+        "12-15s: Finish tape rolls cleanly back to starting line"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_033.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 34,
+      "display_ep": "EP #34",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "GRATITUDE vs GREED",
+      "title": "Gratitude vs Greed: The Half-Full Perspective #Shorts",
+      "description": "Gratitude vs Greed: The Half-Full Perspective\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: GRATITUDE vs GREED\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (GRATITUDE vs GREED)",
+      "lines": [
+        "Same life. Same cup. Two completely different worlds.",
+        "Greed only sees what's missing—so even having everything never feels like enough.",
+        "Gratitude sees what's already here—and turns enough into abundance.",
+        "Peace begins the second you look down at what you already have. Choose..."
+      ],
+      "visual_beats": [
+        "0-3s: Two figures hold identical tall cups filled halfway with glowing amber liquid",
+        "3-8s: Greed stares angrily at empty top half; cup visually shrinks into grey emptiness",
+        "8-12s: Gratitude smiles at glowing liquid; cup overflows softly with bright amber warmth",
+        "12-15s: Overflow settles back to halfway mark"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_034.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 35,
+      "display_ep": "EP #35",
+      "format": "awakening_story",
+      "duration_sec": 15,
+      "hook_text": "WHAT WILL YOU REGRET?",
+      "title": "Regret vs Courage: The Door At Age 80 #Shorts",
+      "description": "Regret vs Courage: The Door At Age 80\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: WHAT WILL YOU REGRET?\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (WHAT WILL YOU REGRET?)",
+      "lines": [
+        "At eighty years old, almost nobody regrets the risks they tried.",
+        "They regret the doors they stared at—and never had the courage to open.",
+        "You're still young enough to knock. Open the door today.",
+        "Don't let fear write your final chapter. Always ask yourself..."
+      ],
+      "visual_beats": [
+        "0-3s: Old white stick figure with cane looks back at closed door labeled RISK",
+        "3-8s: Shadow memories flicker: 'WHAT IF I STARTED?', 'WHAT IF I TRIED?'",
+        "8-12s: Young figure turns knob in amber glow and steps boldly through open light",
+        "12-15s: Open door frame closes gently back into 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_035.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 36,
+      "display_ep": "EP #36",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "EGO vs HUMILITY",
+      "title": "Ego vs Humility: The Full Cup Lesson #Shorts",
+      "description": "Ego vs Humility: The Full Cup Lesson\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: EGO vs HUMILITY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (EGO vs HUMILITY)",
+      "lines": [
+        "Life is always pouring lessons. Watch which cup actually fills up.",
+        "Ego stays full of itself—so nothing new can ever get in.",
+        "Humility stays hungry to learn—and outgrows everyone in the room.",
+        "You can't learn if you think you know it all. Choose between..."
+      ],
+      "visual_beats": [
+        "0-3s: Amber pitcher pours glowing knowledge drops toward two cups: one upside down, one upright",
+        "3-8s: EGO cup says 'I KNOW EVERYTHING' with lid shut tight; every drop bounces off wasted",
+        "8-12s: HUMILITY cup stays wide open, fills completely bright amber and overflows",
+        "12-15s: Pitcher tilts cleanly back to start"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_036.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 37,
+      "display_ep": "EP #37",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "SAVING vs INVESTING",
+      "title": "Saving vs Investing: The Sleeping Coins #Shorts",
+      "description": "Saving vs Investing: The Sleeping Coins\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: SAVING vs INVESTING\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (SAVING vs INVESTING)",
+      "lines": [
+        "Two people earn the same coin. Watch what happens ten years later.",
+        "Saving hides your coin safely—while time quietly shrinks what it can buy.",
+        "Investing puts your coin to work—even while you sleep.",
+        "Work for your money today—so your money works for you tomorrow. Know..."
+      ],
+      "visual_beats": [
+        "0-3s: Split dirt field. Left buries amber coin inside metal box; Right plants coin like a seed",
+        "3-8s: Left box stays identical while inflation rain erodes it smaller; Right seed sprouts roots",
+        "8-12s: Right tree grows tall bearing dozens of glowing coins",
+        "12-15s: Single coin drops gently to soil at 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_037.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 38,
+      "display_ep": "EP #38",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "LETTING GO",
+      "title": "Letting Go vs Holding On: The Heavy Rope #Shorts",
+      "description": "Letting Go vs Holding On: The Heavy Rope\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: LETTING GO\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (LETTING GO)",
+      "lines": [
+        "You think holding on makes you strong. Look closer at your hands.",
+        "Holding onto pain that already ended only drags yesterday into tomorrow.",
+        "Sometimes the strongest move in the world is finally opening your hands.",
+        "Drop the weight that's no longer yours. True strength begins with..."
+      ],
+      "visual_beats": [
+        "0-3s: White figure clutches jagged glowing rope labeled PAST; hands bleed tiny red sparks",
+        "3-8s: Rope pulls figure backward into mud; every step forward feels impossible",
+        "8-12s: Figure opens fingers, drops rope; instantly floats light and sprints free into amber sky",
+        "12-15s: Floating rope gently fades back into starting hands"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_038.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 39,
+      "display_ep": "EP #39",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "LISTENING vs TALKING",
+      "title": "Listening vs Talking: Who Wins The Room? #Shorts",
+      "description": "Listening vs Talking: Who Wins The Room?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: LISTENING vs TALKING\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (LISTENING vs TALKING)",
+      "lines": [
+        "The loudest person in the room isn't the strongest.",
+        "When you talk, you only repeat what you already know. When you listen, you learn what others hide.",
+        "Speak less. Listen sharper. Make every word count.",
+        "Two ears, one mouth—for a reason. Remember..."
+      ],
+      "visual_beats": [
+        "0-3s: Two figures face a group. Left broadcasts endless noise waves; Right stands quiet with amber ear glow",
+        "3-8s: Left keeps repeating words people ignore; Right absorbs glowing puzzle clues from others",
+        "8-12s: Right speaks one quiet amber line—whole room turns, nods, and trusts him",
+        "12-15s: Sound waves fade back into quiet room"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_039.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 40,
+      "display_ep": "EP #40",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "WHAT GOES AROUND",
+      "title": "Kindness vs Rudeness: The Boomerang Law #Shorts",
+      "description": "Kindness vs Rudeness: The Boomerang Law\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: WHAT GOES AROUND\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (WHAT GOES AROUND)",
+      "lines": [
+        "Whatever energy you throw into the world never stays out there forever.",
+        "Throw bitterness—and bitterness waits down the road for you. Throw kindness—and it finds its way home.",
+        "Be careful what you toss into the wind.",
+        "Because life always obeys one quiet law..."
+      ],
+      "visual_beats": [
+        "0-3s: Figure throws a sharp boomerang right into the dark horizon",
+        "3-8s: Split sky: red jagged boomerang arcs back hitting thrower; golden amber boomerang brings light back",
+        "8-12s: Amber boomerang lands gently as a glowing flower in figure's open palm",
+        "12-15s: Flower turns into boomerang resetting to 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_040.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 41,
+      "display_ep": "EP #41",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "SELF-RESPECT vs LOYALTY",
+      "title": "Self-Respect vs Blind Loyalty: When To Walk Away #Shorts",
+      "description": "Self-Respect vs Blind Loyalty: When To Walk Away\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: SELF-RESPECT vs LOYALTY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (SELF-RESPECT vs LOYALTY)",
+      "lines": [
+        "Loyalty is noble—until it asks you to break yourself to keep someone comfortable.",
+        "One-sided loyalty isn't love. It's slow erasure.",
+        "The day you choose self-respect, your posture changes forever.",
+        "Love others deeply—just never lose yourself along the way. Remember..."
+      ],
+      "visual_beats": [
+        "0-3s: White figure holds up crumbling bridge while red figure casually walks over him",
+        "3-8s: Figure collapses flat keeping bridge up; red figure doesn't even glance back",
+        "8-12s: Figure stands up straight in amber glow, steps off crumbling edge, walks tall alone",
+        "12-15s: Bridge frame resets softly to 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_041.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 42,
+      "display_ep": "EP #42",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "TODAY vs SOMEDAY",
+      "title": "Start Today vs Someday: The Calendar Trap #Shorts",
+      "description": "Start Today vs Someday: The Calendar Trap\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: TODAY vs SOMEDAY\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (TODAY vs SOMEDAY)",
+      "lines": [
+        "Someday is the most crowded place on earth—and nothing gets built there.",
+        "Wait for perfect timing and you'll blink away five years staring at the starting line.",
+        "A messy start today beats a flawless plan someday.",
+        "Stop waiting for a better Monday. Choose between..."
+      ],
+      "visual_beats": [
+        "0-3s: Split lane: Left points at calendar circle 'MONDAY'; Right takes step right now",
+        "3-8s: Calendar pages fly fast: MONDAY → NEXT MONTH → NEXT YEAR; Left never moves",
+        "8-12s: Right already stands high up an amber trail waving back from Day 365",
+        "12-15s: Calendar page flips cleanly back to TODAY"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_042.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 43,
+      "display_ep": "EP #43",
+      "format": "awakening_story",
+      "duration_sec": 15,
+      "hook_text": "MISS → ADJUST → HIT",
+      "title": "Failure Is Feedback: The Arrow Lesson #Shorts",
+      "description": "Failure Is Feedback: The Arrow Lesson\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: MISS → ADJUST → HIT\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (MISS → ADJUST → HIT)",
+      "lines": [
+        "Missing the mark doesn't make you a failure. Quitting after one arrow does.",
+        "Every miss gives you data. Too high? Lower it. Too far left? Adjust.",
+        "You're never losing—you're dialing in the shot.",
+        "Keep pulling the string. Every master was once an amateur who remembered..."
+      ],
+      "visual_beats": [
+        "0-3s: Archer stick figure fires arrow—misses glowing amber target wide left",
+        "3-8s: Arrow 2 lands closer right; figure calmly tweaks aim angle (+2°)",
+        "8-12s: Arrow 3 flies dead straight into bullseye—target explodes in warm amber sparks",
+        "12-15s: Target zooms back into archer drawing bow at 0:00"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_043.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 44,
+      "display_ep": "EP #44",
+      "format": "x_vs_y_reveal",
+      "duration_sec": 15,
+      "hook_text": "ABOVE vs BELOW THE SURFACE",
+      "title": "Expectation vs Reality: The Hidden Iceberg #Shorts",
+      "description": "Expectation vs Reality: The Hidden Iceberg\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: ABOVE vs BELOW THE SURFACE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (ABOVE vs BELOW THE SURFACE)",
+      "lines": [
+        "Everyone claps for the tiny tip floating above the water.",
+        "Nobody sees the late nights, silent rejections, and lonely sacrifices holding it up.",
+        "Without the invisible base, the peak can't stand.",
+        "Keep building underneath. Remember what sits between..."
+      ],
+      "visual_beats": [
+        "0-3s: Calm blue waterline showing only tiny glowing tip labeled SUCCESS",
+        "3-8s: Camera dives below dark waterline revealing massive jagged submerged ice mass",
+        "8-12s: Submerged mass lights up warmly with labels: 'FAILED', 'TRIED AGAIN', 'KEPT GOING'",
+        "12-15s: Camera rises cleanly back above surface"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_044.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 45,
+      "display_ep": "EP #45",
+      "format": "reveal_story",
+      "duration_sec": 15,
+      "hook_text": "THE 5-YEAR BAMBOO",
+      "title": "Patience Is Power: The Bamboo Tree Secret #Shorts",
+      "description": "Patience Is Power: The Bamboo Tree Secret\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: THE 5-YEAR BAMBOO\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (THE 5-YEAR BAMBOO)",
+      "lines": [
+        "Water a bamboo seed for four straight years—and nothing breaks the surface.",
+        "It isn't dead. It's building roots strong enough to hold what's coming.",
+        "In year five, it shoots ninety feet in six weeks.",
+        "Keep watering your invisible work. Success always requires..."
+      ],
+      "visual_beats": [
+        "0-3s: Stick figure waters tiny dirt patch; calendar flips YEAR 1 → YEAR 4 with zero visible sprout",
+        "3-8s: Cut underground: massive glowing amber root web spreading wide and deep",
+        "8-12s: YEAR 5: sprout rockets 90 feet skyward in one breathtaking amber surge",
+        "12-15s: Camera zooms down tall stalk to fresh soil patch"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_045.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 46,
+      "display_ep": "EP #46",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "HEALTH vs WEALTH",
+      "title": "Health vs Wealth: The Final Trade #Shorts",
+      "description": "Health vs Wealth: The Final Trade\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: HEALTH vs WEALTH\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (HEALTH vs WEALTH)",
+      "lines": [
+        "We spend our health chasing wealth all through our twenties and thirties.",
+        "Then spend the whole pile later begging for one healthy morning back.",
+        "You don't have to pick one. Build your wealth—just never sell your health to buy it.",
+        "A healthy person wants a thousand things. A sick person only wants one..."
+      ],
+      "visual_beats": [
+        "0-3s: Figure sacrifices glowing heart energy bars to pile taller stacks of gold coins",
+        "3-8s: Heart battery drops to blinking red (5%) atop massive gold pyramid",
+        "8-12s: Balanced figure holds calm amber heart AND steady coin stack together",
+        "12-15s: Heart pulses gently back into starting coin trade"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_046.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 47,
+      "display_ep": "EP #47",
+      "format": "obstacle_journey",
+      "duration_sec": 15,
+      "hook_text": "DON'T SKIP THE BOTTOM",
+      "title": "Small Wins Build Big Confidence: Ladder Steps #Shorts",
+      "description": "Small Wins Build Big Confidence: Ladder Steps\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: DON'T SKIP THE BOTTOM\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (DON'T SKIP THE BOTTOM)",
+      "lines": [
+        "Everyone wants top-floor confidence without climbing rung one.",
+        "Self-trust is built every single time you keep a small promise to yourself.",
+        "Stack tiny wins daily—and confidence takes care of itself.",
+        "Stop trying to leap the whole wall. Build your fire one rung at a time..."
+      ],
+      "visual_beats": [
+        "0-3s: Split ladder. Left jumps wildly trying to grab top rung; Right climbs rung 1, 2, 3",
+        "3-8s: Left keeps slipping back down to dirt; Right grows glowing amber aura with each kept promise",
+        "8-12s: Right stands calmly on top roof overlooking sunrise",
+        "12-15s: Pan cleanly down ladder back to rung 1"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_047.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 48,
+      "display_ep": "EP #48",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "ATTENTION = LIFE",
+      "title": "Protect Your Attention: Who Owns Your Time? #Shorts",
+      "description": "Protect Your Attention: Who Owns Your Time?\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: ATTENTION = LIFE\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (ATTENTION = LIFE)",
+      "lines": [
+        "Where your attention goes, your life quietly follows.",
+        "Give it away to endless noise—and you wake up empty at midnight.",
+        "Reclaim your focus—and one quiet hour feels like magic.",
+        "Guard your mind like your bank account. Because..."
+      ],
+      "visual_beats": [
+        "0-3s: White figure stands inside dark room; glowing screens reach thin strings grabbing his attention",
+        "3-8s: Strings pull him in 4 directions until his silhouette turns hollow grey",
+        "8-12s: Figure cuts strings with amber scissors, points full spotlight straight onto one desk craft",
+        "12-15s: Spotlight shrinks back into center dark room"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_048.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 49,
+      "display_ep": "EP #49",
+      "format": "contrast_story",
+      "duration_sec": 15,
+      "hook_text": "PEACE IS PRICELESS",
+      "title": "Peace Over Drama: Walk Past The Fire #Shorts",
+      "description": "Peace Over Drama: Walk Past The Fire\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: PEACE IS PRICELESS\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (PEACE IS PRICELESS)",
+      "lines": [
+        "Not every fire needs you to grab a bucket.",
+        "Step into someone else's storm—and you leave wearing their smoke.",
+        "Choosing peace over proving a point is the ultimate upgrade.",
+        "Save your breath for what builds you. Choose..."
+      ],
+      "visual_beats": [
+        "0-3s: Two loud figures throw red fireballs arguing in the middle of the road",
+        "3-8s: Curious figure steps close and gets singed red ('STRESS')",
+        "8-12s: Calm white figure slips headphones on in amber glow, strolls peacefully past the noise",
+        "12-15s: Camera tracks smoothly left back toward road entrance"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_049.jpg",
+      "status": "TO BE CREATED 📝",
+      "slot": "⏱️ 15s • Daily 2027"
+    },
+    {
+      "episode": 50,
+      "display_ep": "EP #50",
+      "format": "x_vs_y_arena",
+      "duration_sec": 15,
+      "hook_text": "DAY 1 vs DAY 365 | PICK IN 2 SEC",
+      "title": "Who Will You Be On Day 365? The Final Choice #Shorts",
+      "description": "Who Will You Be On Day 365? The Final Choice\n\nSimple visual animations to build discipline, sharpen focus, and improve your mindset.\n\n🎯 Hook: DAY 1 vs DAY 365 | PICK IN 2 SEC\n🔔 Subscribe to @SimpleMindsetHQ for daily 15-second mindset visuals.\n\n#SimpleMindset #Motivation #SimpleLife #Mindset #Discipline #Inspiration #Consistency #SelfGrowth #Shorts",
+      "tags": "simple mindset, motivation, discipline, mindset, consistency, self growth, stick figure animation, shorts, simple life, focus",
+      "pinned_comment": "Which side are you choosing today? Drop your answer below 👇 (DAY 1 vs DAY 365 | PICK IN 2 SEC)",
+      "lines": [
+        "One year from today, you'll arrive somewhere. The only question is where.",
+        "Same 24 hours. Same excuses available. Opposite choices stacked daily.",
+        "One year vanishes fast either way. Make this the year you didn't quit.",
+        "Start now—because right now..."
+      ],
+      "visual_beats": [
+        "0-3s: Two identical glowing silhouettes stand at massive gateway labeled JAN 1, 2027",
+        "3-8s: Left takes 365 tiny steps backward (EXCUSES); Right takes 365 tiny steps forward (DISCIPLINE)",
+        "8-12s: Gate opens to DEC 31: Right stands glowing bright amber at peak; Left sighs staring up",
+        "12-15s: Golden summit gate fades cleanly back into JAN 1, 2027 starting line"
+      ],
+      "cover_url": "assets/simple_mindset/cover_simple_mindset_default.jpg",
+      "cover_filename": "cover_simple_mindset_050.jpg",
+      "status": "READY ✅",
+      "slot": "⏱️ 15s • Jan 1, 2027 Launch"
+    }
+  ],
   "sarav_ai": [
     {
       "day": "Day 1",
@@ -13306,9 +14658,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "cover_file": "assets/comic_tales/cover_karma_court_case_026_take_this_offline_evader_v2.jpg",
       "view_count": null,
-      "comment_posted": false,
-      "comment_pinned": false,
-      "comment_status": "missing"
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 27,
@@ -13326,15 +14678,19 @@ window.PUBLISHING_CATALOG = {
       "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
       "cover_url": "assets/comic_tales/cover_karma_court_case_027_sorry_i_was_on_mute_guy_v2.jpg",
       "cover_filename": "cover_karma_court_case_027_sorry_i_was_on_mute_guy_v2.jpg",
-      "status": "TO BE CREATED 📝",
+      "status": "PUBLISHED",
       "playlist_name": "கர்மா கோர்ட் | Karma Court (Tamil Satire)",
       "playlist_url": "https://www.youtube.com/playlist?list=PLO5zCzzwuhTw",
       "case_number": 27,
-      "target_drop": "TO BE CREATED 📝",
-      "youtube_url": null,
-      "youtube_id": null,
+      "target_drop": "PUBLISHED ✅",
+      "youtube_url": "https://youtube.com/shorts/oh-PiN3OPqI",
+      "youtube_id": "oh-PiN3OPqI",
       "views": null,
-      "cover_file": "assets/comic_tales/cover_karma_court_case_027_sorry_i_was_on_mute_guy_v2.jpg"
+      "cover_file": "assets/comic_tales/cover_karma_court_case_027_sorry_i_was_on_mute_guy_v2.jpg",
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 28,
@@ -17639,8 +18995,8 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "comment_posted": true,
-      "comment_pinned": false,
-      "comment_status": "commented"
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 24,
@@ -17666,10 +19022,17 @@ window.PUBLISHING_CATALOG = {
       "description": "Read that again. Some truths take three seconds to read, but a lifetime to accept.\n\nDid this hit a little too close to home? Drop a \"💔\" in the comments if you felt this, or share what letting go means to you.\n\nSubscribe to The Loop Vid for daily reflections and stories.\n\n#healbywords #TheLoop #Shorts #LifeLessons #SelfHealing #Quotes #Heartbreak",
       "pinned_comment": "did this hit a little too close to home? drop a \"💔\" or share what letting go means to you 👇\n\n🔔 Subscribe to The Loop Vid for daily reflections and stories.",
       "tags": "healbywords, the loop, the loop vid, shorts, life lessons, self healing, quotes, heartbreak, emotional loops, letting go, real spill",
-      "status": "READY 🚀",
-      "target_drop": "Day 24 21:00 IST",
+      "status": "PUBLISHED",
+      "target_drop": "PUBLISHED ✅",
       "playlist_name": "Heal By Words ✨",
-      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU"
+      "playlist_url": "https://www.youtube.com/playlist?list=PLF6cGOMaGehU",
+      "youtube_id": "DkdRoQBa1uA",
+      "youtube_url": "https://youtube.com/shorts/DkdRoQBa1uA",
+      "views": null,
+      "view_count": null,
+      "comment_posted": true,
+      "comment_pinned": true,
+      "comment_status": "pinned"
     },
     {
       "episode": 25,
@@ -19978,9 +21341,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
-      "comment_status": "missing",
+      "comment_status": "commented",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
       "display_ep": "Ep 42 (V2 Feel)",
@@ -20016,9 +21379,9 @@ window.PUBLISHING_CATALOG = {
       "views": null,
       "view_count": null,
       "target_drop": "PUBLISHED ✅",
-      "comment_posted": false,
+      "comment_posted": true,
       "comment_pinned": false,
-      "comment_status": "missing",
+      "comment_status": "commented",
       "playlist_name": "Mindset Battles ⚡ High-Stakes Comparisons",
       "playlist_url": "https://www.youtube.com/playlist?list=PLW1Eluw31x7k",
       "display_ep": "Ep 43 (V2 Feel)",

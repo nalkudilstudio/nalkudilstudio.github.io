@@ -1207,7 +1207,7 @@ window.STUDIO_DATA["karma_court"] = [
     "episode": 59,
     "display_ep": "Case 59",
     "format": "Shorts",
-    "title": "Spit Anywhere — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
+    "title": "Cinema Seat Back-Kicker & Spoiler Uncle — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Spit Anywhere",
     "status": "DRAFT",
     "youtube_id": "",
@@ -1220,7 +1220,13 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog (No Audio)"
+    "rollout_window": "2027 Backlog (No Audio)",
+    "caption": "Theatre la pinnaadi irundhu seat-a udhaichittu twist spoil panra uncle-kku intha thandanai sariya? Karma Court #Shorts #Tamil",
+    "script": {
+      "speaker_1_puck": "Kadavule! Theatre-la pinnaadi ukkaandhu seat-a udhachitte, <sigh> hero entry-kkum munnadiye 'ivan dhaan villain' nu spoil panra uncle-a enna panradhu?",
+      "speaker_2_gacrux": "<chuckle> Melogathula ivarukku 4D VIP seat! Aana padam paakka mudiyaadhu... ovvoru second-um pinnaadi irundhu oru invisible kaal ivaru seat-a kick pannitte irukkum!"
+    },
+    "hook": "Kicking the front seat nonstop in a movie theater while loudly spoiling the twist."
   },
   {
     "id": "kc_60",
@@ -1347,7 +1353,7 @@ window.STUDIO_DATA["karma_court"] = [
     "episode": 66,
     "display_ep": "Case 66",
     "format": "Shorts",
-    "title": "Dirty Clothes Water — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
+    "title": "Courier Parcel Spy Neighbour — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Dirty Clothes Water",
     "status": "DRAFT",
     "youtube_id": "",
@@ -1360,7 +1366,13 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog (No Audio)"
+    "rollout_window": "2027 Backlog (No Audio)",
+    "caption": "Namma parcel-a vaangi vachuttu rate ketkura neighbour-kku intha thandanai sariya? Karma Court #Shorts #Tamil",
+    "script": {
+      "speaker_1_puck": "Kadavule! Veetla aal illaadha nerathula namma Amazon parcel-a vaangi vachuttu, <gasp> 'idhu enna item, evalo rate?' nu X-ray pottu paakkura neighbour-a enna panradhu?",
+      "speaker_2_gacrux": "<laugh> Melogathula ivanga perula dhinamum 100 luxury box parcel varum! Aana box-a open panna... ulla verum bubble wrap-um 'Mind Your Own Business' sticker-um mattum dhaan irukkum!"
+    },
+    "hook": "Neighbour collecting your delivery parcel, peeking/shaking it, and interrogating you on the price."
   },
   {
     "id": "kc_67",
@@ -1467,7 +1479,7 @@ window.STUDIO_DATA["karma_court"] = [
     "episode": 72,
     "display_ep": "Case 72",
     "format": "Shorts",
-    "title": "Others Food Thief Fridge — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
+    "title": "Office Pantry Snack Hoarder — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Others Food Thief Fridge",
     "status": "DRAFT",
     "youtube_id": "",
@@ -1480,7 +1492,13 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog (No Audio)"
+    "rollout_window": "2027 Backlog (No Audio)",
+    "caption": "Office pantry snacks ellam bag-la allittu poravanukku intha thandanai sariya? Karma Court #Shorts #Tamil",
+    "script": {
+      "speaker_1_puck": "Kadavule! Office pantry-la ellaarukkum vaicha biscuit, tea, coffee packet ellathaiyum <sigh> oru nalla manishan maadhiri sirichitte thannoda bag-la allittu poravane enna panradhu?",
+      "speaker_2_gacrux": "<chuckle> Melogathula ivanukku VIP snack buffet! Aana oru biscuit-a eduthaalum adhu stone-aa maaridum... soodaana coffee oothuna ice-aa freeze aagidum!"
+    },
+    "hook": "Sweeping all free office pantry biscuits, tea, and coffee sachets into a personal bag."
   },
   {
     "id": "kc_73",
@@ -1527,7 +1545,7 @@ window.STUDIO_DATA["karma_court"] = [
     "episode": 75,
     "display_ep": "Case 75",
     "format": "Shorts",
-    "title": "Credit Stealer 2 — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
+    "title": "WFH Fake Green Dot Jiggler — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Credit Stealer 2",
     "status": "DRAFT",
     "youtube_id": "",
@@ -1540,7 +1558,13 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog (No Audio)"
+    "rollout_window": "2027 Backlog (No Audio)",
+    "caption": "WFH la fake green dot kaattittu thoonguravanukku intha thandanai sariya? Karma Court #Shorts #Tamil",
+    "script": {
+      "speaker_1_puck": "Kadavule! WFH-la keyboard mela tumbler vachu Teams-la full day green dot kaattittu thoongittu, <gasp> evening vandhu 'power cut bro, nee paathukko' nu work-a thalli vidravane enna panradhu?",
+      "speaker_2_gacrux": "<laugh> Melogathula ivanukku lifetime WFH! Aana mouse-a thottaale 1000 unread Teams ping sound nonstop-aa kaadhula adichitte irukkum... mute button-eh irukkaadhu!"
+    },
+    "hook": "Putting a tumbler on the keyboard to stay green on Teams all day while napping and dumping work at evening."
   },
   {
     "id": "kc_76",

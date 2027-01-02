@@ -12,7 +12,7 @@ window.CHANNEL_META = {
     "label": "⚖️ Karma Court",
     "handle": "@நம்மஊருடிராமா",
     "subs": "23 subscribers",
-    "views": "12,766 views",
+    "views": "13,323 views",
     "schedule": "Daily · 2027 Anchor",
     "has_playlists": false,
     "has_yt_crosspost": false

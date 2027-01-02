@@ -3,7 +3,7 @@ window.STUDIO_DATA["karma_court"] = [
   {
     "id": "kc_live_YE-2--2yvWk",
     "episode": "LIVE",
-    "display_ep": "LIVE",
+    "display_ep": "Case 23",
     "format": "Shorts",
     "title": "Heavenly Punishment for the Boss who schedules Urgent Syncs at 4:59 PM on a Friday! 😂⚖️ Karma Court",
     "status": "LIVE",
@@ -18,7 +18,29 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (V10)",
+    "title_en": "Friday 4:59 PM Urgent Sync Boss"
+  },
+  {
+    "id": "kc_live_r4PZEBK-fMU",
+    "episode": "Special",
+    "display_ep": "Dec 31 Special",
+    "format": "Shorts",
+    "title": "11:59 PM \"New Year, New Me\" Lies! 😂🎂 கர்மா கோர்ட் New Year Special | Namma Ooru Drama",
+    "title_en": "Dec 31 New Year Lies Special",
+    "status": "LIVE",
+    "youtube_id": "r4PZEBK-fMU",
+    "youtube_url": "https://www.youtube.com/shorts/r4PZEBK-fMU",
+    "cover_url": "",
+    "description": "11:59 PM \"New Year, New Me\" Lies! 😂🎂 கர்மா கோர்ட் New Year Special | Namma Ooru Drama",
+    "tags": "#KarmaCourt #TamilShorts #NammaOoruDrama #NewYearSpecial",
+    "pinned_comment": "",
+    "views": 199,
+    "voice_engine": "Tamil/Tanglish · AI Studio (0 cr)",
+    "cover_status": "Missing Cover",
+    "playlist_name": "",
+    "category": "",
+    "rollout_window": "Live Now (V10)"
   },
   {
     "id": "kc_1",
@@ -38,7 +60,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_2",
@@ -59,7 +81,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_3",
@@ -80,7 +102,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_4",
@@ -100,7 +122,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_5",
@@ -120,7 +142,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_6",
@@ -141,7 +163,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v9)"
   },
   {
     "id": "kc_7",
@@ -150,9 +172,9 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "ஒரே பைக்ல மூணு பேரா போறவங்களுக்கு இந்த தண்டனை சரியா? கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Triple Riding Speedster",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
+    "status": "LIVE",
+    "youtube_id": "db_Ch-mWmMo",
+    "youtube_url": "https://www.youtube.com/shorts/db_Ch-mWmMo",
     "cover_url": "assets/karma_court/cover_karma_court_case_007_triple_riding_speedster_v2.jpg",
     "description": "\"கடவுளே! ஒரே பைக்ல மூணு பேரா ஏறி, ஹெல்மெட்டும் இல்லாம மார்க்கெட் தெருவுல மக்களை அலற வச்சிட்டு போறாங்களே... இவங்கள என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவங்கள... மூணு பேரையும் ஒரே முள்ளு நாற்காலில கட்டிப்போட்டு, 100 கிமீ வேகத்துல தலைகீழா சுத்துற ரோலர் கோஸ்டர்ல காலாகாலத்துக்கும் சுத்த விடணும்!\"\n\nஇந்த தண்டனை சரியா? உங்க கருத்தை கமெண்ட்ல சொல்லுங்க! 👇💬\n\n───────────────\n⚖️ தொடர்: கர்மா கோர்ட் (Karma Court - Poetic Divine Justice in Melogam)\n🏛️ களம்: மேலோகம் (Melogam — Celestial Cosmic Courtroom)\n🔁 சேனல்: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 தினமும் இரவு 9:00 மணிக்கு\n───────────────\n\nநம்ம ஊரு தெருக்களில் நடக்கும் அநியாயங்களுக்கு மேலோகத்தில் கிடைக்கும் உடனடி கர்மா தீர்ப்பு!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 இந்த மாதிரி பண்ற உங்க நண்பர்களுக்கு ஷேர் பண்ணுங்க! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #CivicSense #Shorts",
     "tags": "நம்ம ஊரு டிராமா, கர்மா கோர்ட், டிரிபிள் ரைடிங், பைக் ரேஸ், தமிழ் ஷார்ட்ஸ், தமிழ் காமெடி, சென்னை, Namma Ooru Drama, Karma Court Tamil, Triple Riding, Helmet Rule, Speeding, Tamil Shorts, Tamil Satire, Civic Sense Tamil",
@@ -161,7 +183,8 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live (v9) · V10 Remake in shorts/",
+    "views": 161
   },
   {
     "id": "kc_8",
@@ -182,7 +205,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v7)"
   },
   {
     "id": "kc_9",
@@ -202,7 +225,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_10",
@@ -222,7 +245,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_11",
@@ -243,7 +266,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v6)"
   },
   {
     "id": "kc_12",
@@ -264,7 +287,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_13",
@@ -285,7 +308,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_14",
@@ -306,7 +329,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_15",
@@ -327,7 +350,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_16",
@@ -348,7 +371,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_17",
@@ -368,7 +391,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_18",
@@ -389,7 +412,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_19",
@@ -410,7 +433,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v8)"
   },
   {
     "id": "kc_20",
@@ -430,7 +453,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "V10 Remake Pending (shorts/)"
   },
   {
     "id": "kc_21",
@@ -439,9 +462,9 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "Left Indicator போட்டு Right-ல திரும்புறவங்களுக்கு இந்த தண்டனை சரியா? கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Wrong Indicator Rider",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
+    "status": "LIVE",
+    "youtube_id": "c3VdM6Pw_xo",
+    "youtube_url": "https://www.youtube.com/shorts/c3VdM6Pw_xo",
     "cover_url": "assets/karma_court/cover_karma_court_case_021_wrong_indicator_rider_v2.jpg",
     "description": "\"கடவுளே! Left indicator போட்டுட்டு, திடீர்னு right-ல வண்டிய திருப்புறானுங்களே... பின்னாடி வர்ற நம்ம உயிர் என்ன ஆகுறது?!\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவங்களுக்கு மேலோகத்துல... இடது கையில சாப்பாடு எடுத்தா, வாய் மட்டும் வலது பக்கம் ஓடிப் போகணும்! 'நேரா போகுதே'ன்னு கத்துனாலும், ரிவர்ஸ் கியர்லயே சுத்த விடணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #CivicSense #Shorts",
     "tags": "நம்ம ஊரு டிராமா, கர்மா கோர்ட், தமிழ் ஷார்ட்ஸ், தமிழ் காமெடி, சென்னை, Namma Ooru Drama, Karma Court Tamil, Tamil Shorts, Tamil Comedy, Tamil Satire, Chennai Life, Funny Tamil Video, karma court, karma court case, comic tales, நம்ம ஊரு டிராமா சேனல், relatable comedy, divine justice, melogam, poetic justice, funny tamil shorts, shorts, viral shorts",
@@ -450,7 +473,8 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live (v9) · V10 Remake in shorts/",
+    "views": 145
   },
   {
     "id": "kc_22",
@@ -471,7 +495,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Live Now"
+    "rollout_window": "Live Now (Old v9)"
   },
   {
     "id": "kc_24",
@@ -491,7 +515,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "New V10 Pending (shorts/)"
   },
   {
     "id": "kc_25",
@@ -511,7 +535,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "New V10 Pending (shorts/)"
   },
   {
     "id": "kc_26",
@@ -520,9 +544,9 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "Take This Offline Evader — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Take This Offline Evader",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
+    "status": "LIVE",
+    "youtube_id": "lBueubVIfJE",
+    "youtube_url": "https://www.youtube.com/shorts/lBueubVIfJE",
     "cover_url": "assets/karma_court/cover_karma_court_case_026_take_this_offline_evader_v2.jpg",
     "description": "\"கடவுளே! எந்த முக்கியமான முடிவு கேட்டாலும் 'இதை அப்புறம் ஆஃப்லைன்ல பேசலாம்'னு சொல்லி நழுவி காரியத்தை கெடுக்குற எக்ஸ்பர்ட்டை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவரை எந்த ஒரு நெட்வொர்க்கும் மனித நடமாட்டமும் இல்லாத ஆஃப்லைன் பாலைவனத்துல தனியா விட்டுறணும்! பேச ஒரு பூதம் கூட இருக்காது!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
     "tags": "karma court, karma court case, comic tales, comic tales, நம்ம ஊரு டிராமா, நம்ம ஊரு டிராமா சேனல், Namma Ooru Drama, tamil shorts, tamil comedy, relatable comedy, divine justice, melogam, poetic justice, everyday frustrations, funny tamil shorts, shorts, viral shorts, trending shorts",
@@ -531,7 +555,8 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live Now (V10)",
+    "views": 1299
   },
   {
     "id": "kc_27",
@@ -540,9 +565,9 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "Sorry I Was on Mute Guy — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Sorry I Was on Mute Guy",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
+    "status": "LIVE",
+    "youtube_id": "oh-PiN3OPqI",
+    "youtube_url": "https://www.youtube.com/shorts/oh-PiN3OPqI",
     "cover_url": "assets/karma_court/cover_karma_court_case_027_sorry_i_was_on_mute_guy_v2.jpg",
     "description": "\"கடவுளே! மீட்டிங் ஆன் பண்ணி போட்டுட்டு ஊர் சுத்த போயிட்டு, பேரு கூப்பிட்டதும் 'ஸாரி சார், மியூட்ல பேசிட்டேன்'னு கதை வுடுறவனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"மேலோக சபை முன்னாடி வந்து இவர் உண்மை பேசும்போது குரல் நிரந்தர மியூட்டுக்கு போயிடணும்! சைகையில கதறி அழ வேண்டியதுதான்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
     "tags": "karma court, karma court case, comic tales, comic tales, நம்ம ஊரு டிராமா, நம்ம ஊரு டிராமா சேனல், Namma Ooru Drama, tamil shorts, tamil comedy, relatable comedy, divine justice, melogam, poetic justice, everyday frustrations, funny tamil shorts, shorts, viral shorts, trending shorts",
@@ -551,7 +576,8 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live Now (V10)",
+    "views": 1278
   },
   {
     "id": "kc_28",
@@ -571,7 +597,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "New V10 Pending (shorts/)"
   },
   {
     "id": "kc_29",
@@ -581,7 +607,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Sneaky Pen Thief — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Sneaky Pen Thief",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! 'ஒரே ஒரு கையெழுத்து போட்டு தரேன்பா'னு அன்பா வாங்கிட்டு அப்படியே பாக்கெட்ல போட்டு எஸ்கேப் ஆகுற பேனா திருடனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவருக்கு முன்னாடி கோடி பேனாக்கள் இருக்கும், ஆனா எதை தொட்டாலும் மையே இருக்காது! பேப்பர் கிழியுற சத்தம் மட்டும் தான் கேட்கும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -591,7 +617,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_30",
@@ -600,9 +626,9 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "Lunch Box Snatcher — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Lunch Box Snatcher",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
+    "status": "LIVE",
+    "youtube_id": "qXDX7Ob7VOY",
+    "youtube_url": "https://www.youtube.com/shorts/qXDX7Ob7VOY",
     "cover_url": "assets/karma_court/cover_karma_court_case_030_lunch_box_snatcher_v2.jpg",
     "description": "\"கடவுளே! ஆபீஸ் ஃப்ரிட்ஜ்ல பேரு எழுதி வச்சிருக்கிற மத்தவன் லஞ்ச் பாக்ஸை திருட்டுத்தனமா தின்னுட்டு ஏப்பம் விடுற ஆளை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவருக்கு பசியில இருக்கும்போது கண்ணு முன்னாடி சுடச்சுட பிரியாணி இருக்கும், ஆனா கைய வச்ச உடனே அது கரித்துண்டா மாறிப் போகணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
     "tags": "karma court, karma court case, comic tales, comic tales, நம்ம ஊரு டிராமா, நம்ம ஊரு டிராமா சேனல், Namma Ooru Drama, tamil shorts, tamil comedy, relatable comedy, divine justice, melogam, poetic justice, everyday frustrations, funny tamil shorts, shorts, viral shorts, trending shorts",
@@ -611,7 +637,8 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live Now (V10)",
+    "views": 1266
   },
   {
     "id": "kc_31",
@@ -620,18 +647,19 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "By EOD Procrastinator — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "By EOD Procrastinator",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
-    "cover_url": "",
+    "status": "LIVE",
+    "youtube_id": "PcuQQbSi7aI",
+    "youtube_url": "https://www.youtube.com/shorts/PcuQQbSi7aI",
+    "cover_url": "assets/karma_court/cover_karma_court_case_031_by_eod_procrastinator_v2.jpg",
     "description": "\"கடவுளே! ஆறு மாசமா 'இன்னிக்கு சாயங்காலம் இ-ஓ-டி-க்குள்ள அனுப்பிடுறேன்'னு பொய் சொல்லி ஏமாத்தி தூங்குற சோம்பேறியை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவருக்கு தலைக்கு மேல ஒரு பெரிய கவுண்ட்டவுன் டைமர் ஓடும்! '00:00:01' வரும்போதெல்லாம் நாற்காலில இருந்து கரண்ட் ஷாக் அடிக்கணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
     "tags": "karma court, karma court case, comic tales, comic tales, நம்ம ஊரு டிராமா, நம்ம ஊரு டிராமா சேனல், Namma Ooru Drama, tamil shorts, tamil comedy, relatable comedy, divine justice, melogam, poetic justice, everyday frustrations, funny tamil shorts, shorts, viral shorts, trending shorts",
     "pinned_comment": "உங்க வாழ்க்கையிலும் இப்படி பண்ற ஆட்களை பாத்திருக்கீங்களா? 😂👇 Drop your thoughts in the comments!\n\n🔔 Subscribe to @நம்மஊருடிராமா (நம்ம ஊரு டிராமா) for daily Karma Court ⚖️😂! 🚀",
     "voice_engine": "Tamil/Tanglish · ElevenLabs v2.5 / AI Studio",
-    "cover_status": "Missing Cover",
+    "cover_status": "Has Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live Now (V10)",
+    "views": 1292
   },
   {
     "id": "kc_32",
@@ -651,7 +679,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "New V10 Pending (shorts/)"
   },
   {
     "id": "kc_33",
@@ -660,9 +688,9 @@ window.STUDIO_DATA["karma_court"] = [
     "format": "Shorts",
     "title": "Theater Flashlight Searcher — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Theater Flashlight Searcher",
-    "status": "READY",
-    "youtube_id": "",
-    "youtube_url": "",
+    "status": "LIVE",
+    "youtube_id": "3pUj7TjDzRs",
+    "youtube_url": "https://www.youtube.com/shorts/3pUj7TjDzRs",
     "cover_url": "",
     "description": "\"கடவுளே! தியேட்டர்ல சீரியஸான சீன் ஓடும்போது, கீழே விழுந்த பாப்கார்னை தேட ஃபோன் டார்ச் லைட்டை போட்டு சுத்தி இருக்கிறவங்க கண்ணை கூச வைக்கிறானே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இருட்டு குகையில இவரை உட்கார வச்சு, முகத்துக்கு நேரா ஒரு லேசர் டார்ச் ஒளி சுழன்று சுழன்று அடிச்சிட்டே இருக்கணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
     "tags": "karma court, karma court case, comic tales, comic tales, நம்ம ஊரு டிராமா, நம்ம ஊரு டிராமா சேனல், Namma Ooru Drama, tamil shorts, tamil comedy, relatable comedy, divine justice, melogam, poetic justice, everyday frustrations, funny tamil shorts, shorts, viral shorts, trending shorts",
@@ -671,7 +699,8 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "Jan 1–7 Rollout"
+    "rollout_window": "Live Now (V10)",
+    "views": 1243
   },
   {
     "id": "kc_34",
@@ -681,7 +710,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Food Photography Staller — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Food Photography Staller",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! பசியில பிரியாணி சாப்பிட விடாம தடுத்து, 15 நிமிஷம் விதவிதமா போட்டோ எடுத்து சாப்பாட்டை ஆறிப்போக வைக்கிற இன்ஸ்டா பைத்தியத்தை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"சுடச்சுட பிரியாணி முன்னாடி இருக்கும், ஆனா போட்டோவுக்கு போஸ் கொடுக்க மட்டுமே அனுமதி... வாயில ஒரு பருக்கை கூட வைக்க முடியாது!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -691,7 +720,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_35",
@@ -701,7 +730,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Blue Tick Ghosting Champion — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Blue Tick Ghosting Champion",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! அவசர உதவி கேட்டு அனுப்பின மெசேஜை உடனே படிச்சுட்டு ப்ளூ டிக் காட்டிட்டு, மூணு வாரமா பதில் சொல்லாம பந்தா பண்ற கல்நெஞ்சக்காரனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"மேலோகத்துல இவர் உதவி கேட்டு அலறும்போது, வானத்துல ரெண்டே ரெண்டு நீல நிற கண்கள் மட்டும் தோன்றி முறைச்சுப் பார்த்துட்டு போய்டும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -711,7 +740,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_36",
@@ -721,7 +750,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "No Headset Video Caller — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "No Headset Video Caller",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! ஹாஸ்பிட்டல் வெயிட்டிங் ரூம்லயும் கோவில் சன்னதிலயும் ஸ்பீக்கர்ல வீடியோ கால் பேசி ஊரையே அலற வைக்கிறானே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவரோட ஒவ்வொரு அந்தரங்க ரகசியமும் வானத்துல ஒரு பிரம்மாண்ட டிஜிட்டல் திரையில ஊருக்கே தெரிய ஒளிபரப்பாகணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -731,7 +760,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_37",
@@ -741,7 +770,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "10-Minute Voice Note Sender — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "10-Minute Voice Note Sender",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! 'ஆமா' அல்லது 'இல்லை'னு சொல்ல வேண்டியதுக்கு, 12 நிமிஷம் தொண்டையை செருமிகிட்டே வாய்ஸ் நோட் அனுப்பி ரம்பம் போடுறவனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"0.25x வேகத்துல ஓடுற அவனோட சொந்த குரல் பதிவுகளையே வாழ்நாள் முழுக்க அவன் காதுல மாட்டி விடணும்பா!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -751,7 +780,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_38",
@@ -761,7 +790,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Public WiFi Leecher — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Public WiFi Leecher",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! காபி ஷாப்ல ஒரு சின்ன டீயை வாங்கிட்டு, அங்கிருக்கிற ஃப்ரீ வைஃபைல நாலு 4K படம் டவுன்லோட் போட்டு மத்தவன் வேலைய கெடுக்கிறானே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவனுக்கு ஃபைல் டவுன்லோட் 99.9%-லேயே உறைஞ்சு நிக்கணும்! 2G வேகத்துல சுத்துற பஃபரிங் சக்கரத்தை பார்த்தே காலத்தை ஓட்டட்டும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -771,7 +800,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_39",
@@ -781,7 +810,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Gym Machine Selfie Faker — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Gym Machine Selfie Faker",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! ஜிம்முக்கு வந்து ஒரு எக்சர்சைஸும் பண்ணாம, மெஷினை அடைச்சுக்கிட்டு செல்ஃபி எடுத்து இன்ஸ்டாவுல போட்டு பந்தா பண்ற போலி பாடிபில்டரை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"ஆயிரம் கிலோ இரும்பு பார் இவன் நெஞ்சு மேல இருக்கும், செல்ஃபி எடுக்க போன் இருக்கும்... ஆனா போன்ல 0% பேட்டரி ஆயிடும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -791,7 +820,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_40",
@@ -801,7 +830,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Birthday Surprise Spoiler — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Birthday Surprise Spoiler",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! சர்ப்ரைஸ் பார்ட்டிக்காக ஆரம்பிச்ச ரகசிய குரூப்ல, பர்த்டே காரனையே டேக் பண்ணி 'கேக் ரெடியா மச்சான்'னு பிளானை ஊத்தி மூடுற அப்பாவி வில்லனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவனுக்கு வாழ்க்கையில நடக்கப்போற எந்த ஒரு நல்ல விஷயத்தையும் முன்னாடியே ஒரு பூதம் வந்து சொல்லி சுவாரஸ்யமே இல்லாம பண்ணிரணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -811,7 +840,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_41",
@@ -821,7 +850,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Sunday Loan Spammer — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Sunday Loan Spammer",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! ஞாயிற்றுக்கிழமை மதிய தூக்கத்துல இருக்கும்போது போன் போட்டு, 'சார் பர்சனல் லோன் வேணுமா சார்'னு உயிரை வாங்குற டெலிகாலரை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவனுக்கு மேலோகத்துல கர்ம வங்கி கடன் கொடுக்கும்! வட்டி வசூல் பண்ண லட்சக்கணக்கான பூதங்கள் தூங்க விடாம போன் போட்டுட்டே இருக்கும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -831,7 +860,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_42",
@@ -841,7 +870,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Midnight Drilling Maestro — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Midnight Drilling Maestro",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! அப்பார்ட்மெண்ட்ல நள்ளிரவு 12 மணிக்கு சுவரை ட்ரில்லிங் மெஷின் வச்சு ஓட்டை போட்டு ஒட்டுமொத்த பில்டிங்கையும் அலற வைக்கிறாரே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவருக்கு தலைக்கு மேல ஆயிரம் ராட்சத சுத்தியல்கள் இடைவிடாம அடிச்சிட்டே இருக்கும் சத்தமிக்க மேலோக அறை ஒதுக்கணும்பா!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -851,7 +880,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_43",
@@ -861,7 +890,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Wet Clothes Balcony Dripper — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Wet Clothes Balcony Dripper",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! மேல் மாடி பால்கனியில துணியை பிழியாம காயப்போட்டு, கீழே காயிற மத்தவங்க நல்ல துணி மேல சோப்பு தண்ணியை சொட்ட வைக்கிறாங்களே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"எப்போதுமே காயாத ஈர்க்குச்சி ஈரத் துணியை கட்டிக்கிட்டு, தலைமேல சோப்புத் தண்ணி சொட்டு சொட்டா விழும் மண்டபத்துல நிக்கட்டும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -871,7 +900,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_44",
@@ -881,7 +910,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Borrow-and-Forget Neighbor — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Borrow-and-Forget Neighbor",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! மிக்ஸி ஜார், ஏணி எல்லாம் இரவல் வாங்கிட்டு, திருப்பி கேட்கும்போது 'நீங்க எப்போ குடுத்தீங்க?'ன்னு சாதிக்கிற பக்கத்து வீட்டுக்காரரை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவருக்கு சொந்தமான எல்லா பொருட்களும் கண்ணெதிரே காத்துல பறந்து போய் அடுத்தவன் வீட்டுக்குள்ள செட்டில் ஆகணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -891,7 +920,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_45",
@@ -901,7 +930,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Grocery Fruit Squeezer — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Grocery Fruit Squeezer",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! பழக்கடைக்கு போய் நூறு மாம்பழத்தையும் நகத்தால கிள்ளி, நசுக்கி அழுக வச்சிட்டு ஒண்ணுமே வாங்காம போற ஆளை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"ராட்சத அழுகிய மாம்பழங்கள் பாறைகளா உருண்டு வந்து இவரை நசுக்கணும்! பழச்சாறுல மூச்சு முட்டி ஓடட்டும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -911,7 +940,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_46",
@@ -921,7 +950,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Corridor Shoe Mountain Maker — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Corridor Shoe Mountain Maker",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! வீட்டுக்குள்ள வைக்காம, பொதுவான அப்பார்ட்மெண்ட் நடைபாதையில இருபது ஜோடி நாற்றமடிக்கும் செருப்புகளை மலை போல குவித்து வழி மறைக்கிறாங்களே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"பல்லாயிரக்கணக்கான பழைய வாடை வீசும் செருப்பு மலைக்குள்ள இவரை புதைச்சு வச்சு 'வாசம் பிடி'ன்னு சொல்லிடணும்பா!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -931,7 +960,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_47",
@@ -941,7 +970,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "5-Mins Away Fake Latecomer — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "5-Mins Away Fake Latecomer",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! வீட்ல துண்டை கட்டிகிட்டு படுத்துட்டே, 'அஞ்சு நிமிஷத்துல வந்துட்டேன் மச்சான், டிராபிக்ல மாட்டிட்டேன்'னு சொல்லி எல்லாரையும் 2 மணி நேரம் காக்க வைக்கிறானே... என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"மேலோகத்துல இவர் ஆசைப்பட்டு போற எந்த இடமா இருந்தாலும், இவர் கால் வைக்கிறதுக்கு சரியா ஒரு நொடி முன்னாடி கதவு படார்னு மூடிரும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -951,7 +980,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_48",
@@ -961,7 +990,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Street Vendor Haggler — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Street Vendor Haggler",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! பெரிய மால்ல ஆயிரக்கணக்குல செலவு பண்ணிட்டு, ரோட்டோரத்துல பாட்டி விக்கிற கீரைக்கட்டுல ரெண்டு ரூபாய்க்காக அரை மணி நேரம் சண்டை போடுற கஞ்சனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"தங்கக் காசுகள் நிறைந்த குகையில இவரை உட்கார வச்சு, குடிக்க ஒரு வாய் தண்ணியோட விலை ஆயிரம் கோடி நவரத்தினம்னு போர்டு போட்டுறணும்!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -971,7 +1000,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_49",
@@ -981,7 +1010,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Wedding Gossip Auntie — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Wedding Gossip Auntie",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! கல்யாண விசேஷத்துல வர்ற இளைஞர்களை பிடிச்சு, 'சம்பளம் எவ்வளோ? எப்போ கல்யாணம்? ஏன் உடம்பு பெருத்துடுச்சு?'ன்னு பொதுவுல வச்சு அவமானப்படுத்தும் நச்சரிப்பை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவங்களை விட நூறு மடங்கு கேள்வி கேட்குற நாரத முனிவர் கூட்டத்துக்கு நடுவுல உட்கார வச்சு, விடை தெரியாம அலற விடணும்பா!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -991,7 +1020,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_50",
@@ -1001,7 +1030,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "2 AM Cracker Blaster — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "2 AM Cracker Blaster",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! தீபாவளி அன்னிக்கு நள்ளிரவு 2 மணிக்கு வயசானவங்களும் பச்சைக் குழந்தைகளும் தூங்குற இடத்துல பத்தாயிரம் வாலா வெடியை வெடிச்சு அலற வைக்கிற வெறியனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"இவன் எப்போ கண்ணை மூடி தூங்க நினைச்சாலும், தலைக்குள்ளயே சரவெடி டமால் டுமீல்னு வெடிச்சு அதிர வைக்கிற தீபாவளி மேலோக தண்டனைய கொடுக்கணும்பா!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1011,7 +1040,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_51",
@@ -1021,7 +1050,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Chronic Complainer Who Fixes Nothing — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Chronic Complainer Who Fixes Nothing",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"கடவுளே! காலையில இருந்து ராத்திரி வரைக்கும் நாடு, உலகம்னு எல்லாத்துலயும் குறை மட்டுமே சொல்லி புலம்பிட்டு, தான் ஒரு துரும்பைக் கூட எடுத்துப் போடாத சலிப்பு மனிதனை என்ன பண்றது?\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"எந்தக் குறையுமே இல்லாத சொர்க்கத்துல இவரை கொண்டு போய் விடணும்! குறை சொல்ல எதுவுமே கிடைக்காம கதறி அழறதுதான் இவருக்கு சரியான தண்டனை!\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1031,7 +1060,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_52",
@@ -1041,7 +1070,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Auto Meter Cheat — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Auto Meter Cheat",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1051,7 +1080,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_53",
@@ -1061,7 +1090,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Footpath Shop Encroach — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Footpath Shop Encroach",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1071,7 +1100,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_54",
@@ -1081,7 +1110,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Loud TV Neighbour — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Loud TV Neighbour",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1091,7 +1120,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_55",
@@ -1101,7 +1130,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Park Flower Plucker — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Park Flower Plucker",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1111,7 +1140,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_56",
@@ -1121,7 +1150,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Tap Left Open — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Tap Left Open",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1131,7 +1160,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_57",
@@ -1141,7 +1170,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Poster On Wall — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Poster On Wall",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1151,7 +1180,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_58",
@@ -1161,7 +1190,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Neighbour Garbage Dumper — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Neighbour Garbage Dumper",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1171,7 +1200,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_59",
@@ -1181,7 +1210,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Spit Anywhere — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Spit Anywhere",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1191,7 +1220,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_60",
@@ -1201,7 +1230,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Public Smoking — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Public Smoking",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1211,7 +1240,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_61",
@@ -1221,7 +1250,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Midnight Song Neighbour — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Midnight Song Neighbour",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1231,7 +1260,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_62",
@@ -1241,7 +1270,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Park Car In Front Of Others House — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Park Car In Front Of Others House",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1251,7 +1280,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_63",
@@ -1261,7 +1290,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Loan Never Return — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Loan Never Return",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1271,7 +1300,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_64",
@@ -1281,7 +1310,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Nosy Neighbour — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Nosy Neighbour",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1291,7 +1320,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_65",
@@ -1301,7 +1330,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Guest Never Leaves — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Guest Never Leaves",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1311,7 +1340,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_66",
@@ -1321,7 +1350,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Dirty Clothes Water — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Dirty Clothes Water",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1331,7 +1360,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_67",
@@ -1341,7 +1370,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Neighbour Wifi Thief — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Neighbour Wifi Thief",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1351,7 +1380,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_68",
@@ -1361,7 +1390,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Free Advice Giver — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Free Advice Giver",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1371,7 +1400,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_69",
@@ -1381,7 +1410,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Function Without Moy — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Function Without Moy",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1391,7 +1420,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_70",
@@ -1401,7 +1430,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Deadline Leave — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Deadline Leave",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1411,7 +1440,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_71",
@@ -1421,7 +1450,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Manager Buttering — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Manager Buttering",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1431,7 +1460,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_72",
@@ -1441,7 +1470,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Others Food Thief Fridge — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Others Food Thief Fridge",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1451,7 +1480,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_73",
@@ -1461,7 +1490,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Lunch 2 Hour Gossip — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Lunch 2 Hour Gossip",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1471,7 +1500,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_74",
@@ -1481,7 +1510,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Network Drama Presentation — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Network Drama Presentation",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1491,7 +1520,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_75",
@@ -1501,7 +1530,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Credit Stealer 2 — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Credit Stealer 2",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1511,7 +1540,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_76",
@@ -1521,7 +1550,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Printer Personal Book — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Printer Personal Book",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1531,7 +1560,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_77",
@@ -1541,7 +1570,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Monday Morning Meeting — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Monday Morning Meeting",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1551,7 +1580,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_78",
@@ -1561,7 +1590,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Bus Stop Pusher — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Bus Stop Pusher",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1571,7 +1600,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_79",
@@ -1581,7 +1610,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Lift Entry Pusher — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Lift Entry Pusher",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1591,7 +1620,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_80",
@@ -1601,7 +1630,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Canal Plastic — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Canal Plastic",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1611,7 +1640,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_81",
@@ -1621,7 +1650,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Temple Queue VIP — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Temple Queue VIP",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1631,7 +1660,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_82",
@@ -1641,7 +1670,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Train Seat Bag Blocker — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Train Seat Bag Blocker",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1651,7 +1680,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_83",
@@ -1661,7 +1690,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Hospital Token Jumper — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Hospital Token Jumper",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1671,7 +1700,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_84",
@@ -1681,7 +1710,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "ATM Queue Phone Talk — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "ATM Queue Phone Talk",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1691,7 +1720,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_85",
@@ -1701,7 +1730,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Ration Shop Rude — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Ration Shop Rude",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1711,7 +1740,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_86",
@@ -1721,7 +1750,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Bike Loud Silencer — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Bike Loud Silencer",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1731,7 +1760,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_87",
@@ -1741,7 +1770,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Double Parking Market — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Double Parking Market",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1751,7 +1780,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_88",
@@ -1761,7 +1790,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Share Auto Overload — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Share Auto Overload",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1771,7 +1800,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_89",
@@ -1781,7 +1810,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "School Gate Chaos — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "School Gate Chaos",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1791,7 +1820,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_90",
@@ -1801,7 +1830,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "WhatsApp Good Morning Spam — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "WhatsApp Good Morning Spam",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1811,7 +1840,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_91",
@@ -1821,7 +1850,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Status Watcher No Reply — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Status Watcher No Reply",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1831,7 +1860,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_92",
@@ -1841,7 +1870,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Call 10 Times — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Call 10 Times",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1851,7 +1880,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_93",
@@ -1861,7 +1890,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Photo Without Permission — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Photo Without Permission",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1871,7 +1900,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_94",
@@ -1881,7 +1910,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Late Night Drunk Call — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Late Night Drunk Call",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1891,7 +1920,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_95",
@@ -1901,7 +1930,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Wedding Photo Bomb — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Wedding Photo Bomb",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1911,7 +1940,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_96",
@@ -1921,7 +1950,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Money Lender Interest — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Money Lender Interest",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1931,7 +1960,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_97",
@@ -1941,7 +1970,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Pet Dog No Leash — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Pet Dog No Leash",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1951,7 +1980,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_98",
@@ -1961,7 +1990,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Tea Shop No Return Change — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Tea Shop No Return Change",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1971,7 +2000,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_99",
@@ -1981,7 +2010,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Barber Extra Charge — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Barber Extra Charge",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -1991,7 +2020,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_100",
@@ -2001,7 +2030,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Cable TV Bill Lie — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Cable TV Bill Lie",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -2011,7 +2040,7 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   },
   {
     "id": "kc_101",
@@ -2021,7 +2050,7 @@ window.STUDIO_DATA["karma_court"] = [
     "title": "Karma Court Finale - The Complainer Himself — இந்த தண்டனை சரியா? 😂⚖️ கர்மா கோர்ட் #Shorts #Tamil",
     "title_en": "Karma Court Finale - The Complainer Himself",
     "status": "DRAFT",
-    "youtube_id": null,
+    "youtube_id": "",
     "youtube_url": "",
     "cover_url": "",
     "description": "\"\"\n\n⚡ மேலோகத் தீர்ப்பு:\n\"\"\n\n───────────────\n⚖️ SERIES: Karma Court ⚖️😂 | கர்மா கோர்ட் (Poetic Divine Justice in Melogam)\n🏛️ SETTING: Melogam (மேலோகம் — Celestial Cosmic Courtroom)\n🔁 CHANNEL: நம்ம ஊரு டிராமா (@நம்மஊருடிராமா)\n🕒 DAILY DROP: 9:00 PM IST (Nightly Comedy)\n───────────────\n\nRelatable everyday civic habits and modern frustrations meet witty, poetic divine justice in Melogam!\n\n🔔 தினமும் இதுபோன்ற நம்ம ஊரு கர்மா கோர்ட் (Karma Court) மற்றும் நையாண்டி கதைகளைப் பார்க்க \"நம்ம ஊரு டிராமா\" சேனலை Subscribe செய்யுங்கள்!\n📌 Share this with that one friend who does this! 😂\n\n#நம்மஊருடிராமா #கர்மாகோர்ட் #KarmaCourt #TamilShorts #NammaOoruDrama #Chennai #TamilComedy #TamilSatire #Melogam #Shorts",
@@ -2031,6 +2060,6 @@ window.STUDIO_DATA["karma_court"] = [
     "cover_status": "Missing Cover",
     "playlist_name": "",
     "category": "",
-    "rollout_window": "2027 Backlog"
+    "rollout_window": "2027 Backlog (No Audio)"
   }
 ];
